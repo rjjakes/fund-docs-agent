@@ -143,3 +143,60 @@ def test_the_run_stops_after_twenty_requests(search):
 
     assert trace['stop'] == 'turn limit'
     assert len(client.requests) == 20
+
+
+def step_names(spans) -> list[tuple[str, str]]:
+    return [(span.name, span.attributes['langfuse.observation.type']) for span in spans.get_finished_spans()]
+
+
+def test_each_request_and_tool_call_becomes_a_step_of_the_trace(search, spans):
+    client = FakeClient([reply(thinking('Look up the charges.'), search_call('s1', 'operating charges'), written=50, read=30),
+                         reply(answer_call('a1', GOOD_ANSWER))])
+    run('Which fund?', 'haiku', search, client=client)
+
+    assert step_names(spans) == [('chat claude-haiku-5-5', 'generation'), ('execute_tool search_documents', 'retriever'),
+                                 ('chat claude-haiku-5-5', 'generation'), ('execute_tool give_answer', 'tool')]
+
+
+def test_a_request_step_holds_the_conversation_sent_the_reply_and_its_tokens(search, spans):
+    client = FakeClient([reply(thinking('Look up the charges.'), search_call('s1', 'operating charges'), written=50, read=30),
+                         reply(answer_call('a1', GOOD_ANSWER))])
+    run('Which fund?', 'haiku', search, client=client)
+
+    first_request = spans.get_finished_spans()[0].attributes
+    assert json.loads(first_request['langfuse.observation.input']) == [{'role': 'user', 'content': 'Which fund?'}]
+    assert json.loads(first_request['langfuse.observation.output']) == [
+        {'type': 'thinking', 'thinking': 'Look up the charges.'},
+        {'type': 'tool_use', 'id': 's1', 'name': 'search_documents', 'input': {'query': 'operating charges'}}]
+    assert first_request['gen_ai.request.model'] == 'claude-haiku-5-5'
+    assert (first_request['gen_ai.usage.input_tokens'], first_request['gen_ai.usage.cache_creation.input_tokens'],
+            first_request['gen_ai.usage.cache_read.input_tokens'], first_request['gen_ai.usage.output_tokens']) == (180, 50, 30, 20)
+
+
+def test_a_search_step_holds_the_query_and_the_pages_sent_back(search, spans):
+    client = FakeClient([reply(search_call('s1', 'operating charges')), reply(answer_call('a1', GOOD_ANSWER))])
+    run('Which fund?', 'haiku', search, client=client)
+
+    search_step = spans.get_finished_spans()[1].attributes
+    assert json.loads(search_step['langfuse.observation.input']) == {'query': 'operating charges'}
+    assert search_step['langfuse.observation.output'].startswith('Search 1 of 6.\n\n=== Result 1: file ')
+    assert 'langfuse.observation.level' not in search_step
+
+
+def test_an_answer_that_is_sent_back_is_an_error_step(search, spans):
+    incomplete = {key: value for key, value in GOOD_ANSWER.items() if key != 'sources'}
+    client = FakeClient([reply(answer_call('a1', incomplete)), reply(answer_call('a2', GOOD_ANSWER))])
+    run('Which fund?', 'haiku', search, client=client)
+
+    rejected, accepted = [span.attributes for span in spans.get_finished_spans() if span.name == 'execute_tool give_answer']
+    assert rejected['langfuse.observation.level'] == 'ERROR'
+    assert rejected['langfuse.observation.status_message'].startswith('Answer not accepted: ')
+    assert accepted['langfuse.observation.output'] == 'Answer recorded.'
+
+
+def test_an_unknown_tool_is_an_error_step(search, spans):
+    client = FakeClient([reply(tool_use('x1', 'browse', {})), reply(answer_call('a1', GOOD_ANSWER))])
+    run('Which fund?', 'haiku', search, client=client)
+
+    unknown = spans.get_finished_spans()[1]
+    assert (unknown.name, unknown.attributes['langfuse.observation.level']) == ('execute_tool browse', 'ERROR')

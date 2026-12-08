@@ -6,7 +6,8 @@ MODELS = {'haiku': 'claude-haiku-5-5', 'sonnet': 'claude-sonnet-5-5'}
 
 def new_client() -> anthropic.Anthropic:
     """Returns a client for Claude's API. It reads the key from the ANTHROPIC_API_KEY environment variable."""
-    return anthropic.Anthropic()
+    # The SDK's own spans would repeat the agent's step for each request, so a trace would count its tokens twice.
+    return anthropic.Anthropic(open_telemetry=False)
 
 
 def request(client, model: str, system: str, tools: list, messages: list):

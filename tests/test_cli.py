@@ -4,6 +4,7 @@ import json
 
 import pytest
 from fake_model import FakeClient, reply, tool_use
+from opentelemetry.trace import StatusCode
 
 from fund_docs_agent import cli, model, paths
 from fund_docs_agent.search import Search
@@ -87,3 +88,40 @@ def test_ask_prints_the_answer_its_quote_checks_and_tokens_and_saves_the_trace(p
 def test_document_names_are_shortened_for_display():
     assert cli.short(REPORT) == 'Annual report, Investment Funds ICVC (28-02-2026)'
     assert cli.short('notes.txt') == 'notes.txt'
+
+
+def test_ask_puts_the_question_and_answer_on_one_trace_with_every_step_under_it(project, monkeypatch, spans):
+    monkeypatch.setattr(model, 'new_client', lambda: FakeClient(search_then_answer(2)))
+
+    cli.ask(argparse.Namespace(question=QUESTION['text'], model='haiku'))
+
+    *steps, root = spans.get_finished_spans()
+    assert (root.name, root.parent) == ('ask', None)
+    assert all(step.parent.span_id == root.context.span_id for step in steps)
+    assert root.attributes['langfuse.observation.input'] == QUESTION['text']
+    assert json.loads(root.attributes['langfuse.observation.output'])['answer_text'] == '2 funds'
+    assert tuple(root.attributes['langfuse.trace.tags']) == ('ask', 'claude-haiku-5-5')
+    assert root.attributes['langfuse.trace.metadata.stop'] == 'answered'
+
+
+def test_eval_puts_the_verdict_and_quote_checks_on_each_questions_trace(project, monkeypatch, spans):
+    monkeypatch.setattr(model, 'new_client', lambda: FakeClient(search_then_answer(2)))
+
+    cli.evaluate(eval_args(project / 'questions.json'))
+
+    root = spans.get_finished_spans()[-1]
+    assert (root.name, root.attributes['langfuse.session.id']) == ('eval H03', 'test')
+    assert tuple(root.attributes['langfuse.trace.tags']) == ('eval', 'claude-haiku-5-5', 'right')
+    assert root.attributes['langfuse.trace.metadata.verdict'] == 'right'
+    assert root.attributes['langfuse.trace.metadata.quotes_on_page'] == '1/1'
+    assert json.loads(root.attributes['langfuse.trace.metadata.quote_checks'])[0]['on_page'] is True
+
+
+def test_a_run_that_fails_marks_its_trace_as_an_error(project, monkeypatch, spans):
+    monkeypatch.setattr(model, 'new_client', lambda: FakeClient([RuntimeError('connection lost')]))
+
+    cli.evaluate(eval_args(project / 'questions.json'))
+
+    root = spans.get_finished_spans()[-1]
+    assert root.status.status_code is StatusCode.ERROR
+    assert root.attributes['langfuse.trace.metadata.verdict'] == 'no answer'

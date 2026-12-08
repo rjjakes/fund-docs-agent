@@ -2,7 +2,7 @@
 import time
 from pathlib import Path
 
-from fund_docs_agent import model
+from fund_docs_agent import model, tracing
 from fund_docs_agent.answer import answer_problem
 from fund_docs_agent.search import compact
 
@@ -89,6 +89,15 @@ def _answer_result(block, run: _Run) -> dict:
     return dict(type='tool_result', tool_use_id=block.id, content='Answer recorded.')
 
 
+def _tool_result(block, run: _Run, search) -> dict:
+    """Carries out one tool call and returns the result to send back to the model."""
+    if block.name == 'search_documents':
+        return _search_result(block, run, search)
+    if block.name == 'give_answer':
+        return _answer_result(block, run)
+    return dict(type='tool_result', tool_use_id=block.id, is_error=True, content=f'Unknown tool {block.name}.')
+
+
 def run(question: str, model_key: str, search, on_step=None, client=None) -> dict:
     """Answers one question with one model, and returns the answer and the full trace of the run."""
     model_name = model.MODELS[model_key]
@@ -100,8 +109,11 @@ def run(question: str, model_key: str, search, on_step=None, client=None) -> dic
     started = time.time()
 
     for _ in range(TURN_LIMIT):
-        reply = model.request(client, model_name, SYSTEM, TOOLS, messages)
-        requests.append(model.token_counts(reply))
+        with tracing.tracer.start_as_current_span(f'chat {model_name}', attributes=tracing.request_attributes(model_name, messages)) as step:
+            reply = model.request(client, model_name, SYSTEM, TOOLS, messages)
+            counts = model.token_counts(reply)
+            step.set_attributes(tracing.reply_attributes(reply, counts))
+        requests.append(counts)
         for block in reply.content:
             if block.type == 'thinking' and (block.thinking or '').strip():
                 this_run.record('thinking', text=block.thinking.strip())
@@ -127,12 +139,10 @@ def run(question: str, model_key: str, search, on_step=None, client=None) -> dic
             continue
         results = []
         for block in tool_uses:
-            if block.name == 'search_documents':
-                results.append(_search_result(block, this_run, search))
-            elif block.name == 'give_answer':
-                results.append(_answer_result(block, this_run))
-            else:
-                results.append(dict(type='tool_result', tool_use_id=block.id, is_error=True, content=f'Unknown tool {block.name}.'))
+            with tracing.tracer.start_as_current_span(f'execute_tool {block.name}', attributes=tracing.tool_call_attributes(block)) as step:
+                result = _tool_result(block, this_run, search)
+                step.set_attributes(tracing.tool_result_attributes(result))
+            results.append(result)
         messages.append({"role": "user", "content": results})
         if this_run.answer is not None:
             stop = 'answered'
