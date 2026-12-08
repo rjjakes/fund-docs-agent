@@ -31,6 +31,23 @@ Then ask it something:
 uv run fund-docs ask "Which Artemis fund had the highest operating charges?"
 ```
 
+## Seeing each step
+
+Runs can be sent to [langfuse-lite](https://pypi.org/project/langfuse-lite/), a local trace viewer that comes with the dev dependencies. Start it in one terminal:
+
+```bash
+uv run langfuse-lite serve
+```
+
+Then, in another, point the agent at it and ask or eval as usual:
+
+```bash
+export OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:3000/api/public/otel
+uv run fund-docs ask "Which Artemis fund had the highest operating charges?"
+```
+
+Open http://localhost:3000. Each question is one trace: every request to Claude with its tokens, every search with what it returned, and the answer. An eval's traces also carry the verdict and the quote checks, and they share a session named after the run's folder in `runs/eval/`. The viewer keeps them in `.langfuse/`, which git ignores. If the variable isn't set, nothing is sent.
+
 ## Getting the same results
 
 Every scored run is kept in `runs/eval/`. The first two are the starting point that later changes are measured against:
