@@ -1,0 +1,42 @@
+[project]
+name = "fund-docs-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic==2.16.0",
+    "pdfplumber==0.11.11",
+]
+
+# Commands that `uv run` can call by name, such as `uv run build-index`.
+[project.scripts]
+build-index = "fund_docs_agent.build_index:main"
+fund-docs = "fund_docs_agent.cli:main"
+check-ground-truth = "fund_docs_agent.check_ground_truth:main"
+
+# uv installs the project's commands only when the project can be built as a package.
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+# The package sits at the repository root, not in a src/ folder.
+module-root = ""
+
+[dependency-groups]
+dev = [
+    "pypdf==7.3.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+# PEP 8, except its "Maximum Line Length" section: lines have no length limit.
+[tool.ruff.lint]
+# E and W are pycodestyle's rules (PEP 8 layout); N is pep8-naming (PEP 8 naming).
+select = ["E", "W", "N"]
+# E501 is the line-length rule.
+ignore = ["E501"]
+# Most of pycodestyle's indentation, whitespace and blank-line rules run only in preview mode.
+preview = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

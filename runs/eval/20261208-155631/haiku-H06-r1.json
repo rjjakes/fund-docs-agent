@@ -1,0 +1,375 @@
+{
+ "question": "Of the Artemis funds that have their own annual report, not the Investment Funds ICVC report, how many had direct transaction costs above 0.10% for their I accumulation class in their latest financial year?",
+ "model": "claude-haiku-5-5",
+ "answer": {
+  "answer_text": "I could not reach a reliable count. The Investment Funds ICVC report covers eight sub-funds, and the question excludes it. Three Artemis funds with their own annual reports turned up: Artemis High Income Fund (year to 7 Aug 2026), Artemis Monthly Distribution Fund (year to 31 Dec 2025) and Artemis Strategic Bond Fund (year to 31 Mar 2026). The pages I retrieved show direct transaction costs of nil or \"–\" for the classes shown for High Income (4QR distribution) and Strategic Bond (MC/MC accumulation, 3Ml, 4Ml accumulation). None of them showed an I accumulation class's direct transaction costs, and I did not retrieve the Monthly Distribution Fund's comparative tables at all. I also did not confirm whether the other Artemis standalone funds have separate reports, so the list may be incomplete.",
+  "answerable": false,
+  "funds": [],
+  "number": null,
+  "funds_considered": [
+   "Artemis High Income Fund",
+   "Artemis Monthly Distribution Fund",
+   "Artemis Strategic Bond Fund"
+  ],
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+    "page": 32,
+    "quote": "Direct transaction costs  –  –  –  –  –  –"
+   },
+   {
+    "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+    "page": 30,
+    "quote": "Direct transaction costs  –  0.01%  (0.01)%"
+   }
+  ],
+  "confidence": "low",
+  "why_not_higher": "I had only six searches and each returned mostly ICVC pages. I never retrieved the I accumulation comparative table for High Income, Strategic Bond or Monthly Distribution, and I did not check for other standalone Artemis reports."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p1",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p4",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p8",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p50",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p8",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p7",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p7",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p8",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p30",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p32",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "I need to run searches, and I've got a budget of six, so I'll start now."
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "Artemis annual report direct transaction costs I accumulation",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 101
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "Investment Funds ICVC annual report",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p1",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 1
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 5
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p4",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 4
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p8",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "The ICVC report only covers eight sub-funds, but the question is asking about Artemis funds that publish their own annual report. That means I need to look beyond the Investment Funds ICVC report, possibly at the Luxembourg SICAV reports, to find those."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "Artemis Funds (Luxembourg) SICAV annual report direct transaction costs",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 101
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p50",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 50
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Artemis annual report and financial statements for the year ended sub-fund I accumulation",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 5
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p8",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 8
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p7",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 7
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p7",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 7
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p8",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "thinking",
+   "text": "I've got three standalone Artemis fund reports to track down: High Income, Monthly Distribution and Strategic Bond. There may be others too. With two searches left, I need the I accumulation direct transaction costs for each one, so I'm starting that search now.\n\nI'm now looking at the comparative tables in those fund reports to get the I accumulation direct transaction costs."
+  },
+  {
+   "n": 8,
+   "kind": "search",
+   "query": "Artemis High Income Fund comparative tables I accumulation direct transaction costs",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p30",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 30
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "search",
+   "query": "Artemis Strategic Bond Fund comparative tables I accumulation direct transaction costs",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p32",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 32
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "thinking",
+   "text": "I'm out of searches now. Among the standalone reports, the Artemis High Income Fund only shows a 4QR distribution on page 30, so I can't tell whether it has an I accumulation class. The Artemis Strategic Bond Fund lists MC, MC acc, 3Ml and 4Ml acc classes, and I'm not sure about an I accumulation class on the pages I haven't seen.\n\nI can't search any further, so I can't confirm whether the Artemis High Income Fund or Strategic Bond Fund have an I accumulation class. The Strategic Bond Fund shows nil direct transaction costs for the classes I've seen, but the I class is probably on a page I haven't reached. Since the ICVC funds are excluded and the standalone pages don't cover I accumulation costs, this question looks unanswerable from what I have, so I'll report that rather than guess a count."
+  },
+  {
+   "n": 11,
+   "kind": "answer",
+   "answer": {
+    "answer_text": "I could not reach a reliable count. The Investment Funds ICVC report covers eight sub-funds, and the question excludes it. Three Artemis funds with their own annual reports turned up: Artemis High Income Fund (year to 7 Aug 2026), Artemis Monthly Distribution Fund (year to 31 Dec 2025) and Artemis Strategic Bond Fund (year to 31 Mar 2026). The pages I retrieved show direct transaction costs of nil or \"–\" for the classes shown for High Income (4QR distribution) and Strategic Bond (MC/MC accumulation, 3Ml, 4Ml accumulation). None of them showed an I accumulation class's direct transaction costs, and I did not retrieve the Monthly Distribution Fund's comparative tables at all. I also did not confirm whether the other Artemis standalone funds have separate reports, so the list may be incomplete.",
+    "answerable": false,
+    "funds": [],
+    "number": null,
+    "funds_considered": [
+     "Artemis High Income Fund",
+     "Artemis Monthly Distribution Fund",
+     "Artemis Strategic Bond Fund"
+    ],
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+      "page": 32,
+      "quote": "Direct transaction costs  –  –  –  –  –  –"
+     },
+     {
+      "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+      "page": 30,
+      "quote": "Direct transaction costs  –  0.01%  (0.01)%"
+     }
+    ],
+    "confidence": "low",
+    "why_not_higher": "I had only six searches and each returned mostly ICVC pages. I never retrieved the I accumulation comparative table for High Income, Strategic Bond or Monthly Distribution, and I did not check for other standalone Artemis reports."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1146,
+   "read": 0,
+   "output": 146
+  },
+  {
+   "input": 2,
+   "write": 9331,
+   "read": 1146,
+   "output": 292
+  },
+  {
+   "input": 2,
+   "write": 13081,
+   "read": 10477,
+   "output": 310
+  },
+  {
+   "input": 2,
+   "write": 10935,
+   "read": 23558,
+   "output": 1357
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 34493,
+  "read": 35181,
+  "output": 2105
+ },
+ "seconds": 11.2,
+ "id": "H06",
+ "rep": 1,
+ "verdict": "declined",
+ "given": "None",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+    "page": 32,
+    "quote": "Direct transaction costs  –  –  –  –  –  –"
+   },
+   "page_id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p32",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+    "page": 30,
+    "quote": "Direct transaction costs  –  0.01%  (0.01)%"
+   },
+   "page_id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p30",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "SmartGARP Global Smaller Companies",
+  "UK Special Situations"
+ ]
+}

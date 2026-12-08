@@ -1,0 +1,435 @@
+{
+ "question": "According to the KIIDs, which fund's I accumulation class had the lowest return in calendar year 2025, and what was it?",
+ "model": "claude-haiku-5-5",
+ "answer": {
+  "answer_text": "The Artemis US Smaller Companies Fund, I accumulation GBP class, had the lowest 2025 calendar-year return among the I accumulation KIIDs I could read: 4.6%. The next lowest was the Artemis US Extended Alpha Fund I accumulation GBP at 5.9%. Reading the bar chart, I took the first row of figures as the fund's own return. The UK Special Situations annual report confirms that convention, since its 1-year figure of 21.7% matches the first row of its KIID.",
+  "answerable": true,
+  "funds": [
+   "Artemis US Smaller Companies Fund"
+  ],
+  "number": 4.6,
+  "funds_considered": [
+   "Artemis US Smaller Companies Fund (I Acc GBP)",
+   "Artemis US Smaller Companies Fund (I Acc GBP Hedged)",
+   "Artemis US Extended Alpha Fund (I Acc GBP)",
+   "Artemis US Extended Alpha Fund (I Acc GBP Hedged)",
+   "Artemis SmartGARP Global Smaller Companies Fund (I Acc GBP)",
+   "Artemis High Income Fund (I Acc GBP)",
+   "Artemis Strategic Bond Fund (I Acc GBP)",
+   "Artemis Monthly Distribution Fund (I Acc GBP)",
+   "Artemis UK Special Situations Fund (I Acc GBP)",
+   "Artemis Atlas Fund (I Acc GBP)"
+  ],
+  "share_class": "I accumulation GBP",
+  "sources": [
+   {
+    "file": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "39.1% 11.6% 5.9% 25.3% 24.6% 17.8% -19.4% 12.7% 25.0% 4.6%"
+   },
+   {
+    "file": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "31.8% 12.6% 3.5% 24.1% 15.9% 24.4% -8.4% 17.5% 27.4% 5.9%"
+   },
+   {
+    "file": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "24.7% 13.7% -3.2% 26.6% 16.7% 18.9% -10.9% 8.1% 10.1% 9.0%"
+   },
+   {
+    "file": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "8.1% 6.7% -14.3% 28.0% 0.0% 14.1% -9.3% 13.6% 13.1% 21.7%"
+   }
+  ],
+  "confidence": "medium",
+  "why_not_higher": "The KIID bar charts are garbled in text extraction, so I matched each row to the fund by convention rather than by a labelled legend. I confirmed the convention only once, against the UK Special Situations annual report. I could not check every Artemis fund's I accumulation KIID with six searches, and the Atlas KIID had no usable past performance. The US Smaller Companies figure depends on the first row being the fund's own return."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-High-Income-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Strategic-Bond-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Monthly-Distribution-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Atlas-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+  "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p103",
+  "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP-Hedged_12-01-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p158",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p11",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p158",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "I'm looking into the KIIDs for the accumulation class of the fund, specifically which one had the lowest return in calendar year 2025. I need to run a search for that, so I'll start there."
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "KIID I accumulation past performance 2025",
+   "number": 1,
+   "results": [
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-High-Income-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-High-Income-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Strategic-Bond-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Strategic-Bond-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Monthly-Distribution-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Monthly-Distribution-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "Artemis I Acc share class calendar year performance 2025",
+   "number": 2,
+   "results": [
+    {
+     "id": "KIID_Artemis-Atlas-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Atlas-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "I'm sorting out the 2025 figures for each I Acc class from the bar chart, reading the first row as the fund, the second as the benchmark, and the last number in each row as the 2025 value. For SmartGARP Global Smaller Companies I Acc GBP I'm checking the fund's row, which starts at 9.0%, against a benchmark of 12.9%, and I want to confirm the figures in that row.\n\nI'm checking the remaining 2025 figures for the other I Acc classes: High Income's 10.1% from its six-year row, Strategic Bond at 8.5%, Monthly Distribution at 23.1%, and UK Special Situations at 21.7%. Atlas doesn't have enough data to read, and I'm still working through the US Extended Alpha row.\n\nI'm checking the US Extended Alpha figures next, where the 2025 value sits at the end of each row. The fund row is the one I need, though it's unclear which of the three rows that is, since the hedged class launched in 2016 and the nine values don't quite line up with that.\n\nI'm comparing the 2025 values for the US Extended Alpha class across its three rows, and I'm checking which row is the fund. Based on how the other charts were ordered, I'm leaning toward the first row being the fund, with the second as the benchmark and the third as the sector, though I'm not fully certain yet.\n\nI'm weighing whether the first row of the US Extended Alpha hedged chart is the fund, since its 2022 figure of -20.0% matches the second row and seems odd for a fund-versus-benchmark pairing. The third row's -10.5% for 2022 looks more like the sector, but I'm still unsure which row is which.\n\nI'm working out which row in the US Extended Alpha chart is the fund, since the 2025 figure hinges on it. The lowest candidate, 5.9%, would apply if the third row is the sector, so I'll look for the KIID legend or other Artemis KIIDs to confirm the row order."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "US Extended Alpha Fund I accumulation shares GBP past performance S&P 500 TR",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123
+    },
+    {
+     "id": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p103",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 103
+    },
+    {
+     "id": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Artemis KIID I Acc GBP past performance 31 December 2025 IA sector benchmark",
+   "number": 4,
+   "results": [
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP-Hedged_12-01-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP-Hedged_12-01-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "thinking",
+   "text": "I'm checking which row of the figures belongs to the US Smaller Companies fund, and which one is the benchmark, the Russell 2000. Row order seems to be fund, benchmark, then sector, so the hedged version needs its own check.\n\nI'm weighing whether the 12.8 and 11.7 figures in the hedged rows are the fund and the benchmark, since the 2025 Russell 2000 return in GBP looks like it should be lower than its USD figure.\n\nI'm trying to pin down which row is the fund, with the legend order uncertain, and I'm considering whether the annual report's one-year returns for the I accumulation class might settle it. Searching that report's performance table for the US Smaller Companies fund would help decide the row assignment.\n\nThose 1-year figures for the I accumulation class are cumulative up to early 2026, so they don't match the calendar 2025 numbers I'm trying to place. Looking them up in the annual report probably won't settle the row order, so I'll search for the report's US Smaller Companies performance table to see if it names the fund row directly.\n\nI'm going to search for the annual report's performance table with a more specific query, since that's the most likely place to name the fund row directly."
+  },
+  {
+   "n": 8,
+   "kind": "search",
+   "query": "Artemis US Smaller Companies Fund class I accumulation performance since launch 1 year 6 months",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p158",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 158
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "search",
+   "query": "Artemis SmartGARP Global Smaller Companies class I accumulation performance Lipper",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p11",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 11
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p158",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 158
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "thinking",
+   "text": "I've run out of searches, so I need to settle this from what I already have. The open question is which row in the KIID bar chart is the fund. The Special Situations annual report to 31 December 2025 shows a one-year return of 21.7% for the fund's accumulation class, which matches the first row of the KIID chart, so I'm treating row 1 as the fund. That settles the convention.\n\nI'm checking the remaining fund rows against the annual reports. SmartGARP's 2025 figure of 9.0% fits the same convention, and the Extended Alpha and Smaller Companies rows give 5.9% and 4.6%, which makes US Smaller Companies the lowest at 4.6%.\n\nI'm pulling the exact return figures for the US Smaller Companies and US Extended Alpha funds from their KIID bar charts, checking that the past performance is as at 31 December 2025, and noting down the full rows of numbers for each."
+  },
+  {
+   "n": 11,
+   "kind": "answer",
+   "answer": {
+    "answer_text": "The Artemis US Smaller Companies Fund, I accumulation GBP class, had the lowest 2025 calendar-year return among the I accumulation KIIDs I could read: 4.6%. The next lowest was the Artemis US Extended Alpha Fund I accumulation GBP at 5.9%. Reading the bar chart, I took the first row of figures as the fund's own return. The UK Special Situations annual report confirms that convention, since its 1-year figure of 21.7% matches the first row of its KIID.",
+    "answerable": true,
+    "funds": [
+     "Artemis US Smaller Companies Fund"
+    ],
+    "number": 4.6,
+    "funds_considered": [
+     "Artemis US Smaller Companies Fund (I Acc GBP)",
+     "Artemis US Smaller Companies Fund (I Acc GBP Hedged)",
+     "Artemis US Extended Alpha Fund (I Acc GBP)",
+     "Artemis US Extended Alpha Fund (I Acc GBP Hedged)",
+     "Artemis SmartGARP Global Smaller Companies Fund (I Acc GBP)",
+     "Artemis High Income Fund (I Acc GBP)",
+     "Artemis Strategic Bond Fund (I Acc GBP)",
+     "Artemis Monthly Distribution Fund (I Acc GBP)",
+     "Artemis UK Special Situations Fund (I Acc GBP)",
+     "Artemis Atlas Fund (I Acc GBP)"
+    ],
+    "share_class": "I accumulation GBP",
+    "sources": [
+     {
+      "file": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "39.1% 11.6% 5.9% 25.3% 24.6% 17.8% -19.4% 12.7% 25.0% 4.6%"
+     },
+     {
+      "file": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "31.8% 12.6% 3.5% 24.1% 15.9% 24.4% -8.4% 17.5% 27.4% 5.9%"
+     },
+     {
+      "file": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "24.7% 13.7% -3.2% 26.6% 16.7% 18.9% -10.9% 8.1% 10.1% 9.0%"
+     },
+     {
+      "file": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "8.1% 6.7% -14.3% 28.0% 0.0% 14.1% -9.3% 13.6% 13.1% 21.7%"
+     }
+    ],
+    "confidence": "medium",
+    "why_not_higher": "The KIID bar charts are garbled in text extraction, so I matched each row to the fund by convention rather than by a labelled legend. I confirmed the convention only once, against the UK Special Situations annual report. I could not check every Artemis fund's I accumulation KIID with six searches, and the Atlas KIID had no usable past performance. The US Smaller Companies figure depends on the first row being the fund's own return."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1122,
+   "read": 0,
+   "output": 171
+  },
+  {
+   "input": 2,
+   "write": 15439,
+   "read": 1122,
+   "output": 1802
+  },
+  {
+   "input": 2,
+   "write": 17156,
+   "read": 16561,
+   "output": 1341
+  },
+  {
+   "input": 2,
+   "write": 10957,
+   "read": 33717,
+   "output": 2199
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 44674,
+  "read": 51400,
+  "output": 5513
+ },
+ "seconds": 26.6,
+ "id": "H24",
+ "rep": 1,
+ "verdict": "right",
+ "given": "US Smaller Companies I accumulation GBP 4.6",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "39.1% 11.6% 5.9% 25.3% 24.6% 17.8% -19.4% 12.7% 25.0% 4.6%"
+   },
+   "page_id": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "31.8% 12.6% 3.5% 24.1% 15.9% 24.4% -8.4% 17.5% 27.4% 5.9%"
+   },
+   "page_id": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "24.7% 13.7% -3.2% 26.6% 16.7% 18.9% -10.9% 8.1% 10.1% 9.0%"
+   },
+   "page_id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "8.1% 6.7% -14.3% 28.0% 0.0% 14.1% -9.3% 13.6% 13.1% 21.7%"
+   },
+   "page_id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "Corporate Bond",
+  "Short-Duration Strategic Bond"
+ ]
+}

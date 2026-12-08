@@ -1,0 +1,430 @@
+{
+ "question": "Of all the Artemis funds covered by your documents, which three had the largest I accumulation class by closing net asset value at their latest year end, largest first?",
+ "model": "claude-sonnet-5-5",
+ "answer": {
+  "answerable": true,
+  "answer_text": "Based on the pages I could retrieve, the three largest I accumulation classes by closing NAV at the latest year end are: (1) Artemis US Select Fund, £1,348,461k (class 1.2I accumulation GBP, 28 Feb 2026); (2) Artemis US Smaller Companies Fund, £1,114,770k (1.1I accumulation GBP, 28 Feb 2026); (3) Artemis Monthly Distribution Fund, £906,428k (1.4I accumulation, 31 Dec 2025). The next largest I accumulation classes I found were Short-Duration Strategic Bond (£532,496k) and UK Special Situations (3I accumulation £322,609k). This ranking is not complete. I ran out of searches before I saw the I accumulation tables for the Strategic Bond Fund, High Income Fund, Corporate Bond Fund, Atlas Fund and some other funds. Any of those could rank in the top three.",
+  "funds": [
+   "Artemis US Select Fund",
+   "Artemis US Smaller Companies Fund",
+   "Artemis Monthly Distribution Fund"
+  ],
+  "number": null,
+  "funds_considered": [
+   "Artemis US Select Fund",
+   "Artemis US Smaller Companies Fund",
+   "Artemis Monthly Distribution Fund",
+   "Artemis Short-Duration Strategic Bond Fund",
+   "Artemis UK Special Situations Fund",
+   "Artemis US Extended Alpha Fund",
+   "Artemis SmartGARP Global Smaller Companies Fund",
+   "Artemis Atlas Fund (launched 2025, small)"
+  ],
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 141,
+    "quote": "Closing net asset value (£'000) 166,807 190,743 261,902 1,348,461 1,294,760 1,247,201"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 157,
+    "quote": "Closing net asset value (£'000) 1,114,770 1,080,757 826,492 28,710 17,929 5,095"
+   },
+   {
+    "file": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 32,
+    "quote": "Closing net asset value (£'000) 555,874 365,976 294,464 906,428 476,851 352,297"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 79,
+    "quote": "Closing net asset value (£'000) 75,656 43,140 28,295 532,496 339,139 150,511"
+   }
+  ],
+  "confidence": "low",
+  "why_not_higher": "I did not see I accumulation NAVs for every fund (for example Strategic Bond, High Income, Corporate Bond, Income and Global Income). The search tool returns only five pages per query, so the ranking may be incomplete. The page 141 table header does not name the fund. I inferred US Select Fund from the contents page and the page 130 portfolio statement."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p22",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p32",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p97",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p155",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p77",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p46",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p32",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p4",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p97",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p25",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p130",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p7"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "search",
+   "query": "I accumulation class closing net asset value",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p22",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 22
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p32",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 32
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 141
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "Class I accumulation shares net asset value at end of year",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p97",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 97
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p155",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 155
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p77",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 77
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p46",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 46
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p26",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 26
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "thinking",
+   "text": "I'm sorting through a large set of documents here, with several ICVC sub-funds and a few standalone funds to check. I need the I accumulation closing NAV for each one, and I only have four searches left. So far I have a few candidates with their figures, including one fund on page 141 whose name I haven't identified yet.\n\nThe list of other large funds I need to check includes Artemis Income, Global Income, Strategic Assets, and several more, and I'm still planning to search for the page 141 fund's name."
+  },
+  {
+   "n": 4,
+   "kind": "search",
+   "query": "Artemis Global Income Fund comparative tables I accumulation closing net asset value (£'000)",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 28
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 27
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "Artemis Income Fund comparative tables I accumulation closing net asset value",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p32",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 32
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Artemis Global Select Fund comparative tables I accumulation",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p4",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 4
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p97",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 97
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p25",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 25
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p130",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 130
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "thinking",
+   "text": "I'm pulling the figures from the fund pages: US Select at 1,348,461 is the biggest so far, followed by US Smaller at 1,114,770 and Monthly Distribution at 906,428. Other funds could still be larger, so I'm checking the rest of the list, starting with Artemis Income.\n\nI'm still running through the other Artemis funds that could be bigger, like Global Income, Strategic Bond and Corporate Bond, and I'm considering one last search to find their figures."
+  },
+  {
+   "n": 8,
+   "kind": "search",
+   "query": "Artemis annual report contents list of funds Income Fund Global Income Strategic Bond UK Select Fund",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p7",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "thinking",
+   "text": "I couldn't verify the Strategic Bond, High Income, Corporate Bond, or Atlas funds because my searches didn't return results. I'll answer with medium to low confidence and flag the open questions, like whether the Strategic Bond Fund's I accumulation class is the large one."
+  },
+  {
+   "n": 10,
+   "kind": "answer",
+   "answer": {
+    "answerable": true,
+    "answer_text": "Based on the pages I could retrieve, the three largest I accumulation classes by closing NAV at the latest year end are: (1) Artemis US Select Fund, £1,348,461k (class 1.2I accumulation GBP, 28 Feb 2026); (2) Artemis US Smaller Companies Fund, £1,114,770k (1.1I accumulation GBP, 28 Feb 2026); (3) Artemis Monthly Distribution Fund, £906,428k (1.4I accumulation, 31 Dec 2025). The next largest I accumulation classes I found were Short-Duration Strategic Bond (£532,496k) and UK Special Situations (3I accumulation £322,609k). This ranking is not complete. I ran out of searches before I saw the I accumulation tables for the Strategic Bond Fund, High Income Fund, Corporate Bond Fund, Atlas Fund and some other funds. Any of those could rank in the top three.",
+    "funds": [
+     "Artemis US Select Fund",
+     "Artemis US Smaller Companies Fund",
+     "Artemis Monthly Distribution Fund"
+    ],
+    "number": null,
+    "funds_considered": [
+     "Artemis US Select Fund",
+     "Artemis US Smaller Companies Fund",
+     "Artemis Monthly Distribution Fund",
+     "Artemis Short-Duration Strategic Bond Fund",
+     "Artemis UK Special Situations Fund",
+     "Artemis US Extended Alpha Fund",
+     "Artemis SmartGARP Global Smaller Companies Fund",
+     "Artemis Atlas Fund (launched 2025, small)"
+    ],
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 141,
+      "quote": "Closing net asset value (£'000) 166,807 190,743 261,902 1,348,461 1,294,760 1,247,201"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 157,
+      "quote": "Closing net asset value (£'000) 1,114,770 1,080,757 826,492 28,710 17,929 5,095"
+     },
+     {
+      "file": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+      "page": 32,
+      "quote": "Closing net asset value (£'000) 555,874 365,976 294,464 906,428 476,851 352,297"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 79,
+      "quote": "Closing net asset value (£'000) 75,656 43,140 28,295 532,496 339,139 150,511"
+     }
+    ],
+    "confidence": "low",
+    "why_not_higher": "I did not see I accumulation NAVs for every fund (for example Strategic Bond, High Income, Corporate Bond, Income and Global Income). The search tool returns only five pages per query, so the ranking may be incomplete. The page 141 table header does not name the fund. I inferred US Select Fund from the contents page and the page 130 portfolio statement."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1130,
+   "read": 0,
+   "output": 120
+  },
+  {
+   "input": 2,
+   "write": 9942,
+   "read": 1130,
+   "output": 500
+  },
+  {
+   "input": 2,
+   "write": 14157,
+   "read": 11072,
+   "output": 381
+  },
+  {
+   "input": 2,
+   "write": 6774,
+   "read": 25229,
+   "output": 1343
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 32003,
+  "read": 37431,
+  "output": 2344
+ },
+ "seconds": 19.9,
+ "id": "H11",
+ "rep": 1,
+ "verdict": "wrong",
+ "given": "US Select, US Smaller Companies, Monthly Distribution",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 141,
+    "quote": "Closing net asset value (£'000) 166,807 190,743 261,902 1,348,461 1,294,760 1,247,201"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 157,
+    "quote": "Closing net asset value (£'000) 1,114,770 1,080,757 826,492 28,710 17,929 5,095"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 32,
+    "quote": "Closing net asset value (£'000) 555,874 365,976 294,464 906,428 476,851 352,297"
+   },
+   "page_id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p32",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 79,
+    "quote": "Closing net asset value (£'000) 75,656 43,140 28,295 532,496 339,139 150,511"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "Corporate Bond",
+  "SmartGARP Global Emerging Markets Equity",
+  "High Income",
+  "Strategic Bond"
+ ]
+}

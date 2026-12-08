@@ -1,0 +1,493 @@
+{
+ "question": "Of all the share classes that have a KIID in your documents, how many have an ongoing charges figure above 1.5%?",
+ "model": "claude-haiku-5-5",
+ "answer": {
+  "answerable": true,
+  "answer_text": "One share class has a KIID ongoing charges figure above 1.5%: the UK Special Situations Fund R Accumulation GBP class, at 1.610%. I found KIIDs for 10 share classes. Their ongoing charges are: UK Special Situations C Acc GBP 1.310%; UK Special Situations R Acc GBP 1.610%; UK Special Situations I Acc GBP 0.860%; UK Special Situations I Inc GBP 0.860%; US Extended Alpha I Acc GBP 0.890%; US Extended Alpha I Acc GBP Hedged 0.890%; Corporate Bond E Acc GBP 0.300%; Corporate Bond E Inc GBP 0.300%; SmartGARP Global Smaller Companies J Acc GBP 0.640%; SmartGARP Global Smaller Companies C Acc GBP 1.340%. The count is 1.",
+  "funds": [
+   "Artemis UK Special Situations Fund",
+   "Artemis US Extended Alpha Fund",
+   "Artemis Corporate Bond Fund",
+   "Artemis SmartGARP Global Smaller Companies Fund"
+  ],
+  "number": 1,
+  "share_class": "R Accumulation GBP (UK Special Situations Fund)",
+  "funds_considered": [
+   "Artemis UK Special Situations Fund",
+   "Artemis US Extended Alpha Fund",
+   "Artemis Corporate Bond Fund",
+   "Artemis SmartGARP Global Smaller Companies Fund"
+  ],
+  "sources": [
+   {
+    "file": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  1.610%"
+   },
+   {
+    "file": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  1.310%"
+   },
+   {
+    "file": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  1.340%"
+   },
+   {
+    "file": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  0.860%"
+   },
+   {
+    "file": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  0.890%"
+   },
+   {
+    "file": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  0.300%"
+   },
+   {
+    "file": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  0.640%"
+   }
+  ],
+  "confidence": "medium",
+  "why_not_higher": "I had only six searches, and each returned just five pages, so I may have missed some KIIDs in the document set. The count covers only the KIIDs my searches surfaced. The annual reports also show ongoing charges, but I counted only KIID share classes, as asked."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p27",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+  "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "I need to count the share classes with a KIID ongoing charges figure above 1.5%, and I'm limited to six searches. I'll start by searching for \"ongoing charges\" alongside \"KIID share class\"."
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "ongoing charges figure KIID share class",
+   "number": 1,
+   "results": [
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "ongoing charges",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p27",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 27
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 31
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "I'm working through the KIIDs in the documents, and so far I've found five share classes with their ongoing charges: UK Special Situations C, R, and I (both Acc and Inc), and US Extended Alpha I Acc GBP Hedged. I still need to search for any other KIIDs.\n\nI'm going to search for KIIDs using a few different queries to make sure I don't miss any."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "Key Investor Information ongoing charges entry charge exit charge",
+   "number": 3,
+   "results": [
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "KIID Artemis fund accumulation GBP ongoing charges performance fee",
+   "number": 4,
+   "results": [
+    {
+     "id": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "thinking",
+   "text": "I'm pulling together the KIID figures for the UK Special Situations and US Extended Alpha share classes. The fee levels run from 0.86% up to 1.61%, and one R class sits above the 1.5% mark.\n\nI'm going through the remaining KIID entries, covering the Corporate Bond and SmartGARP Global Smaller Companies share classes. Next I'll check whether other KIIDs exist under names like High Income, Strategic Bond, Atlas, or Emerging Markets, so I'm running a few more searches."
+  },
+  {
+   "n": 8,
+   "kind": "search",
+   "query": "Ongoing charges share class KIID UK Individual Professional accumulation distribution",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 80
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "search",
+   "query": "Charges accurate as at fund launch date class launch date ongoing charges 1.5%",
+   "number": 6,
+   "results": [
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "thinking",
+   "text": "I've run through all six searches now and have ten distinct share classes. Only the UK Special Situations R Acc is above 1.5% on ongoing charges, at 1.610%; the SmartGARP C Acc at 1.340% falls short, so the count is one. Search coverage was capped at six queries, so there could be other KIIDs I haven't surfaced, and I'd put my confidence at medium. I should list the KIIDs I did find."
+  },
+  {
+   "n": 11,
+   "kind": "answer",
+   "answer": {
+    "answerable": true,
+    "answer_text": "One share class has a KIID ongoing charges figure above 1.5%: the UK Special Situations Fund R Accumulation GBP class, at 1.610%. I found KIIDs for 10 share classes. Their ongoing charges are: UK Special Situations C Acc GBP 1.310%; UK Special Situations R Acc GBP 1.610%; UK Special Situations I Acc GBP 0.860%; UK Special Situations I Inc GBP 0.860%; US Extended Alpha I Acc GBP 0.890%; US Extended Alpha I Acc GBP Hedged 0.890%; Corporate Bond E Acc GBP 0.300%; Corporate Bond E Inc GBP 0.300%; SmartGARP Global Smaller Companies J Acc GBP 0.640%; SmartGARP Global Smaller Companies C Acc GBP 1.340%. The count is 1.",
+    "funds": [
+     "Artemis UK Special Situations Fund",
+     "Artemis US Extended Alpha Fund",
+     "Artemis Corporate Bond Fund",
+     "Artemis SmartGARP Global Smaller Companies Fund"
+    ],
+    "number": 1,
+    "share_class": "R Accumulation GBP (UK Special Situations Fund)",
+    "funds_considered": [
+     "Artemis UK Special Situations Fund",
+     "Artemis US Extended Alpha Fund",
+     "Artemis Corporate Bond Fund",
+     "Artemis SmartGARP Global Smaller Companies Fund"
+    ],
+    "sources": [
+     {
+      "file": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "Ongoing charges  1.610%"
+     },
+     {
+      "file": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "Ongoing charges  1.310%"
+     },
+     {
+      "file": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "Ongoing charges  1.340%"
+     },
+     {
+      "file": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "Ongoing charges  0.860%"
+     },
+     {
+      "file": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "Ongoing charges  0.890%"
+     },
+     {
+      "file": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "Ongoing charges  0.300%"
+     },
+     {
+      "file": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "Ongoing charges  0.640%"
+     }
+    ],
+    "confidence": "medium",
+    "why_not_higher": "I had only six searches, and each returned just five pages, so I may have missed some KIIDs in the document set. The count covers only the KIIDs my searches surfaced. The annual reports also show ongoing charges, but I counted only KIID share classes, as asked."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1120,
+   "read": 0,
+   "output": 179
+  },
+  {
+   "input": 2,
+   "write": 10855,
+   "read": 1120,
+   "output": 311
+  },
+  {
+   "input": 2,
+   "write": 14488,
+   "read": 11975,
+   "output": 481
+  },
+  {
+   "input": 2,
+   "write": 10807,
+   "read": 26463,
+   "output": 1553
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 37270,
+  "read": 39558,
+  "output": 2524
+ },
+ "seconds": 12.0,
+ "id": "H03",
+ "rep": 1,
+ "verdict": "wrong",
+ "given": "1",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  1.610%"
+   },
+   "page_id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  1.310%"
+   },
+   "page_id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  1.340%"
+   },
+   "page_id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  0.860%"
+   },
+   "page_id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  0.890%"
+   },
+   "page_id": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  0.300%"
+   },
+   "page_id": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  0.640%"
+   },
+   "page_id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "Atlas",
+  "High Income",
+  "Monthly Distribution",
+  "Short-Duration Strategic Bond",
+  "Strategic Bond",
+  "US Smaller Companies"
+ ]
+}

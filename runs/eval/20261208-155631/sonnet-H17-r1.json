@@ -1,0 +1,407 @@
+{
+ "question": "Of the funds in the Artemis Investment Funds ICVC annual report, which had the highest direct transaction costs for its I accumulation class in the year to 28 February 2026, and what were they?",
+ "model": "claude-sonnet-5-5",
+ "answer": {
+  "answerable": true,
+  "answer_text": "The highest I accumulation figure I found is for Artemis SmartGARP Global Emerging Markets Equity Fund. Its direct transaction costs were 0.13% for the year to 28 February 2026, or 0.33p per share. I could not check every fund in the report, so this may not be the highest. The other funds I saw were lower: US Smaller Companies at 0.03%, the fund on page 122 at (0.01)%, the fund on page 141 at 0.04%, and Short-Duration Strategic Bond and the fund on page 26 at nil. For the other funds I saw only portfolio-level transaction costs. The fund on page 90 had total portfolio costs of 0.15% (0.05% commission plus 0.10% taxes). That page is not labelled with a fund name, and I did not see its share-class tables. It is probably the SmartGARP fund, given the matching page range and the 0.13% class figure.",
+  "funds": [
+   "Artemis SmartGARP Global Emerging Markets Equity Fund"
+  ],
+  "number": 0.13,
+  "funds_considered": [
+   "Artemis SmartGARP Global Emerging Markets Equity Fund",
+   "Artemis US Smaller Companies Fund",
+   "Artemis Short-Duration Strategic Bond Fund",
+   "Artemis US Extended Alpha Fund",
+   "Artemis Pan-European Absolute Return Fund",
+   "Unnamed fund on page 26 (launched 9 July 2025)",
+   "Unnamed fund on page 122",
+   "Unnamed fund on page 141"
+  ],
+  "share_class": "I accumulation GBP",
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 100,
+    "quote": "* after direct transaction costs of (0.33) (0.19) (0.31)"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 100,
+    "quote": "Direct transaction costs  0.13%  0.09%  0.18%  0.13%  0.09%  0.18%"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 157,
+    "quote": "Direct transaction costs 0.03%  0.05%  0.04%  0.03%  0.05%  0.04%"
+   }
+  ],
+  "confidence": "low",
+  "why_not_higher": "The search limit stopped me from checking the I accumulation direct transaction costs of every fund in the report. Several funds, including the one on page 90 with high portfolio costs, were not seen with their share-class tables. Another fund could have a higher figure."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p133",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p149",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p90",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p114",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p115",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p56",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p149",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p114",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p100",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p89",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p22",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p32"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "search",
+   "query": "direct transaction costs I accumulation class year to 28 February 2026",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p133",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 133
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p149",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 149
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p90",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 90
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p114",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 114
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "Artemis Investment Funds ICVC annual report 28 February 2026 portfolio transaction costs",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p115",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 115
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p56",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 56
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p149",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 149
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 101
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p114",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 114
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "thinking",
+   "text": "This is turning out to be a hard comparison, with a lot of funds to sift through. I need tables that show direct transaction costs for the \"I\" accumulation share classes. One candidate so far is SmartGARP Global Emerging Markets at 0.13% for the QI/Z class, and I'm going to look for a few others, such as an Artemis emerging markets fund and a Korean option."
+  },
+  {
+   "n": 4,
+   "kind": "search",
+   "query": "I accumulation GBP comparative table direct transaction costs 0.20%",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p100",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 100
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 141
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "Artemis SmartGARP Global Emerging Markets Equity Fund I accumulation direct transaction costs",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 101
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p89",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 89
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 28
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 27
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Artemis European Opportunities Fund Global Select Fund I accumulation comparative table direct transaction costs",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 28
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 27
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "thinking",
+   "text": "I'm checking page 90's fund, which looks like SmartGARP Global Emerging Markets given its 1.5bn purchases, and its 0.13% DTC for the I accumulation class lines up with the 0.15% total transaction cost on that page. Next I'm going through the other funds with high costs, starting with Artemis UK Smaller Companies and Artemis Income.\n\nI'm listing the other Artemis and ICVC funds that could carry high costs, and I'm going to run one more search on the 0.10% to 0.12% direct transaction cost figures for I accumulation shares."
+  },
+  {
+   "n": 8,
+   "kind": "search",
+   "query": "I accumulation GBP direct transaction costs 0.15% 0.14% 0.16% 0.17% Artemis Global Emerging Markets UK Smaller Companies",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 27
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 101
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 28
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p22",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 22
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p32",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 32
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "thinking",
+   "text": "I've run out of useful searches. The strongest candidate is SmartGARP Global Emerging Markets at 0.13%, but my coverage of the options is incomplete. I'm leaning toward saying yes with low confidence, since the evidence is only partially verified."
+  },
+  {
+   "n": 10,
+   "kind": "answer",
+   "answer": {
+    "answerable": true,
+    "answer_text": "The highest I accumulation figure I found is for Artemis SmartGARP Global Emerging Markets Equity Fund. Its direct transaction costs were 0.13% for the year to 28 February 2026, or 0.33p per share. I could not check every fund in the report, so this may not be the highest. The other funds I saw were lower: US Smaller Companies at 0.03%, the fund on page 122 at (0.01)%, the fund on page 141 at 0.04%, and Short-Duration Strategic Bond and the fund on page 26 at nil. For the other funds I saw only portfolio-level transaction costs. The fund on page 90 had total portfolio costs of 0.15% (0.05% commission plus 0.10% taxes). That page is not labelled with a fund name, and I did not see its share-class tables. It is probably the SmartGARP fund, given the matching page range and the 0.13% class figure.",
+    "funds": [
+     "Artemis SmartGARP Global Emerging Markets Equity Fund"
+    ],
+    "number": 0.13,
+    "funds_considered": [
+     "Artemis SmartGARP Global Emerging Markets Equity Fund",
+     "Artemis US Smaller Companies Fund",
+     "Artemis Short-Duration Strategic Bond Fund",
+     "Artemis US Extended Alpha Fund",
+     "Artemis Pan-European Absolute Return Fund",
+     "Unnamed fund on page 26 (launched 9 July 2025)",
+     "Unnamed fund on page 122",
+     "Unnamed fund on page 141"
+    ],
+    "share_class": "I accumulation GBP",
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 100,
+      "quote": "* after direct transaction costs of (0.33) (0.19) (0.31)"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 100,
+      "quote": "Direct transaction costs  0.13%  0.09%  0.18%  0.13%  0.09%  0.18%"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 157,
+      "quote": "Direct transaction costs 0.03%  0.05%  0.04%  0.03%  0.05%  0.04%"
+     }
+    ],
+    "confidence": "low",
+    "why_not_higher": "The search limit stopped me from checking the I accumulation direct transaction costs of every fund in the report. Several funds, including the one on page 90 with high portfolio costs, were not seen with their share-class tables. Another fund could have a higher figure."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1145,
+   "read": 0,
+   "output": 147
+  },
+  {
+   "input": 2,
+   "write": 10335,
+   "read": 1145,
+   "output": 331
+  },
+  {
+   "input": 2,
+   "write": 18414,
+   "read": 11480,
+   "output": 542
+  },
+  {
+   "input": 2,
+   "write": 6548,
+   "read": 29894,
+   "output": 1185
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 36442,
+  "read": 42519,
+  "output": 2205
+ },
+ "seconds": 16.7,
+ "id": "H17",
+ "rep": 1,
+ "verdict": "right",
+ "given": "SmartGARP Global Emerging Markets Equity I accumulation GBP 0.13",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 100,
+    "quote": "* after direct transaction costs of (0.33) (0.19) (0.31)"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p100",
+   "on_page": false,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 100,
+    "quote": "Direct transaction costs  0.13%  0.09%  0.18%  0.13%  0.09%  0.18%"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p100",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 157,
+    "quote": "Direct transaction costs 0.03%  0.05%  0.04%  0.03%  0.05%  0.04%"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "Atlas",
+  "Corporate Bond",
+  "US Select"
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "question": "In the Artemis High Income Fund's annual report for the year to 7 August 2026, which unit class had the highest return after charges in that year, and what was it?",
+ "model": "claude-sonnet-5-5",
+ "answer": {
+  "answerable": true,
+  "answer_text": "The QI accumulation unit class had the highest return after charges in the year to 7 August 2026, at 6.52%. The other classes returned less: MI distribution 6.35%, QI distribution 6.40%, QC distribution 5.93% and QR distribution 5.75%.",
+  "funds": [
+   "Artemis High Income Fund"
+  ],
+  "number": 6.52,
+  "funds_considered": [
+   "Artemis High Income Fund"
+  ],
+  "share_class": "QI accumulation",
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+    "page": 29,
+    "quote": "Return after charges  6.35%  10.34%  12.39%  5.93%  9.94%  11.96%"
+   },
+   {
+    "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+    "page": 29,
+    "quote": "Return after charges  6.40%  10.42%  12.45%  6.52%  10.63%  12.76%"
+   },
+   {
+    "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+    "page": 30,
+    "quote": "Return after charges  5.75%  9.74%  11.75%"
+   }
+  ],
+  "confidence": "high",
+  "why_not_higher": "Nothing significant. The five classes listed in the report's unit class note all appear in the comparative tables."
+ },
+ "stop": "answered",
+ "searches": 2,
+ "pages_returned": [
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p19",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p26",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p28",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p22",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p30",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p29",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p32",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p32",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "search",
+   "query": "Artemis High Income Fund annual report 7 August 2026 return after charges by unit class",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p19",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 19
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 31
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p26",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p28",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 28
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p22",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "text",
+   "text": "Comparative tables on pages 29-30 have \"return after charges\"."
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "Artemis High Income Fund comparative tables \"Return after charges\" distribution units accumulation units",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p30",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 30
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p32",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 32
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p32",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 32
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 27
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "answer",
+   "answer": {
+    "answerable": true,
+    "answer_text": "The QI accumulation unit class had the highest return after charges in the year to 7 August 2026, at 6.52%. The other classes returned less: MI distribution 6.35%, QI distribution 6.40%, QC distribution 5.93% and QR distribution 5.75%.",
+    "funds": [
+     "Artemis High Income Fund"
+    ],
+    "number": 6.52,
+    "funds_considered": [
+     "Artemis High Income Fund"
+    ],
+    "share_class": "QI accumulation",
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+      "page": 29,
+      "quote": "Return after charges  6.35%  10.34%  12.39%  5.93%  9.94%  11.96%"
+     },
+     {
+      "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+      "page": 29,
+      "quote": "Return after charges  6.40%  10.42%  12.45%  6.52%  10.63%  12.76%"
+     },
+     {
+      "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+      "page": 30,
+      "quote": "Return after charges  5.75%  9.74%  11.75%"
+     }
+    ],
+    "confidence": "high",
+    "why_not_higher": "Nothing significant. The five classes listed in the report's unit class note all appear in the comparative tables."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1132,
+   "read": 0,
+   "output": 76
+  },
+  {
+   "input": 2,
+   "write": 4249,
+   "read": 1132,
+   "output": 100
+  },
+  {
+   "input": 2,
+   "write": 6377,
+   "read": 5381,
+   "output": 651
+  }
+ ],
+ "total": {
+  "input": 8,
+  "write": 11758,
+  "read": 6513,
+  "output": 827
+ },
+ "seconds": 5.8,
+ "id": "H19",
+ "rep": 1,
+ "verdict": "right",
+ "given": "High Income QI accumulation 6.52",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+    "page": 29,
+    "quote": "Return after charges  6.35%  10.34%  12.39%  5.93%  9.94%  11.96%"
+   },
+   "page_id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p29",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+    "page": 29,
+    "quote": "Return after charges  6.40%  10.42%  12.45%  6.52%  10.63%  12.76%"
+   },
+   "page_id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p29",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+    "page": 30,
+    "quote": "Return after charges  5.75%  9.74%  11.75%"
+   },
+   "page_id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p30",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": []
+}

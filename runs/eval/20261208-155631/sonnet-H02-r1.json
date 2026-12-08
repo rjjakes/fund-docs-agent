@@ -1,0 +1,462 @@
+{
+ "question": "How many funds in the Artemis Investment Funds ICVC annual report for the year to 28 February 2026 were in the first quartile of their sector over one year?",
+ "model": "claude-sonnet-5-5",
+ "answer": {
+  "answerable": true,
+  "answer_text": "At least 5 funds were first quartile over one year, based on the pages I could check. These are Artemis Corporate Bond, SmartGARP Global Emerging Markets Equity, US Extended Alpha, US Select and US Smaller Companies. I could not see the performance table for Artemis Short-Duration Strategic Bond Fund, so the true count could be 6. Artemis Atlas Fund launched on 9 July 2025, so it has no one-year record, and I saw no sector quartile for it. Pan-European Absolute Return closed in 2020, and Positive Future closed on 5 September 2025. Quartile is for the primary share class (class I accumulation).",
+  "funds": [
+   "Artemis Corporate Bond Fund",
+   "Artemis SmartGARP Global Emerging Markets Equity Fund",
+   "Artemis US Extended Alpha Fund",
+   "Artemis US Select Fund",
+   "Artemis US Smaller Companies Fund"
+  ],
+  "number": 5,
+  "funds_considered": [
+   "Artemis Atlas Fund",
+   "Artemis Corporate Bond Fund",
+   "Artemis Pan-European Absolute Return Fund (closed)",
+   "Artemis Short-Duration Strategic Bond Fund",
+   "Artemis SmartGARP Global Emerging Markets Equity Fund",
+   "Artemis US Extended Alpha Fund",
+   "Artemis US Select Fund",
+   "Artemis US Smaller Companies Fund",
+   "Artemis Positive Future Fund (closed)"
+  ],
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 51,
+    "quote": "Quartile  1  2  1  1  2"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 102,
+    "quote": "Quartile  1  1  1  1  1  1"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 123,
+    "quote": "Quartile  1  2  2  2  1  1"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 142,
+    "quote": "Quartile  1  1  2  1  1  1"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 158,
+    "quote": "Quartile  1  1  2  1  1  1"
+   }
+  ],
+  "confidence": "low",
+  "why_not_higher": "I never saw the performance and quartile table for Artemis Short-Duration Strategic Bond Fund; I ran out of searches. If it was first quartile over one year, the count would be 6. I also did not see any sector quartile for Atlas, which is under a year old."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p158",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p52",
+  "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Atlas-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p143",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p5",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p52",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p103",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p48",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p13",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p11",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p52",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p61",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "search",
+   "query": "Artemis Investment Funds ICVC annual report 28 February 2026 first quartile of sector over one year",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p158",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 158
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "thinking",
+   "text": "I'm going through a document of many funds, so I'll look for a summary page first, searching for the fund performance summary quartile section. Then I'll check the column order for the time periods, since the 1-year figure sits in a different spot than I first assumed.\n\nI'm confirming that the six values map to the headers, so the 1-year figure is the fifth one. With that settled, I'll look for a summary page in the report."
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "number of funds in first quartile over one year summary of fund performance",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p52",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 52
+    },
+    {
+     "id": "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Atlas-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Atlas-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p143",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 143
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "search",
+   "query": "Artemis Investment Funds ICVC investment report: funds delivered first quartile performance over one year",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 5
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p5",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 5
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p52",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 52
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p103",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 103
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p48",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 48
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "thinking",
+   "text": "I'm going through the eight sub-funds to pin down which ones they are. The list includes Atlas, Corporate Bond, Positive Future, Pan-European Absolute Return (closed in 2020 but still listed), SmartGARP Global Emerging Markets, and US Extended Alpha, which makes six names so far.\n\nI'm checking the 1-year quartile for each remaining fund: Corporate Bond, SmartGARP GEM, US Select, US Extended Alpha, and US Smaller Companies all come out at 1, while Atlas is too new and Positive Future is closed. That gives five active funds, but I want to confirm there are no others I've missed, such as a SmartGARP Global Equity, so I'll look up the Atlas performance and the full sub-fund list."
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Artemis Atlas Fund investment review performance position in sector quartile",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p13",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 13
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 5
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "search",
+   "query": "Artemis Investment Funds ICVC contents sub-funds list Positive Future Fund Atlas Fund SmartGARP",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 5
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p11",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 11
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p52",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 52
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "thinking",
+   "text": "The Short-Duration Strategic Bond Fund hasn't shown up yet, which would make it the eighth fund in the list. I'll search for its performance next, and I'll note that Atlas has no sector since it's an absolute return fund, so it likely has no quartile to report."
+  },
+  {
+   "n": 9,
+   "kind": "search",
+   "query": "Artemis Short-Duration Strategic Bond Fund class I accumulation performance position in sector quartile",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 31
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p61",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 61
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "thinking",
+   "text": "I've run out of searches without finding the Short-Duration quartile page, so I can't verify that fund's ranking. The Atlas fund probably has no quartile listed either. I can confirm at least five funds, so I'll need to give a number with a caveat and mark my confidence as medium to low.\n\nI'm settling on five confirmed funds and flagging the Short-Duration figure as unverified, with my confidence at low."
+  },
+  {
+   "n": 11,
+   "kind": "answer",
+   "answer": {
+    "answerable": true,
+    "answer_text": "At least 5 funds were first quartile over one year, based on the pages I could check. These are Artemis Corporate Bond, SmartGARP Global Emerging Markets Equity, US Extended Alpha, US Select and US Smaller Companies. I could not see the performance table for Artemis Short-Duration Strategic Bond Fund, so the true count could be 6. Artemis Atlas Fund launched on 9 July 2025, so it has no one-year record, and I saw no sector quartile for it. Pan-European Absolute Return closed in 2020, and Positive Future closed on 5 September 2025. Quartile is for the primary share class (class I accumulation).",
+    "funds": [
+     "Artemis Corporate Bond Fund",
+     "Artemis SmartGARP Global Emerging Markets Equity Fund",
+     "Artemis US Extended Alpha Fund",
+     "Artemis US Select Fund",
+     "Artemis US Smaller Companies Fund"
+    ],
+    "number": 5,
+    "funds_considered": [
+     "Artemis Atlas Fund",
+     "Artemis Corporate Bond Fund",
+     "Artemis Pan-European Absolute Return Fund (closed)",
+     "Artemis Short-Duration Strategic Bond Fund",
+     "Artemis SmartGARP Global Emerging Markets Equity Fund",
+     "Artemis US Extended Alpha Fund",
+     "Artemis US Select Fund",
+     "Artemis US Smaller Companies Fund",
+     "Artemis Positive Future Fund (closed)"
+    ],
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 51,
+      "quote": "Quartile  1  2  1  1  2"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 102,
+      "quote": "Quartile  1  1  1  1  1  1"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 123,
+      "quote": "Quartile  1  2  2  2  1  1"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 142,
+      "quote": "Quartile  1  1  2  1  1  1"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 158,
+      "quote": "Quartile  1  1  2  1  1  1"
+     }
+    ],
+    "confidence": "low",
+    "why_not_higher": "I never saw the performance and quartile table for Artemis Short-Duration Strategic Bond Fund; I ran out of searches. If it was first quartile over one year, the count would be 6. I also did not see any sector quartile for Atlas, which is under a year old."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1133,
+   "read": 0,
+   "output": 82
+  },
+  {
+   "input": 2,
+   "write": 3716,
+   "read": 1133,
+   "output": 357
+  },
+  {
+   "input": 2,
+   "write": 11828,
+   "read": 4849,
+   "output": 537
+  },
+  {
+   "input": 2,
+   "write": 11861,
+   "read": 16677,
+   "output": 214
+  },
+  {
+   "input": 2,
+   "write": 5002,
+   "read": 28538,
+   "output": 1348
+  }
+ ],
+ "total": {
+  "input": 12,
+  "write": 33540,
+  "read": 51197,
+  "output": 2538
+ },
+ "seconds": 17.9,
+ "id": "H02",
+ "rep": 1,
+ "verdict": "right",
+ "given": "5",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 51,
+    "quote": "Quartile  1  2  1  1  2"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 102,
+    "quote": "Quartile  1  1  1  1  1  1"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 123,
+    "quote": "Quartile  1  2  2  2  1  1"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 142,
+    "quote": "Quartile  1  1  2  1  1  1"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 158,
+    "quote": "Quartile  1  1  2  1  1  1"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p158",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": []
+}

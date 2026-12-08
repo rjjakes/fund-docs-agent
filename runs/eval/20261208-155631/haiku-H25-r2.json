@@ -1,0 +1,338 @@
+{
+ "question": "In the Artemis SmartGARP Global Smaller Companies Fund's annual report for the year to 30 April 2026, which unit class had the lowest operating charges in that year, and what were they?",
+ "model": "claude-haiku-5-5",
+ "answer": {
+  "answer_text": "The lowest operating charges in the year to 30 April 2026 were 0.56%, shared by two unit classes: J distribution and J accumulation. The other classes were higher: I distribution and I accumulation at 0.80%, C accumulation at 1.26%, and R accumulation at 1.56%. The comparative tables give these as operating charges for 2026, and the ongoing charges table on page 29 gives the same 0.56% figures.",
+  "answerable": true,
+  "number": 0.56,
+  "funds": [
+   "Artemis SmartGARP Global Smaller Companies Fund"
+  ],
+  "share_class": "J distribution and J accumulation",
+  "funds_considered": [
+   "Artemis SmartGARP Global Smaller Companies Fund"
+  ],
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 27,
+    "quote": "4J distribution  Operating charges  0.80%  0.89%  0.89%  0.56%  0.64%  0.64%"
+   },
+   {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 28,
+    "quote": "5J accumulation  6R accumulation"
+   },
+   {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 28,
+    "quote": "Operating charges  0.56%  0.64%  0.64%  1.56%  1.64%  1.64%"
+   },
+   {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 29,
+    "quote": "J distribution  0.560%"
+   }
+  ],
+  "confidence": "high",
+  "why_not_higher": "The lowest figure is tied between two classes, so there is no single class to name. The figures come from the comparative tables and the ongoing charges table in the annual report, which I read from search excerpts rather than the full pages."
+ },
+ "stop": "answered",
+ "searches": 4,
+ "pages_returned": [
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p1",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p5",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p11",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p1",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p17",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p8",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p20",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p25",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p32",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p29",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p30",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p32"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "I'm looking at a question about a specific fund's annual report, so I need to find that document first. I'll start by running a search for it."
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "Artemis SmartGARP Global Smaller Companies Fund operating charges",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p1",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p5",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 5
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p11",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 11
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "SmartGARP Global Smaller Companies annual report year to 30 April 2026",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p1",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p17",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 17
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p8",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 8
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p20",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "I'm checking the page 29 table for ongoing charges as at 30 April 2026. J distribution and J accumulation are the lowest at 0.560%. I'm wondering whether a per-class table with the prior year figures, perhaps in the operating charges note, would give a fuller answer.\n\nI'm checking the financial statements for a per-class operating charges figure, in case the year-end number differs from the 12-month ongoing charges on page 29. The ongoing charges note on that page is for the preceding 12 months, so I'll run one more search for an operating charges section to see whether the J class has another figure."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "ongoing charges figure unit class J accumulation R accumulation annual management charge",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p25",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 25
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 28
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "thinking",
+   "text": "I'm pulling the operating charges from the comparative tables on page 28, where the 2026 figures are listed for the J and R accumulation classes. I still need the remaining classes, C, I, and J distribution, so I'll check page 27 next to confirm them.\n\nNow I'm checking the J distribution operating charges. The ongoing charges figure already shows 0.560% for it, but I want to confirm against the comparative table on page 27, and I still have one search left to spend on that."
+  },
+  {
+   "n": 7,
+   "kind": "search",
+   "query": "comparative tables J distribution I distribution operating charges 2026 closing net asset value per unit",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 27
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p32",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 32
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p30",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 30
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p32",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 32
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "thinking",
+   "text": "The 2026 operating charges are in: C acc 1.26%, I acc and I dist both 0.80%, J acc and J dist both 0.56%, and R acc 1.56%. The lowest is a tie between J accumulation and J distribution at 0.56%, so my answer is those two classes."
+  },
+  {
+   "n": 9,
+   "kind": "answer",
+   "answer": {
+    "answer_text": "The lowest operating charges in the year to 30 April 2026 were 0.56%, shared by two unit classes: J distribution and J accumulation. The other classes were higher: I distribution and I accumulation at 0.80%, C accumulation at 1.26%, and R accumulation at 1.56%. The comparative tables give these as operating charges for 2026, and the ongoing charges table on page 29 gives the same 0.56% figures.",
+    "answerable": true,
+    "number": 0.56,
+    "funds": [
+     "Artemis SmartGARP Global Smaller Companies Fund"
+    ],
+    "share_class": "J distribution and J accumulation",
+    "funds_considered": [
+     "Artemis SmartGARP Global Smaller Companies Fund"
+    ],
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+      "page": 27,
+      "quote": "4J distribution  Operating charges  0.80%  0.89%  0.89%  0.56%  0.64%  0.64%"
+     },
+     {
+      "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+      "page": 28,
+      "quote": "5J accumulation  6R accumulation"
+     },
+     {
+      "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+      "page": 28,
+      "quote": "Operating charges  0.56%  0.64%  0.64%  1.56%  1.64%  1.64%"
+     },
+     {
+      "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+      "page": 29,
+      "quote": "J distribution  0.560%"
+     }
+    ],
+    "confidence": "high",
+    "why_not_higher": "The lowest figure is tied between two classes, so there is no single class to name. The figures come from the comparative tables and the ongoing charges table in the annual report, which I read from search excerpts rather than the full pages."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 0,
+   "read": 1145,
+   "output": 174
+  },
+  {
+   "input": 2,
+   "write": 9675,
+   "read": 1145,
+   "output": 370
+  },
+  {
+   "input": 2,
+   "write": 5312,
+   "read": 10820,
+   "output": 340
+  },
+  {
+   "input": 2,
+   "write": 6617,
+   "read": 16132,
+   "output": 1016
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 21604,
+  "read": 29242,
+  "output": 1900
+ },
+ "seconds": 10.5,
+ "id": "H25",
+ "rep": 2,
+ "verdict": "right",
+ "given": "SmartGARP Global Smaller Companies J distribution and J accumulation 0.56",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 27,
+    "quote": "4J distribution  Operating charges  0.80%  0.89%  0.89%  0.56%  0.64%  0.64%"
+   },
+   "page_id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+   "on_page": false,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 28,
+    "quote": "5J accumulation  6R accumulation"
+   },
+   "page_id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 28,
+    "quote": "Operating charges  0.56%  0.64%  0.64%  1.56%  1.64%  1.64%"
+   },
+   "page_id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 29,
+    "quote": "J distribution  0.560%"
+   },
+   "page_id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": []
+}

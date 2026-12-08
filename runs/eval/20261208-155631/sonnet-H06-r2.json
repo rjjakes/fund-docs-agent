@@ -1,0 +1,426 @@
+{
+ "question": "Of the Artemis funds that have their own annual report, not the Investment Funds ICVC report, how many had direct transaction costs above 0.10% for their I accumulation class in their latest financial year?",
+ "model": "claude-sonnet-5-5",
+ "answer": {
+  "answerable": true,
+  "answer_text": "Three of the stand-alone Artemis fund reports I found show an I accumulation class with direct transaction costs above 0.10%. They are Artemis UK Special Situations Fund (0.18%), Artemis SmartGARP Global Smaller Companies Fund (0.13%) and Artemis Monthly Distribution Fund (0.11%). I did not see an I accumulation table for Artemis High Income Fund or Artemis Strategic Bond Fund. For High Income, a 4QR distribution class shows nil direct transaction costs in 2026. I assumed the same for High Income's I accumulation class, since the classes in a fund tend to share one figure, but I did not check it. I did not look at Strategic Bond's costs at all, so I also assumed it is below 0.10%. Other stand-alone reports may also exist that my searches did not surface.",
+  "funds": [
+   "Artemis UK Special Situations Fund",
+   "Artemis SmartGARP Global Smaller Companies Fund",
+   "Artemis Monthly Distribution Fund"
+  ],
+  "number": 3,
+  "funds_considered": [
+   "Artemis UK Special Situations Fund",
+   "Artemis SmartGARP Global Smaller Companies Fund",
+   "Artemis Monthly Distribution Fund",
+   "Artemis High Income Fund",
+   "Artemis Strategic Bond Fund"
+  ],
+  "share_class": "I accumulation",
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 22,
+    "quote": "Direct transaction costs  0.18%  0.17%  0.16%  0.18%  0.17%  0.16%"
+   },
+   {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 27,
+    "quote": "Direct transaction costs  0.13%  0.10%  0.10%  0.13%  0.10%  0.10%"
+   },
+   {
+    "file": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 32,
+    "quote": "Direct transaction costs  0.11%  0.12%  0.06%  0.11%  0.12%  0.06%"
+   },
+   {
+    "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+    "page": 30,
+    "quote": "Direct transaction costs  –  0.01%  (0.01)%"
+   }
+  ],
+  "confidence": "low",
+  "why_not_higher": "I did not see the I accumulation comparative tables for High Income or Strategic Bond. I could not confirm that these are the only stand-alone Artemis annual reports. The six-search limit stopped me from checking further."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p13",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p7",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p7",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p8",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p9",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p7",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p7",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p8",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p9",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p7",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p30",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p30",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p32",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p22"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "I'm going to start by searching, and I want to work out which Artemis funds publish their own annual report."
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "Artemis annual report direct transaction costs I accumulation",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 101
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "Artemis Funds (Lux) or Artemis Global Income annual report",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p13",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 13
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "search",
+   "query": "Artemis fund annual report and financial statements for the year ended",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 5
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p7",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 7
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p7",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 7
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p8",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 8
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p9",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "thinking",
+   "text": "I've got four standalone reports so far: Monthly Distribution, High Income, Strategic Bond, and SmartGARP Global Smaller Companies. There may be a few more, like an Income or Global Income report or UK Select, so I'll keep searching."
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Independent auditor's report to the unitholders of the Artemis Fund",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p7",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 7
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p7",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 7
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p8",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 8
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p9",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 9
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p7",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "search",
+   "query": "Artemis Income Fund annual report comparative tables I accumulation direct transaction costs",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p30",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 30
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "thinking",
+   "text": "I've got five standalone funds so far: High Income, Monthly Distribution, Strategic Bond, SmartGARP Global Smaller Companies, and UK Special Situations, and there may be more. I only have one search left, so I'll try one query for the I accumulation direct transaction costs of these funds."
+  },
+  {
+   "n": 9,
+   "kind": "search",
+   "query": "Comparative tables I accumulation units direct transaction costs Artemis Fund unit annual report",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p30",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 30
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 28
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p32",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 32
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 27
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p22",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 22
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "thinking",
+   "text": "I'm checking the distribution accumulation figures for each fund. The Monthly Distribution I accumulation sits at 0.11%, above the 0.10 threshold, and SmartGARP GSC and UK Special Situations show 0.13% and 0.18%. For High Income I haven't found an accumulation figure yet, and its DTC yield looks close to zero, while Strategic Bond is probably zero but I can't confirm it.\n\nI'm still weighing whether the accumulation share class matches the distribution rate for these funds. I'd expect the same DTC figure for the I accumulation class, and Strategic Bond probably sits at zero too, but I can't confirm that from what's in front of me. Given the gaps, I'll answer with medium confidence and note that other standalone funds may also exist that I haven't checked."
+  },
+  {
+   "n": 11,
+   "kind": "answer",
+   "answer": {
+    "answerable": true,
+    "answer_text": "Three of the stand-alone Artemis fund reports I found show an I accumulation class with direct transaction costs above 0.10%. They are Artemis UK Special Situations Fund (0.18%), Artemis SmartGARP Global Smaller Companies Fund (0.13%) and Artemis Monthly Distribution Fund (0.11%). I did not see an I accumulation table for Artemis High Income Fund or Artemis Strategic Bond Fund. For High Income, a 4QR distribution class shows nil direct transaction costs in 2026. I assumed the same for High Income's I accumulation class, since the classes in a fund tend to share one figure, but I did not check it. I did not look at Strategic Bond's costs at all, so I also assumed it is below 0.10%. Other stand-alone reports may also exist that my searches did not surface.",
+    "funds": [
+     "Artemis UK Special Situations Fund",
+     "Artemis SmartGARP Global Smaller Companies Fund",
+     "Artemis Monthly Distribution Fund"
+    ],
+    "number": 3,
+    "funds_considered": [
+     "Artemis UK Special Situations Fund",
+     "Artemis SmartGARP Global Smaller Companies Fund",
+     "Artemis Monthly Distribution Fund",
+     "Artemis High Income Fund",
+     "Artemis Strategic Bond Fund"
+    ],
+    "share_class": "I accumulation",
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+      "page": 22,
+      "quote": "Direct transaction costs  0.18%  0.17%  0.16%  0.18%  0.17%  0.16%"
+     },
+     {
+      "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+      "page": 27,
+      "quote": "Direct transaction costs  0.13%  0.10%  0.10%  0.13%  0.10%  0.10%"
+     },
+     {
+      "file": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+      "page": 32,
+      "quote": "Direct transaction costs  0.11%  0.12%  0.06%  0.11%  0.12%  0.06%"
+     },
+     {
+      "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+      "page": 30,
+      "quote": "Direct transaction costs  –  0.01%  (0.01)%"
+     }
+    ],
+    "confidence": "low",
+    "why_not_higher": "I did not see the I accumulation comparative tables for High Income or Strategic Bond. I could not confirm that these are the only stand-alone Artemis annual reports. The six-search limit stopped me from checking further."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 0,
+   "read": 1146,
+   "output": 233
+  },
+  {
+   "input": 2,
+   "write": 20024,
+   "read": 1146,
+   "output": 222
+  },
+  {
+   "input": 2,
+   "write": 14193,
+   "read": 21170,
+   "output": 190
+  },
+  {
+   "input": 2,
+   "write": 5977,
+   "read": 35363,
+   "output": 1361
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 40194,
+  "read": 58825,
+  "output": 2006
+ },
+ "seconds": 16.7,
+ "id": "H06",
+ "rep": 2,
+ "verdict": "right",
+ "given": "3",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 22,
+    "quote": "Direct transaction costs  0.18%  0.17%  0.16%  0.18%  0.17%  0.16%"
+   },
+   "page_id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p22",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 27,
+    "quote": "Direct transaction costs  0.13%  0.10%  0.10%  0.13%  0.10%  0.10%"
+   },
+   "page_id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p27",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 32,
+    "quote": "Direct transaction costs  0.11%  0.12%  0.06%  0.11%  0.12%  0.06%"
+   },
+   "page_id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p32",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+    "page": 30,
+    "quote": "Direct transaction costs  –  0.01%  (0.01)%"
+   },
+   "page_id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p30",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": []
+}

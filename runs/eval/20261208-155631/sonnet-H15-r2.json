@@ -1,0 +1,398 @@
+{
+ "question": "Of all the share and unit classes in the latest annual reports in your documents, which had the highest ongoing charges, and in which fund?",
+ "model": "claude-sonnet-5-5",
+ "answer": {
+  "answerable": true,
+  "answer_text": "The highest ongoing charge I found is 1.610%. It is for the R accumulation units of Artemis UK Special Situations Fund, in the annual report to 31 December 2025. The next highest were R distribution and R accumulation in Artemis Monthly Distribution Fund (1.590%) and R accumulation in Artemis SmartGARP Global Smaller Companies Fund (1.560%). The pages I saw for the other annual reports gave lower figures. These were Artemis Strategic Bond Fund (1.090% at most) and the funds in the Artemis Investment Funds ICVC report. I could not run a full check of every fund and class, so a higher figure could exist on a page I did not see.",
+  "funds": [
+   "Artemis UK Special Situations Fund"
+  ],
+  "number": 1.61,
+  "funds_considered": [
+   "Artemis UK Special Situations Fund",
+   "Artemis Monthly Distribution Fund",
+   "Artemis SmartGARP Global Smaller Companies Fund",
+   "Artemis Strategic Bond Fund",
+   "Artemis SmartGARP Global Emerging Markets Equity Fund",
+   "Artemis Short-Duration Strategic Bond Fund",
+   "Artemis US Smaller Companies Fund",
+   "Artemis Investment Funds ICVC other sub-funds (partially)"
+  ],
+  "share_class": "R accumulation",
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 23,
+    "quote": "R accumulation  1.610% Artemis"
+   },
+   {
+    "file": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 34,
+    "quote": "R distribution  1.590% Distribution"
+   },
+   {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 29,
+    "quote": "R accumulation  1.560%"
+   }
+  ],
+  "confidence": "medium",
+  "why_not_higher": "I used all six searches and only saw the ongoing charges tables for some of the funds. The large ICVC report covers many sub-funds, and I did not see every one of its tables. Other funds with R or similar classes could have a higher figure."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p49",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "KIID_Artemis-Strategic-Bond-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Monthly-Distribution-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p155",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p77",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p24",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+  "KIID_Artemis-High-Income-Fund-I-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-High-Income-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+  "KIID_Artemis-Monthly-Distribution-Fund-R-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+  "KIID_Artemis-Monthly-Distribution-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Monthly-Distribution-Fund-C-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP-Hedged_12-01-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "search",
+   "query": "ongoing charges figure highest share class",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p49",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 49
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 141
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "ongoing charges Class R accumulation units",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "KIID_Artemis-Strategic-Bond-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Strategic-Bond-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Monthly-Distribution-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Monthly-Distribution-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "annual report ongoing charges table by share class",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p155",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 155
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p77",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 77
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p24",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 24
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 80
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "I'm going through a lot of fund reports to find which ones have the highest ongoing charges. R share classes usually run around 1.6%, so I'll search for those figures across the different funds."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "Ongoing charges R distribution R accumulation 1.7%",
+   "number": 4,
+   "results": [
+    {
+     "id": "KIID_Artemis-High-Income-Fund-I-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-High-Income-Fund-I-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-High-Income-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-High-Income-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23
+    },
+    {
+     "id": "KIID_Artemis-Monthly-Distribution-Fund-R-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Monthly-Distribution-Fund-R-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Ongoing charges Class R accumulation 1.8% 31 December 2025 fund performance",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23
+    },
+    {
+     "id": "KIID_Artemis-Monthly-Distribution-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Monthly-Distribution-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Monthly-Distribution-Fund-C-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Monthly-Distribution-Fund-C-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP-Hedged_12-01-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP-Hedged_12-01-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "search",
+   "query": "Ongoing charges shows the annual operating expenses of each unit class R accumulation 1.610%",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "thinking",
+   "text": "I've run out of searches, so I'm working with what I found. The best match is the UK Special Situations R accumulation share at 1.610%, ahead of Monthly Distribution R at 1.590% and SmartGARP Global Smaller R at 1.560%. The documents appear to cover the ICVC umbrella and several sub-funds, though there may be others I didn't see. I'll answer with medium confidence."
+  },
+  {
+   "n": 9,
+   "kind": "answer",
+   "answer": {
+    "answerable": true,
+    "answer_text": "The highest ongoing charge I found is 1.610%. It is for the R accumulation units of Artemis UK Special Situations Fund, in the annual report to 31 December 2025. The next highest were R distribution and R accumulation in Artemis Monthly Distribution Fund (1.590%) and R accumulation in Artemis SmartGARP Global Smaller Companies Fund (1.560%). The pages I saw for the other annual reports gave lower figures. These were Artemis Strategic Bond Fund (1.090% at most) and the funds in the Artemis Investment Funds ICVC report. I could not run a full check of every fund and class, so a higher figure could exist on a page I did not see.",
+    "funds": [
+     "Artemis UK Special Situations Fund"
+    ],
+    "number": 1.61,
+    "funds_considered": [
+     "Artemis UK Special Situations Fund",
+     "Artemis Monthly Distribution Fund",
+     "Artemis SmartGARP Global Smaller Companies Fund",
+     "Artemis Strategic Bond Fund",
+     "Artemis SmartGARP Global Emerging Markets Equity Fund",
+     "Artemis Short-Duration Strategic Bond Fund",
+     "Artemis US Smaller Companies Fund",
+     "Artemis Investment Funds ICVC other sub-funds (partially)"
+    ],
+    "share_class": "R accumulation",
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+      "page": 23,
+      "quote": "R accumulation  1.610% Artemis"
+     },
+     {
+      "file": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+      "page": 34,
+      "quote": "R distribution  1.590% Distribution"
+     },
+     {
+      "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+      "page": 29,
+      "quote": "R accumulation  1.560%"
+     }
+    ],
+    "confidence": "medium",
+    "why_not_higher": "I used all six searches and only saw the ongoing charges tables for some of the funds. The large ICVC report covers many sub-funds, and I did not see every one of its tables. Other funds with R or similar classes could have a higher figure."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1124,
+   "read": 0,
+   "output": 174
+  },
+  {
+   "input": 2,
+   "write": 15179,
+   "read": 1124,
+   "output": 361
+  },
+  {
+   "input": 2,
+   "write": 16910,
+   "read": 16303,
+   "output": 1099
+  }
+ ],
+ "total": {
+  "input": 8,
+  "write": 33213,
+  "read": 17427,
+  "output": 1634
+ },
+ "seconds": 13.8,
+ "id": "H15",
+ "rep": 2,
+ "verdict": "right",
+ "given": "UK Special Situations R accumulation 1.61",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 23,
+    "quote": "R accumulation  1.610% Artemis"
+   },
+   "page_id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 34,
+    "quote": "R distribution  1.590% Distribution"
+   },
+   "page_id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 29,
+    "quote": "R accumulation  1.560%"
+   },
+   "page_id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "Atlas",
+  "Corporate Bond",
+  "US Extended Alpha",
+  "US Select",
+  "High Income"
+ ]
+}

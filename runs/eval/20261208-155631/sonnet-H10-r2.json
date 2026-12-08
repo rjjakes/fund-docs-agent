@@ -1,0 +1,402 @@
+{
+ "question": "Of the Artemis funds that have a KIID in your documents, which three were launched first, oldest first?",
+ "model": "claude-sonnet-5-5",
+ "answer": {
+  "answerable": false,
+  "answer_text": "I can't give the full top three, because I couldn't find a launch date for one fund with a KIID. The funds with KIIDs that I found are Artemis UK Special Situations, Artemis SmartGARP Global Smaller Companies (formerly Artemis Global Select), Artemis US Smaller Companies and Artemis Atlas. I found launch dates for three of them. UK Special Situations was launched on 9 March 2000. SmartGARP Global Smaller Companies was launched on 16 June 2011. Atlas was launched on 9 July 2025. I could not see the launch date for US Smaller Companies, because only page 1 of its KIID came back and the launch date is on page 2. So UK Special Situations is definitely the oldest. US Smaller Companies might rank second or third, and I can't place it. If it was launched after June 2011, the order would be UK Special Situations, SmartGARP Global Smaller Companies, then US Smaller Companies. I also can't rule out other funds with KIIDs, such as Strategic Bond or Monthly Distribution, that my searches didn't return.",
+  "funds": [
+   "Artemis UK Special Situations Fund",
+   "Artemis SmartGARP Global Smaller Companies Fund"
+  ],
+  "number": null,
+  "funds_considered": [
+   "Artemis UK Special Situations Fund",
+   "Artemis SmartGARP Global Smaller Companies Fund",
+   "Artemis US Smaller Companies Fund",
+   "Artemis Atlas Fund"
+  ],
+  "sources": [
+   {
+    "file": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Fund launch date: 9 March 2000."
+   },
+   {
+    "file": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Fund launch date: 16 June 2011."
+   },
+   {
+    "file": "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Fund launch date: 9 July 2025."
+   }
+  ],
+  "confidence": "low",
+  "why_not_higher": "I ran out of searches before I could find the US Smaller Companies launch date. I also can't confirm that I found every fund with a KIID, so a fund I missed could change the ranking."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p99",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p35",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p22",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p3",
+  "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-US-Smaller-Companies-Fund-E-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof|p1",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+  "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-US-Smaller-Companies-Fund-E-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "search",
+   "query": "KIID fund launched on",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 101
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p99",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 99
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p35",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 35
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p22",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 22
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "Key Investor Information fund was launched in 1997",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 5
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "This fund is managed by Artemis Fund Managers Limited; fund launched date past performance",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "KIID_Artemis-US-Smaller-Companies-Fund-E-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-US-Smaller-Companies-Fund-E-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p5",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 5
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "I'm checking which funds have KIIDs. Page 2 of the KIIDs has past performance and the launch date, so I'll search for \"KIID\" to find the others."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "Key Investor Information practical information past performance fund launch date share class launch date",
+   "number": 4,
+   "results": [
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Key Investor Information Artemis fund class accumulation ISIN",
+   "number": 5,
+   "results": [
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "KIID_Artemis-US-Smaller-Companies-Fund-E-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-US-Smaller-Companies-Fund-E-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "thinking",
+   "text": "I've got KIID documents for three funds so far: UK Special Situations, US Smaller Companies, and Atlas. I still need the US Smaller Companies launch date, plus the other funds that might have KIIDs. I have one search left, so I'll try a query that might surface launch dates across several funds at once.\n\nI'm weighing a few query options now. I don't know which other funds have KIIDs, so a query with fund names might miss them. I'll try one search using fund launch dates and a few candidate fund names to see if that picks up more than the Special Situations results."
+  },
+  {
+   "n": 8,
+   "kind": "search",
+   "query": "KIID Fund launch date Class launch date US Smaller Companies, Strategic Bond, Monthly Distribution, Global Income, SmartGARP",
+   "number": 6,
+   "results": [
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "thinking",
+   "text": "I've got four KIID documents: UK Special Situations from 9 March 2000, SmartGARP Global Smaller from 16 June 2011, and Atlas from 2025. The US Smaller Companies fund is the problem. Its I Acc share class ID is there, but I haven't found a launch date, and my guess of 2002 is unconfirmed. I'm out of searches, so I should probably answer with a caveat on that one, and I'm weighing how to word it.\n\nThe Artemis US Smaller Companies fund may have launched in 2002, or possibly 20 February 2003, but I'm not certain of either date. Since I can't verify it and it could also fall before the SmartGARP fund, I'll mark the answer as not fully answerable and explain the uncertainty with low confidence."
+  },
+  {
+   "n": 10,
+   "kind": "answer",
+   "answer": {
+    "answerable": false,
+    "answer_text": "I can't give the full top three, because I couldn't find a launch date for one fund with a KIID. The funds with KIIDs that I found are Artemis UK Special Situations, Artemis SmartGARP Global Smaller Companies (formerly Artemis Global Select), Artemis US Smaller Companies and Artemis Atlas. I found launch dates for three of them. UK Special Situations was launched on 9 March 2000. SmartGARP Global Smaller Companies was launched on 16 June 2011. Atlas was launched on 9 July 2025. I could not see the launch date for US Smaller Companies, because only page 1 of its KIID came back and the launch date is on page 2. So UK Special Situations is definitely the oldest. US Smaller Companies might rank second or third, and I can't place it. If it was launched after June 2011, the order would be UK Special Situations, SmartGARP Global Smaller Companies, then US Smaller Companies. I also can't rule out other funds with KIIDs, such as Strategic Bond or Monthly Distribution, that my searches didn't return.",
+    "funds": [
+     "Artemis UK Special Situations Fund",
+     "Artemis SmartGARP Global Smaller Companies Fund"
+    ],
+    "number": null,
+    "funds_considered": [
+     "Artemis UK Special Situations Fund",
+     "Artemis SmartGARP Global Smaller Companies Fund",
+     "Artemis US Smaller Companies Fund",
+     "Artemis Atlas Fund"
+    ],
+    "sources": [
+     {
+      "file": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "Fund launch date: 9 March 2000."
+     },
+     {
+      "file": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "Fund launch date: 16 June 2011."
+     },
+     {
+      "file": "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "Fund launch date: 9 July 2025."
+     }
+    ],
+    "confidence": "low",
+    "why_not_higher": "I ran out of searches before I could find the US Smaller Companies launch date. I also can't confirm that I found every fund with a KIID, so a fund I missed could change the ranking."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1115,
+   "read": 0,
+   "output": 188
+  },
+  {
+   "input": 2,
+   "write": 18147,
+   "read": 1115,
+   "output": 183
+  },
+  {
+   "input": 2,
+   "write": 15189,
+   "read": 19262,
+   "output": 414
+  },
+  {
+   "input": 2,
+   "write": 7024,
+   "read": 34451,
+   "output": 1345
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 41475,
+  "read": 54828,
+  "output": 2130
+ },
+ "seconds": 18.6,
+ "id": "H10",
+ "rep": 2,
+ "verdict": "declined",
+ "given": "UK Special Situations, SmartGARP Global Smaller Companies",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Fund launch date: 9 March 2000."
+   },
+   "page_id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Fund launch date: 16 June 2011."
+   },
+   "page_id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Fund launch date: 9 July 2025."
+   },
+   "page_id": "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "Corporate Bond",
+  "High Income",
+  "Monthly Distribution",
+  "Short-Duration Strategic Bond",
+  "Strategic Bond",
+  "US Extended Alpha"
+ ]
+}

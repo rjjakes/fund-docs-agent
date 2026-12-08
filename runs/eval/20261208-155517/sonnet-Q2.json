@@ -1,0 +1,428 @@
+{
+ "question": "Which three funds in that annual report held the most money at the year end, largest first?",
+ "model": "claude-sonnet-5-5",
+ "answer": {
+  "answerable": false,
+  "answer_text": "I could only partly answer this. I took \"that annual report\" to mean the Artemis Investment Funds ICVC annual report to 28 February 2026, because it is the only multi-fund report I found. The largest two sub-funds I could confirm are: 1) Artemis SmartGARP Global Emerging Markets Equity Fund, net assets £2,671,792k; 2) Artemis US Smaller Companies Fund, net assets £1,375,850k. I could not confirm the third. I did not see the year-end net assets of Artemis Corporate Bond Fund or Artemis Short-Duration Strategic Bond Fund. The sub-funds I did see below those two were Artemis US Extended Alpha Fund (£123,584k) and Artemis Atlas Fund (£21,550k). Artemis Pan-European Absolute Return Fund is closed with nil net assets. The third place is therefore either US Extended Alpha or one of the two bond funds, and I can't tell which. The page that gave the £2,671,792k figure did not show a fund name. I matched it to the SmartGARP Global Emerging Markets Equity Fund from the report's contents page, where that fund's financial statements start at page 88.",
+  "funds": [
+   "Artemis SmartGARP Global Emerging Markets Equity Fund",
+   "Artemis US Smaller Companies Fund"
+  ],
+  "number": null,
+  "funds_considered": [
+   "Artemis Atlas Fund",
+   "Artemis Corporate Bond Fund",
+   "Artemis Pan-European Absolute Return Fund",
+   "Artemis Short-Duration Strategic Bond Fund",
+   "Artemis SmartGARP Global Emerging Markets Equity Fund",
+   "Artemis US Extended Alpha Fund",
+   "Artemis US Smaller Companies Fund"
+  ],
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 88,
+    "quote": "Closing net assets attributable to shareholders  2,671,792  1,243,117"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 147,
+    "quote": "Closing net assets attributable to shareholders  1,375,850  1,238,785"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 112,
+    "quote": "Closing net assets attributable to shareholders  123,584  204,775"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 18,
+    "quote": "Closing net assets attributable to shareholders  21,550"
+   }
+  ],
+  "confidence": "low",
+  "why_not_higher": "I ran out of searches before finding the year-end net assets of Artemis Corporate Bond Fund and Artemis Short-Duration Strategic Bond Fund, so the third-largest fund is unconfirmed. \"That annual report\" was also ambiguous, and I assumed it meant the ICVC report. The £2,671,792k figure's page did not name the fund, so that attribution comes from the contents page."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p133",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p19",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p19",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p11",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p57",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p52",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p53",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p159",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p155",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p77",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p17",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p8",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p54",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p29",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p147",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p125",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p54",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p18",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p112",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p147",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p88",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p59",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p77",
+  "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-F-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p1"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "The question points to \"that annual report,\" but it's not clear which one, so I need to search to pin it down."
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "net asset value of fund at year end, total net assets by fund",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p133",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 133
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p19",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 19
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p19",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 19
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p11",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 11
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p57",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 57
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "annual report funds list fund size largest funds",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p52",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 52
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p53",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 53
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p159",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 159
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "I've settled that the multi-fund report is the ICVC one, since it's the only multi-fund report among the candidates. Next I'll look for the fund size table inside it."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "Artemis Investment Funds ICVC sub-fund net asset value £'000 comparative table total net asset value",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p155",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 155
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p77",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 77
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p17",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 17
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Artemis Investment Funds ICVC combined statement total net assets sub-funds summary",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p8",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 8
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p54",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 54
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p29",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p147",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 147
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p125",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 125
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "thinking",
+   "text": "I've got US Smaller Companies at 1,375,850, but I still need figures for the other sub-funds. The ICVC lists Atlas, Pan-European Absolute Return (now closed), Short-Duration Strategic Bond, and US Extended Alpha, plus others launched on 9 July 2025, one of which might be Artemis Short-Dated Global. I'm also trying to pin down which pages the Atlas and page 26 entries sit on.\n\nI'm checking the page numbers for the remaining sub-funds, including Short-Duration at page 77 and US Extended Alpha near page 125. Next I'll look for the statement of changes in net assets and the balance sheet showing net assets attributable to shareholders to get the full list."
+  },
+  {
+   "n": 8,
+   "kind": "search",
+   "query": "Balance sheet as at 28 February 2026 Net assets attributable to shareholders Closing net assets",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p54",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 54
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p18",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 18
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p112",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 112
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p147",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 147
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p88",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 88
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "search",
+   "query": "Artemis Investment Funds ICVC contents sub-funds Short-Duration Strategic Bond, Strategic Bond, Corporate Bond, Monthly Distribution, Global Income",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p59",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 59
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 80
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p77",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 77
+    },
+    {
+     "id": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-F-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-F-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "thinking",
+   "text": "I'm noting the fund balances: Atlas at 21.55m, SmartGARP GEM at 2,671,792, US Extended Alpha at 123,584, and US Smaller at 1,375,850, while Pan-Euro is zero. Corporate Bond and Short-Duration still have unknown values, so I'll need to check pages 38 and 69 for those. I'm also wondering whether page 3 continues the contents list past US Smaller Companies.\n\nI've used all six searches and have no more to spend, so I need to answer with what I've confirmed. The top two funds are SmartGARP GEM at 2,671,792 and US Smaller Companies at 1,375,850. Corporate Bond and Short-Duration are still unknown, and Short-Duration could plausibly be larger than US Extended Alpha, so the third place can't be confirmed. I'll give a partial answer and flag it as low confidence."
+  },
+  {
+   "n": 11,
+   "kind": "answer",
+   "answer": {
+    "answerable": false,
+    "answer_text": "I could only partly answer this. I took \"that annual report\" to mean the Artemis Investment Funds ICVC annual report to 28 February 2026, because it is the only multi-fund report I found. The largest two sub-funds I could confirm are: 1) Artemis SmartGARP Global Emerging Markets Equity Fund, net assets £2,671,792k; 2) Artemis US Smaller Companies Fund, net assets £1,375,850k. I could not confirm the third. I did not see the year-end net assets of Artemis Corporate Bond Fund or Artemis Short-Duration Strategic Bond Fund. The sub-funds I did see below those two were Artemis US Extended Alpha Fund (£123,584k) and Artemis Atlas Fund (£21,550k). Artemis Pan-European Absolute Return Fund is closed with nil net assets. The third place is therefore either US Extended Alpha or one of the two bond funds, and I can't tell which. The page that gave the £2,671,792k figure did not show a fund name. I matched it to the SmartGARP Global Emerging Markets Equity Fund from the report's contents page, where that fund's financial statements start at page 88.",
+    "funds": [
+     "Artemis SmartGARP Global Emerging Markets Equity Fund",
+     "Artemis US Smaller Companies Fund"
+    ],
+    "number": null,
+    "funds_considered": [
+     "Artemis Atlas Fund",
+     "Artemis Corporate Bond Fund",
+     "Artemis Pan-European Absolute Return Fund",
+     "Artemis Short-Duration Strategic Bond Fund",
+     "Artemis SmartGARP Global Emerging Markets Equity Fund",
+     "Artemis US Extended Alpha Fund",
+     "Artemis US Smaller Companies Fund"
+    ],
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 88,
+      "quote": "Closing net assets attributable to shareholders  2,671,792  1,243,117"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 147,
+      "quote": "Closing net assets attributable to shareholders  1,375,850  1,238,785"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 112,
+      "quote": "Closing net assets attributable to shareholders  123,584  204,775"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 18,
+      "quote": "Closing net assets attributable to shareholders  21,550"
+     }
+    ],
+    "confidence": "low",
+    "why_not_higher": "I ran out of searches before finding the year-end net assets of Artemis Corporate Bond Fund and Artemis Short-Duration Strategic Bond Fund, so the third-largest fund is unconfirmed. \"That annual report\" was also ambiguous, and I assumed it meant the ICVC report. The £2,671,792k figure's page did not name the fund, so that attribution comes from the contents page."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1106,
+   "read": 0,
+   "output": 153
+  },
+  {
+   "input": 2,
+   "write": 11310,
+   "read": 1106,
+   "output": 210
+  },
+  {
+   "input": 2,
+   "write": 7343,
+   "read": 12416,
+   "output": 468
+  },
+  {
+   "input": 2,
+   "write": 11023,
+   "read": 19759,
+   "output": 1703
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 30782,
+  "read": 33281,
+  "output": 2534
+ },
+ "seconds": 17.4,
+ "id": "Q2",
+ "rep": 1,
+ "verdict": "declined",
+ "given": "SmartGARP Global Emerging Markets Equity, US Smaller Companies",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 88,
+    "quote": "Closing net assets attributable to shareholders  2,671,792  1,243,117"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p88",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 147,
+    "quote": "Closing net assets attributable to shareholders  1,375,850  1,238,785"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p147",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 112,
+    "quote": "Closing net assets attributable to shareholders  123,584  204,775"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p112",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 18,
+    "quote": "Closing net assets attributable to shareholders  21,550"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p18",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "US Select"
+ ]
+}

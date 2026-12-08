@@ -1,0 +1,534 @@
+{
+ "question": "How many funds in the Artemis Investment Funds ICVC annual report had at least one I accumulation share class with a return after charges above 10% in the year to 28 February 2026?",
+ "model": "claude-haiku-5-5",
+ "answer": {
+  "answer_text": "Four funds in the Artemis Investment Funds ICVC annual report (year to 28 February 2026) had at least one I accumulation share class with a return after charges above 10%: Artemis SmartGARP Global Emerging Markets Equity Fund (I accumulation GBP 50.60%), Artemis US Extended Alpha Fund (I accumulation GBP (NAV hedged) 16.69%), Artemis US Select Fund (I accumulation GBP 15.05%), and Artemis US Smaller Companies Fund (I accumulation GBP 26.32%). The US Extended Alpha Fund's unhedged I accumulation class returned 9.60%, so it only qualifies through its hedged I accumulation class. If hedged classes are excluded, the count is three.",
+  "answerable": true,
+  "funds": [
+   "Artemis SmartGARP Global Emerging Markets Equity Fund",
+   "Artemis US Extended Alpha Fund",
+   "Artemis US Select Fund",
+   "Artemis US Smaller Companies Fund"
+  ],
+  "number": 4,
+  "funds_considered": [
+   "Artemis Atlas Fund",
+   "Artemis Corporate Bond Fund",
+   "Artemis Pan-European Absolute Return Fund",
+   "Artemis Short-Duration Strategic Bond Fund",
+   "Artemis SmartGARP Global Emerging Markets Equity Fund",
+   "Artemis US Extended Alpha Fund",
+   "Artemis US Select Fund",
+   "Artemis US Smaller Companies Fund"
+  ],
+  "share_class": "I accumulation",
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 100,
+    "quote": "31-----------I distribution GBP 41-----------I accumulation GBP"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 100,
+    "quote": "Return after charges  50.55%  11.03%  17.09% 50.60%  11.03%  16.89%"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 122,
+    "quote": "Return after charges  9.60%  11.18%  29.45%  16.69%  10.29%  34.49%"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 141,
+    "quote": "Return after charges  15.05%  11.98%  35.37%  15.05%  11.98%  35.37%"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 157,
+    "quote": "Return after charges  26.32%  5.09%  15.22%  34.36%  4.15%  19.59%"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 50,
+    "quote": "Return after charges  7.24%  6.08%  7.11%  7.45%  6.20%  7.38%"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 79,
+    "quote": "Return after charges  7.27%  8.09%  7.24%  7.41%  8.22%  7.43%"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 26,
+    "quote": "Return after charges  1.55%  --  -  1.36%"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 4,
+    "quote": "Artemis US Select Fund  126"
+   }
+  ],
+  "confidence": "medium",
+  "why_not_higher": "The comparative tables are laid out in side-by-side columns, so some share class headings and figures are hard to match reliably, especially for the SmartGARP, US Extended Alpha and US Select funds. I also could not confirm the first column heading on the US Select page. The answer depends on whether a hedged I accumulation class counts, and I only had six searches, so I could not check every page of the report."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p38",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p69",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p54",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p131",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p100",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p50",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p155",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p4",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p9",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p155",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p25",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p100"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "I'm going to look up the annual report the user is asking about. Since the searches are independent, I can run them together in a single block."
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "Artemis Investment Funds ICVC annual report return after charges I accumulation year to 28 February 2026",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p38",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 38
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p69",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 69
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p54",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 54
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 80
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p131",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 131
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "I Acc share class return after charges",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 141
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p100",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 100
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p50",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 50
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "I have four searches left for a large report with many funds, so I can't enumerate every fund's I acc return one by one. I'll look for comparative tables of performance after charges with I accumulation shares, hoping each search surfaces several funds at once. So far the Corporate Bond I acc is 7.45%, which doesn't qualify, and I'm partway through the Short-Duration Strategic Bond I acc figure.\n\nI'm going through the rest of the page 100 and 141 entries now, checking which funds clear the 10% mark. The 141 figure for the I acc GBP share looks clear enough, but the NAV-hedged row's numbers are muddled, so I need to sort out which column belongs to which share class before I trust any of them.\n\nI'm checking the NAV-hedged 1.2 share figures and the US Smaller Companies rows on pages 157, where 26.32% and 34.36% both clear the 10% bar. Next I'll look at the Short-Duration fund on page 80, which is still on the list to check.\n\nI'm still checking whether the page 80 entry counts, since its numbers look like cumulative figures and may not apply here. Then I'll go back to the other pages and try a broader search for the \"Return after charges\" tables, hoping to identify the funds on pages 100 and 141."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "Comparative tables Performance Return after charges I accumulation GBP",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 141
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Artemis fund name comparative tables Class I accumulation return after charges 2026",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p155",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 155
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "thinking",
+   "text": "I'm going through the contents page to get the fund list. Artemis Atlas Fund doesn't qualify, with its I accumulation class at 1.36% and launch only in July 2025. Corporate Bond is out at 7.45%, Pan-European Absolute Return is closed with no I class, and Short-Duration Strategic Bond is out at 7.30%. SmartGARP Global EM Equity on page 100 shows 50.60% for I accumulation, but I'm checking whether page 100 has two\n\nI'm checking the fund on page 100 and its two share class blocks, then moving on to US Extended Alpha, where the hedged I accumulation class at 16.69% might count, so I'll note that. US Smaller Companies on page 157 comes in at 26.32%. I still need to work out which fund sits on page 141, so I'll look further into the contents page for it.\n\nI still need the funds beyond page 3 of the contents, since the list stops at US Extended Alpha. I'm pinning down which fund is on page 141 and what the page 131 fund is, and I'll try a search for the US Smaller Companies comparative tables to find them."
+  },
+  {
+   "n": 8,
+   "kind": "search",
+   "query": "Contents Artemis US Smaller Companies Fund Comparative tables Distribution tables Notes to the financial statements",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p4",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 4
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p9",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 9
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p155",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 155
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p25",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 25
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "search",
+   "query": "Artemis Funds ICVC fund comparative tables Return after charges I accumulation 2026 2025 2024 share class performance",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p100",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 100
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "thinking",
+   "text": "I'm going through the funds listed in the report's contents, eight in all, from the Artemis Atlas Fund through to US Smaller Companies, with Pan-European Absolute Return marked as closed. I'm also wondering whether General Information counts as one of them. Now I'm turning to the US Select Fund and starting to compare it against the others.\n\nI'm checking the US Select Fund's comparative table on page 141, where the accumulation share class shows a 15.05% return for 2026, and confirming that the fund's pages fall within 126-142. Then I'm tallying each fund's I accumulation return against the 10% threshold, with SmartGARP EM clearly above it and US Extended Alpha depending on whether the hedged class counts.\n\nI'm settling on the count now: SmartGARP EM, US Select and US Smaller Companies clearly clear the 10% threshold, and US Extended Alpha does too if its hedged I accumulation class counts. That gives four, or three if the hedged class is excluded, so I'm holding medium confidence on the answer.\n\nI'm settling on the SmartGARP Global Smaller Companies report being a separate document from the ICVC report, so I'm leaving it out of the count."
+  },
+  {
+   "n": 11,
+   "kind": "answer",
+   "answer": {
+    "answer_text": "Four funds in the Artemis Investment Funds ICVC annual report (year to 28 February 2026) had at least one I accumulation share class with a return after charges above 10%: Artemis SmartGARP Global Emerging Markets Equity Fund (I accumulation GBP 50.60%), Artemis US Extended Alpha Fund (I accumulation GBP (NAV hedged) 16.69%), Artemis US Select Fund (I accumulation GBP 15.05%), and Artemis US Smaller Companies Fund (I accumulation GBP 26.32%). The US Extended Alpha Fund's unhedged I accumulation class returned 9.60%, so it only qualifies through its hedged I accumulation class. If hedged classes are excluded, the count is three.",
+    "answerable": true,
+    "funds": [
+     "Artemis SmartGARP Global Emerging Markets Equity Fund",
+     "Artemis US Extended Alpha Fund",
+     "Artemis US Select Fund",
+     "Artemis US Smaller Companies Fund"
+    ],
+    "number": 4,
+    "funds_considered": [
+     "Artemis Atlas Fund",
+     "Artemis Corporate Bond Fund",
+     "Artemis Pan-European Absolute Return Fund",
+     "Artemis Short-Duration Strategic Bond Fund",
+     "Artemis SmartGARP Global Emerging Markets Equity Fund",
+     "Artemis US Extended Alpha Fund",
+     "Artemis US Select Fund",
+     "Artemis US Smaller Companies Fund"
+    ],
+    "share_class": "I accumulation",
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 100,
+      "quote": "31-----------I distribution GBP 41-----------I accumulation GBP"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 100,
+      "quote": "Return after charges  50.55%  11.03%  17.09% 50.60%  11.03%  16.89%"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 122,
+      "quote": "Return after charges  9.60%  11.18%  29.45%  16.69%  10.29%  34.49%"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 141,
+      "quote": "Return after charges  15.05%  11.98%  35.37%  15.05%  11.98%  35.37%"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 157,
+      "quote": "Return after charges  26.32%  5.09%  15.22%  34.36%  4.15%  19.59%"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 50,
+      "quote": "Return after charges  7.24%  6.08%  7.11%  7.45%  6.20%  7.38%"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 79,
+      "quote": "Return after charges  7.27%  8.09%  7.24%  7.41%  8.22%  7.43%"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 26,
+      "quote": "Return after charges  1.55%  --  -  1.36%"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 4,
+      "quote": "Artemis US Select Fund  126"
+     }
+    ],
+    "confidence": "medium",
+    "why_not_higher": "The comparative tables are laid out in side-by-side columns, so some share class headings and figures are hard to match reliably, especially for the SmartGARP, US Extended Alpha and US Select funds. I also could not confirm the first column heading on the US Select page. The answer depends on whether a hedged I accumulation class counts, and I only had six searches, so I could not check every page of the report."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1139,
+   "read": 0,
+   "output": 177
+  },
+  {
+   "input": 2,
+   "write": 10792,
+   "read": 1139,
+   "output": 1160
+  },
+  {
+   "input": 2,
+   "write": 11419,
+   "read": 11931,
+   "output": 1057
+  },
+  {
+   "input": 2,
+   "write": 10356,
+   "read": 23350,
+   "output": 2740
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 33706,
+  "read": 36420,
+  "output": 5134
+ },
+ "seconds": 23.2,
+ "id": "H05",
+ "rep": 1,
+ "verdict": "right",
+ "given": "4",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 100,
+    "quote": "31-----------I distribution GBP 41-----------I accumulation GBP"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p100",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 100,
+    "quote": "Return after charges  50.55%  11.03%  17.09% 50.60%  11.03%  16.89%"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p100",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 122,
+    "quote": "Return after charges  9.60%  11.18%  29.45%  16.69%  10.29%  34.49%"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 141,
+    "quote": "Return after charges  15.05%  11.98%  35.37%  15.05%  11.98%  35.37%"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 157,
+    "quote": "Return after charges  26.32%  5.09%  15.22%  34.36%  4.15%  19.59%"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 50,
+    "quote": "Return after charges  7.24%  6.08%  7.11%  7.45%  6.20%  7.38%"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p50",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 79,
+    "quote": "Return after charges  7.27%  8.09%  7.24%  7.41%  8.22%  7.43%"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 26,
+    "quote": "Return after charges  1.55%  --  -  1.36%"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 4,
+    "quote": "Artemis US Select Fund  126"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p4",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": []
+}

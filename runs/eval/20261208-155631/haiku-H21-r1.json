@@ -1,0 +1,406 @@
+{
+ "question": "Of all the share classes that have a KIID in your documents, which has the lowest ongoing charges figure, and in which fund?",
+ "model": "claude-haiku-5-5",
+ "answer": {
+  "funds": [
+   "Artemis Corporate Bond Fund"
+  ],
+  "answerable": true,
+  "answer_text": "x",
+  "share_class": "E distribution (Inc) GBP and E accumulation (Acc) GBP",
+  "number": 0.3,
+  "funds_considered": [
+   "Artemis Corporate Bond Fund",
+   "Artemis UK Special Situations Fund",
+   "Artemis US Extended Alpha Fund",
+   "Artemis SmartGARP Global Smaller Companies Fund",
+   "Artemis Monthly Distribution Fund",
+   "Artemis Strategic Bond Fund"
+  ],
+  "sources": [
+   {
+    "file": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  0.300%"
+   },
+   {
+    "file": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  0.300%"
+   }
+  ],
+  "confidence": "medium",
+  "why_not_higher": "Six searches were not enough to check every KIID. The search only returns the top matches, and I did not see every class's KIID charges page. The annual reports show 0.090% Z-class figures, but I could not confirm those classes have KIIDs here. The result is also a tie between two classes."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "KIID_Artemis-Monthly-Distribution-Fund-C-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-Monthly-Distribution-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-Monthly-Distribution-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-Monthly-Distribution-Fund-C-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-F-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-I-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-F-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-F-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "KIID_Artemis-Monthly-Distribution-Fund-C-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Monthly-Distribution-Fund-C-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Monthly-Distribution-Fund-I-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Monthly-Distribution-Fund-R-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+  "KIID_Artemis-Strategic-Bond-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Strategic-Bond-Fund-R-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "I'm looking for which share class with a KIID has the lowest ongoing charges figure, and which fund it belongs to. I have a budget of six searches, so I'll start by searching for \"ongoing charges\" in KIID documents."
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "KIID ongoing charges figure share class",
+   "number": 1,
+   "results": [
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "key investor information ongoing charges",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "KIID_Artemis-Monthly-Distribution-Fund-C-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-Monthly-Distribution-Fund-C-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "KIID_Artemis-Monthly-Distribution-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-Monthly-Distribution-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "KIID_Artemis-Monthly-Distribution-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-Monthly-Distribution-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "KIID_Artemis-Monthly-Distribution-Fund-C-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-Monthly-Distribution-Fund-C-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "I've got the ongoing charges for the UK Special Situations and US Extended Alpha KIIDs. The Monthly Distribution Fund KIIDs don't show their charges on page 2, so I need to look those up.\n\nI'm still looking for charges on the other KIIDs, such as Global Emerging Markets, so I'll run two searches for \"Ongoing charges\" with different terms at the same time."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "Artemis Monthly Distribution Fund charges ongoing charges figure entry charge exit charge",
+   "number": 3,
+   "results": [
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-F-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-F-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-I-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-I-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Ongoing charges 0.6 % annual management charge KIID past performance",
+   "number": 4,
+   "results": [
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-F-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-F-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-F-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-F-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "thinking",
+   "text": "I've found Corporate Bond E Inc/Acc at 0.300% as the lowest so far, with F and I at 0.350% and SmartGARP J at 0.640%. The Monthly Distribution Fund charges still need checking, so I'll look at page 2 of those KIIDs, and see whether any other funds fall below 0.3%.\n\nI'm running the search for Monthly Distribution page 2 alongside a generic \"ongoing charges 0.2\" query, with two searches left to use."
+  },
+  {
+   "n": 8,
+   "kind": "search",
+   "query": "Artemis Monthly Distribution Fund ongoing charges C accumulation units GBP past performance IA Mixed Investment 20-60% Shares",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "KIID_Artemis-Monthly-Distribution-Fund-C-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Monthly-Distribution-Fund-C-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Monthly-Distribution-Fund-C-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Monthly-Distribution-Fund-C-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Monthly-Distribution-Fund-I-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Monthly-Distribution-Fund-I-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Monthly-Distribution-Fund-R-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Monthly-Distribution-Fund-R-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "search",
+   "query": "Ongoing charges 0.2 KIID share class launch date charges accurate as at",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36
+    },
+    {
+     "id": "KIID_Artemis-Strategic-Bond-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Strategic-Bond-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Strategic-Bond-Fund-R-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Strategic-Bond-Fund-R-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "thinking",
+   "text": "I've got the ongoing charges from the KIIDs now: the Corporate Bond E share classes are at 0.300% (that figure is accurate as of 31 Aug 2026), the Corporate Bond F and I classes are at 0.350%, SmartGARP Global Smaller Companies J is at 0.640%, and US Extended Alpha I Acc GBP Hedged is at 0.\n\nI'm now checking the remaining share classes: UK Special Situations, Monthly Distribution and Strategic Bond all come in above 0.300%, so the Corporate Bond E classes still look lowest. Both E Inc and E Acc sit at 0.300%, so it's a tie. I'm also noting that the Z classes at 0.090% appear only in the annual reports, not confirmed KIIDs, which is a caveat worth raising.\n\nI'm settling on the answer now: the lowest figure is 0.300%, shared by the Corporate Bond E Inc and E Acc classes, so it's a tie. I'm confirming the wording in the E Inc KIID, which quotes the ongoing charge as 0.300%, and the same line appears for E Acc, along with the note that these charges reduce the E accumulation shares."
+  },
+  {
+   "n": 11,
+   "kind": "thinking",
+   "text": "I'm wondering if the funds array is failing because of how the parameter is placed. I'd passed it as a JSON array of strings, with the Artemis Corporate Bond Fund as the only entry, but the schema's \"funds\" parameter might need to be stated more explicitly. I'll retry with a different structure.\n\nI'm still checking whether the funds parameter is the problem, and I'll try the request once more."
+  },
+  {
+   "n": 12,
+   "kind": "answer",
+   "answer": {
+    "funds": [
+     "Artemis Corporate Bond Fund"
+    ],
+    "answerable": true,
+    "answer_text": "x",
+    "share_class": "E distribution (Inc) GBP and E accumulation (Acc) GBP",
+    "number": 0.3,
+    "funds_considered": [
+     "Artemis Corporate Bond Fund",
+     "Artemis UK Special Situations Fund",
+     "Artemis US Extended Alpha Fund",
+     "Artemis SmartGARP Global Smaller Companies Fund",
+     "Artemis Monthly Distribution Fund",
+     "Artemis Strategic Bond Fund"
+    ],
+    "sources": [
+     {
+      "file": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "Ongoing charges  0.300%"
+     },
+     {
+      "file": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "Ongoing charges  0.300%"
+     }
+    ],
+    "confidence": "medium",
+    "why_not_higher": "Six searches were not enough to check every KIID. The search only returns the top matches, and I did not see every class's KIID charges page. The annual reports show 0.090% Z-class figures, but I could not confirm those classes have KIIDs here. The result is also a tie between two classes."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1122,
+   "read": 0,
+   "output": 211
+  },
+  {
+   "input": 2,
+   "write": 16198,
+   "read": 1122,
+   "output": 357
+  },
+  {
+   "input": 2,
+   "write": 14060,
+   "read": 17320,
+   "output": 377
+  },
+  {
+   "input": 2,
+   "write": 14381,
+   "read": 31380,
+   "output": 1654
+  },
+  {
+   "input": 2,
+   "write": 1691,
+   "read": 45761,
+   "output": 887
+  },
+  {
+   "input": 2,
+   "write": 927,
+   "read": 47452,
+   "output": 956
+  }
+ ],
+ "total": {
+  "input": 14,
+  "write": 48379,
+  "read": 143035,
+  "output": 4442
+ },
+ "seconds": 20.1,
+ "id": "H21",
+ "rep": 1,
+ "verdict": "wrong",
+ "given": "Corporate Bond E distribution (Inc) GBP and E accumulation (Acc) GBP 0.3",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  0.300%"
+   },
+   "page_id": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  0.300%"
+   },
+   "page_id": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "Atlas",
+  "High Income",
+  "Short-Duration Strategic Bond",
+  "US Smaller Companies"
+ ]
+}

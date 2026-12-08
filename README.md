@@ -1,0 +1,51 @@
+# fund-docs-agent
+
+An AI engineering sandbox to demo retrival with citation verification and full tracing, evals that expose misleading metrics, and confidence calibration.
+
+You ask a question about [Artemis funds](https://www.artemisfunds.com/resources/literature/) in plain English, and an agent answers it from the funds' own documents: six annual reports and 43 key investor documents. It can only see them through a search tool, with six searches per question. Each answer gives the lines it used and the pages they're on, how confident the agent is and why. 
+
+It's built to show three things that demos usually hide: 
+
+- where each figure came from
+- when a score makes the agent look better than it is
+- how far to trust an answer. 
+
+So, every quoted line is checked against the page it cites, and that page is checked against the pages the searches actually returned. The scorecard lists each answer that wasn't right next to the expected one, and shows how often the agent was right at each confidence level.
+
+## Setup
+
+You need [uv](https://docs.astral.sh/uv/) and access to the Claude API: sign in with `ant auth login`, or set `ANTHROPIC_API_KEY`.
+
+```bash
+uv sync
+./download_pdfs.sh
+uv run build-index
+uv run pytest
+```
+
+`download_pdfs.sh` puts the PDFs in `data/pdfs/`, and `build-index` turns them into page text in `data/index.json`. The tests use a fake model, so they don't need the API.
+
+Then ask it something:
+
+```bash
+uv run fund-docs ask "Which Artemis fund had the highest operating charges?"
+```
+
+## Getting the same results
+
+Every scored run is kept in `runs/eval/`. The first two are the starting point that later changes are measured against:
+
+- `runs/eval/20261208-155517`: the 8 questions in `evals/questions.json`, once each
+- `runs/eval/20261208-155631`: the 25 questions in `evals/heldout.json`, twice each
+
+To run them again:
+
+```bash
+uv run check-ground-truth
+uv run fund-docs eval
+uv run fund-docs eval --questions evals/heldout.json --reps 2
+```
+
+`check-ground-truth` checks that every expected figure is on its page in your copy of the index. The two `eval` runs ask every question on Haiku 5.5 and Sonnet 5.5, which is 116 answers. They're paid API calls: last time they used about 8.5 million tokens in and 340,000 out.
+
+Your scores won't match exactly, because the models don't give the same answer every time. Your documents will match, though: the download script checks each PDF against its SHA-256 hash in `documents.txt`, and stops if Artemis has replaced one since.

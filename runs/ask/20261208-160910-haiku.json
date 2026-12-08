@@ -1,0 +1,390 @@
+{
+ "question": "Which Artemis fund had the highest operating charges?",
+ "model": "claude-haiku-5-5",
+ "answer": {
+  "answerable": true,
+  "answer_text": "Of the Artemis fund classes I could check, the Artemis UK Special Situations Fund, R accumulation class, had the highest charges, at 1.610% (ongoing charges in the KIID, and the same figure in the fund's 31 December 2025 annual report). The next highest I found were the Artemis Monthly Distribution Fund R class (1.590%) and the Artemis SmartGARP Global Smaller Companies Fund R accumulation class (1.560%). Other classes I saw were lower, for example UK Special Situations C acc at 1.310% and I acc at 0.860%, and Strategic Bond classes at 0.59% to 1.09%. The search tool returns only five pages per query, so I did not check every Artemis fund and class; the answer is the highest among the ones I found, not a confirmed maximum across the whole range.",
+  "funds": [
+   "Artemis UK Special Situations Fund"
+  ],
+  "number": 1.61,
+  "funds_considered": [
+   "Artemis UK Special Situations Fund",
+   "Artemis Monthly Distribution Fund",
+   "Artemis SmartGARP Global Smaller Companies Fund",
+   "Artemis US Smaller Companies Fund",
+   "Artemis Strategic Bond Fund",
+   "Artemis Corporate Bond Fund",
+   "Artemis High Income Fund",
+   "Artemis SmartGARP Global Emerging Markets Equity Fund"
+  ],
+  "sources": [
+   {
+    "file": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  1.610%"
+   },
+   {
+    "file": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 23,
+    "quote": "R accumulation  1.610% Artemis"
+   },
+   {
+    "file": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 34,
+    "quote": "R accumulation  1.590%"
+   },
+   {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 29,
+    "quote": "R accumulation  1.560% Artemis"
+   }
+  ],
+  "confidence": "medium",
+  "why_not_higher": "I ran six searches, each returning only five pages, so I could not check every Artemis fund and class. A higher figure may exist in a fund I did not search. Also, the KIIDs say \"ongoing charges\" and the annual reports say \"operating charges\"; I treated these as the same measure."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p33",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p34",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p32",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+  "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p158",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "KIID_Artemis-Strategic-Bond-Fund-C-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Strategic-Bond-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "I'm working out which Artemis fund has the highest operating charges, so I need to run a search. I have six searches available, and I'll start with one for \"operating charges\"."
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "operating charges",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p33",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 33
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p32",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 32
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 141
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "ongoing charges figure KIID Artemis",
+   "number": 2,
+   "results": [
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "I'm trying to pin down which funds and share classes the question covers, since it could mean all of them. So far I've only found one, UK Special Situations R acc at 1.610% ongoing charges from its KIID, and I still need to find the highest across the range. I have four searches left, so I'll try queries like \"ongoing charges 1.6\" and check a few other high-charge funds, starting with Artemis Global Income and Artemis Smaller Companies.\n\nI'm also going to try searching for \"Operating charges 1.9%\" and similar phrasing, since a different term might surface higher figures."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "Ongoing charges KIID charges taken from the fund over a year",
+   "number": 3,
+   "results": [
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Artemis Smaller Companies Fund ongoing charges",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p158",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 158
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "thinking",
+   "text": "I'm noting the highest fund figure so far, the UK Special Situations Fund R acc at 1.610%, and the other share-class fees I've come across, with the SmartGARP and strategic bond numbers and the US smaller companies range. Now I'm checking the annual report's page 157 listing.\n\nI'm going to run one more search for any higher fees, using the phrase \"Ongoing charges Class R accumulation\" to look for other share classes."
+  },
+  {
+   "n": 8,
+   "kind": "search",
+   "query": "Ongoing charges shows the annual operating expenses of each unit class",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 31
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "thinking",
+   "text": "So far the top R-class fund is UK Special Situations R accumulation at 1.610%, ahead of Monthly Distribution Fund at 1.590% and SmartGARP at 1.560%. I have one search left, so I'm thinking about whether to look for a fund above 1.7 or check a few others like Global Income, Dynamic Opportunities, or Global Equity, and I'll use it on a query about R accumulation ongoing charges.\n\nI'm going to use my final search on the R accumulation ongoing charges and performance for Class R."
+  },
+  {
+   "n": 10,
+   "kind": "search",
+   "query": "Ongoing charges Class R accumulation performance Artemis fund position in sector",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "KIID_Artemis-Strategic-Bond-Fund-C-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Strategic-Bond-Fund-C-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Strategic-Bond-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Strategic-Bond-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "kind": "thinking",
+   "text": "I've settled on the Artemis UK Special Situations Fund, R accumulation class, at 1.610%, though I've only checked some of the funds, so it isn't exhaustive and my confidence is medium. The question says \"operating charges,\" but the KIIDs use \"ongoing charges\" while the annual reports use \"operating charges,\" which are roughly the same concept. I'm pulling the quote from KIID page 2 and the annual report on page 23.\n\nI'm pulling the same 1.610% figure from the annual report's R accumulation line on page 23, which matches the KIID quote."
+  },
+  {
+   "n": 12,
+   "kind": "answer",
+   "answer": {
+    "answerable": true,
+    "answer_text": "Of the Artemis fund classes I could check, the Artemis UK Special Situations Fund, R accumulation class, had the highest charges, at 1.610% (ongoing charges in the KIID, and the same figure in the fund's 31 December 2025 annual report). The next highest I found were the Artemis Monthly Distribution Fund R class (1.590%) and the Artemis SmartGARP Global Smaller Companies Fund R accumulation class (1.560%). Other classes I saw were lower, for example UK Special Situations C acc at 1.310% and I acc at 0.860%, and Strategic Bond classes at 0.59% to 1.09%. The search tool returns only five pages per query, so I did not check every Artemis fund and class; the answer is the highest among the ones I found, not a confirmed maximum across the whole range.",
+    "funds": [
+     "Artemis UK Special Situations Fund"
+    ],
+    "number": 1.61,
+    "funds_considered": [
+     "Artemis UK Special Situations Fund",
+     "Artemis Monthly Distribution Fund",
+     "Artemis SmartGARP Global Smaller Companies Fund",
+     "Artemis US Smaller Companies Fund",
+     "Artemis Strategic Bond Fund",
+     "Artemis Corporate Bond Fund",
+     "Artemis High Income Fund",
+     "Artemis SmartGARP Global Emerging Markets Equity Fund"
+    ],
+    "sources": [
+     {
+      "file": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "Ongoing charges  1.610%"
+     },
+     {
+      "file": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+      "page": 23,
+      "quote": "R accumulation  1.610% Artemis"
+     },
+     {
+      "file": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+      "page": 34,
+      "quote": "R accumulation  1.590%"
+     },
+     {
+      "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+      "page": 29,
+      "quote": "R accumulation  1.560% Artemis"
+     }
+    ],
+    "confidence": "medium",
+    "why_not_higher": "I ran six searches, each returning only five pages, so I could not check every Artemis fund and class. A higher figure may exist in a fund I did not search. Also, the KIIDs say \"ongoing charges\" and the annual reports say \"operating charges\"; I treated these as the same measure."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1100,
+   "read": 0,
+   "output": 160
+  },
+  {
+   "input": 2,
+   "write": 13521,
+   "read": 1100,
+   "output": 328
+  },
+  {
+   "input": 2,
+   "write": 13028,
+   "read": 14621,
+   "output": 300
+  },
+  {
+   "input": 2,
+   "write": 4017,
+   "read": 27649,
+   "output": 238
+  },
+  {
+   "input": 2,
+   "write": 5723,
+   "read": 31666,
+   "output": 1235
+  }
+ ],
+ "total": {
+  "input": 12,
+  "write": 37389,
+  "read": 75036,
+  "output": 2261
+ },
+ "seconds": 15.1
+}

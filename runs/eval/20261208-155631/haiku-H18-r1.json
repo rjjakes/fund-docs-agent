@@ -1,0 +1,429 @@
+{
+ "question": "Of all the Artemis funds covered by your documents, which had the highest ten-year return for its main share class, according to its latest annual report, and what was it?",
+ "model": "claude-haiku-5-5",
+ "answer": {
+  "answerable": true,
+  "answer_text": "Artemis US Select Fund had the highest ten-year return among the funds I could check: 318.9% cumulative, on its primary share class (Class I accumulation GBP), to 28 February 2026. Next were Artemis US Extended Alpha Fund (305.9%) and Artemis SmartGARP Global Emerging Markets Equity Fund (298.7%).",
+  "funds": [
+   "Artemis US Select Fund"
+  ],
+  "funds_considered": [
+   "Artemis US Select Fund",
+   "Artemis US Extended Alpha Fund",
+   "Artemis SmartGARP Global Emerging Markets Equity Fund",
+   "Artemis SmartGARP Global Smaller Companies Fund",
+   "Artemis Monthly Distribution Fund",
+   "Artemis UK Special Situations Fund",
+   "Artemis High Income Fund",
+   "Artemis Strategic Bond Fund",
+   "Artemis Short-Duration Strategic Bond Fund",
+   "Artemis Corporate Bond Fund"
+  ],
+  "number": 318.9,
+  "share_class": "Class I accumulation GBP",
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 142,
+    "quote": "Fund **  399.6 318.9 82.7 74.6 16.7 11.0"
+   }
+  ],
+  "confidence": "medium",
+  "why_not_higher": "I ran out of searches before checking every Artemis fund. I did not see performance tables for Artemis Atlas Fund, Artemis US Smaller Companies Fund, or the Global Select, Global Income and Long-Term Investment funds, so one of them could have a higher ten-year figure."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p53",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p128",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p145",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p107",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p11",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p149",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p115",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p15",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p11",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p59",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-Atlas-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p1",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "I'm going to search for \"ten year return\" across Artemis's annual reports, starting there."
+  },
+  {
+   "n": 2,
+   "kind": "text",
+   "text": "I'll start by searching the documents for ten-year return figures."
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "Artemis ten year return annual report",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p53",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 53
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p128",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 128
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p145",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 145
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p107",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 107
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p11",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 11
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "search",
+   "query": "Artemis fund 10 year performance percentage",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p149",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 149
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p115",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 115
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p15",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 15
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 80
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "thinking",
+   "text": "The performance tables list 10-year figures for several funds, so I need each fund's 10-year return. I'll search for \"Class I accumulation performance\" and \"10 years\" and try a few other phrasings to pull in the remaining funds."
+  },
+  {
+   "n": 6,
+   "kind": "text",
+   "text": "The performance tables show ten-year figures for some funds. I'll look for the other funds' tables."
+  },
+  {
+   "n": 7,
+   "kind": "search",
+   "query": "Class I accumulation performance Since launch 10 years 5 years 3 years 1 year 6 months",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 80
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "search",
+   "query": "Past performance is not a guide to the future. Source: Artemis/Lipper Limited total returns with income reinvested",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 80
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 31
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "thinking",
+   "text": "I'm checking the column headers against the values, since the header has six columns and the row should match. The Emerging Markets row lists six numbers, so I'm lining each one up with its period, starting with the since-launch figure of 221.5.\n\nI'm matching the six columns to the header, Since launch through 6 months. For the 10-year figures, I'm reading each fund's row, though the Emerging Markets launch date makes its 10-year number worth a second look.\n\nI'm comparing the 10-year figures across the funds now. US Select is at 318.9, ahead of US Extended Alpha at 305.9 and Emerging Markets at 298.7. Short-Duration Strategic Bond has no 10-year number because it launched in 2019.\n\nNext I'll check the other Artemis funds that haven't been looked at yet, such as Global Select, Global Income, and Long-Term Investment. I have two searches left, so I'll make the next one count.\n\nI'm going to run the last two searches in parallel."
+  },
+  {
+   "n": 10,
+   "kind": "text",
+   "text": "So far the highest ten-year figure is US Select Fund at 318.9. I have two searches left, so I'll check for other Artemis funds whose tables I haven't seen yet."
+  },
+  {
+   "n": 11,
+   "kind": "search",
+   "query": "Artemis Global Select Fund Income Long-Term Investment Positive Future performance 10 years",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p11",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 11
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p59",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 59
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    },
+    {
+     "id": "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-Atlas-Fund-F-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "KIID_Artemis-Atlas-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-Atlas-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "kind": "search",
+   "query": "Artemis Global Income Fund Corporate Bond Fund Target Return performance since launch 10 years class I",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 80
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "kind": "thinking",
+   "text": "I'm pulling the figures for the SmartGARP Global Smaller Companies table, where the 10-year number is 205.4, and noting that US Select's 318.9 is still the highest so far. I'm also checking the US Extended Alpha table, with its 305.9 ten-year value and the since-launch figure of 416.7, to confirm the header columns line up with the values.\n\nI'm confirming the US Select header values, with its 10-year figure of 318.9 still the highest so far. Then I'm going through the remaining funds I've checked, and noting that a few, like Atlas and the US Smaller Companies fund, didn't have a table I could find.\n\nI'm checking the Since launch and 10-year columns against the US Select row, which shows 399.6 and 318.9 respectively. I'm also planning to quote that row and the class I accumulation note exactly as they appear on the page."
+  },
+  {
+   "n": 14,
+   "kind": "thinking",
+   "text": "The funds array looks like it's being passed correctly, so the error might be coming from elsewhere, maybe the sources or the tool parser. I'll retry the call with the same funds list, kept minimal, in case the earlier attempt hit a transient failure."
+  },
+  {
+   "n": 15,
+   "kind": "thinking",
+   "text": "I'm trying to work out why the funds parameter is failing. The error points at funds, not the number parameter, so I'm wondering whether the array is being parsed as a string. I'll retry with funds_considered and funds both passed as exact JSON arrays."
+  },
+  {
+   "n": 16,
+   "kind": "thinking",
+   "text": "I'm stuck on the tool call: it keeps rejecting my input, so I'm rechecking the number parameter and the required fields. I've tried four times, and I'm considering sending \"funds\" as a JSON string array with all fields included. If this attempt fails too, I'll tell the user what went wrong."
+  },
+  {
+   "n": 17,
+   "kind": "answer",
+   "answer": {
+    "answerable": true,
+    "answer_text": "Artemis US Select Fund had the highest ten-year return among the funds I could check: 318.9% cumulative, on its primary share class (Class I accumulation GBP), to 28 February 2026. Next were Artemis US Extended Alpha Fund (305.9%) and Artemis SmartGARP Global Emerging Markets Equity Fund (298.7%).",
+    "funds": [
+     "Artemis US Select Fund"
+    ],
+    "funds_considered": [
+     "Artemis US Select Fund",
+     "Artemis US Extended Alpha Fund",
+     "Artemis SmartGARP Global Emerging Markets Equity Fund",
+     "Artemis SmartGARP Global Smaller Companies Fund",
+     "Artemis Monthly Distribution Fund",
+     "Artemis UK Special Situations Fund",
+     "Artemis High Income Fund",
+     "Artemis Strategic Bond Fund",
+     "Artemis Short-Duration Strategic Bond Fund",
+     "Artemis Corporate Bond Fund"
+    ],
+    "number": 318.9,
+    "share_class": "Class I accumulation GBP",
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 142,
+      "quote": "Fund **  399.6 318.9 82.7 74.6 16.7 11.0"
+     }
+    ],
+    "confidence": "medium",
+    "why_not_higher": "I ran out of searches before checking every Artemis fund. I did not see performance tables for Artemis Atlas Fund, Artemis US Smaller Companies Fund, or the Global Select, Global Income and Long-Term Investment funds, so one of them could have a higher ten-year figure."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1130,
+   "read": 0,
+   "output": 168
+  },
+  {
+   "input": 2,
+   "write": 9029,
+   "read": 1130,
+   "output": 267
+  },
+  {
+   "input": 2,
+   "write": 7163,
+   "read": 10159,
+   "output": 1389
+  },
+  {
+   "input": 2,
+   "write": 15606,
+   "read": 17322,
+   "output": 2098
+  },
+  {
+   "input": 2,
+   "write": 2135,
+   "read": 32928,
+   "output": 1260
+  },
+  {
+   "input": 2,
+   "write": 1297,
+   "read": 35063,
+   "output": 968
+  },
+  {
+   "input": 2,
+   "write": 982,
+   "read": 36360,
+   "output": 891
+  },
+  {
+   "input": 2,
+   "write": 908,
+   "read": 37342,
+   "output": 907
+  }
+ ],
+ "total": {
+  "input": 18,
+  "write": 38250,
+  "read": 170304,
+  "output": 7948
+ },
+ "seconds": 32.2,
+ "id": "H18",
+ "rep": 1,
+ "verdict": "right",
+ "given": "US Select Class I accumulation GBP 318.9",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 142,
+    "quote": "Fund **  399.6 318.9 82.7 74.6 16.7 11.0"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "Atlas",
+  "US Smaller Companies"
+ ]
+}

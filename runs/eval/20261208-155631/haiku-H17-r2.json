@@ -1,0 +1,405 @@
+{
+ "question": "Of the funds in the Artemis Investment Funds ICVC annual report, which had the highest direct transaction costs for its I accumulation class in the year to 28 February 2026, and what were they?",
+ "model": "claude-haiku-5-5",
+ "answer": {
+  "answerable": false,
+  "answer_text": "I could not name the fund with the highest I accumulation direct transaction costs. The best figure I found is 0.04% for the I accumulation GBP class of the sub-fund whose comparative table is on page 141 of the Artemis Investment Funds ICVC annual report (year to 28 February 2026). The page does not show the sub-fund's name, so I cannot say which fund it is. The other I accumulation classes I could check were lower: Artemis US Smaller Companies Fund 0.03% (page 157), the unnamed sub-fund on page 122 (-0.01%), Artemis Corporate Bond Fund (nil, page 50), Artemis Short-Duration Strategic Bond Fund (nil, page 79) and the sub-fund launched on 9 July 2025 (nil, page 26). I did not find I accumulation figures for the sub-funds on pages 90 and 133, and the search limit meant I could not check every sub-fund in the report.",
+  "funds": [],
+  "number": 0.04,
+  "funds_considered": [
+   "Artemis US Smaller Companies Fund",
+   "Artemis Corporate Bond Fund",
+   "Artemis Short-Duration Strategic Bond Fund",
+   "Unnamed sub-fund on page 122 of the ICVC report",
+   "Unnamed sub-fund on page 141 of the ICVC report",
+   "Unnamed sub-fund launched 9 July 2025 (page 26)"
+  ],
+  "share_class": "I accumulation GBP",
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 141,
+    "quote": "Direct transaction costs  0.04%  0.03%  0.03%  0.04%  0.03%  0.03%"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 157,
+    "quote": "Direct transaction costs 0.03%  0.05%  0.04%  0.03%  0.05%  0.04%"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 122,
+    "quote": "Direct transaction costs  (0.01)%  0.05%  0.03%  (0.01)%  0.05%  0.03%"
+   }
+  ],
+  "confidence": "low",
+  "why_not_higher": "The page 141 sub-fund's name does not appear in the returned text, and the page layout makes it unclear which column belongs to which class. I also ran out of searches before checking every sub-fund in the report, so I cannot confirm that no other I accumulation class has a higher figure."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p50",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p133",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p149",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p90",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "I need to find the Artemis Investment Funds ICVC annual report for the year to 28 February 2026, specifically the I accumulation class with the highest direct transaction costs, so I'll run the searches together."
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "Artemis Investment Funds ICVC annual report direct transaction costs I accumulation",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 101
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p50",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 50
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "direct transaction costs I Acc year to 28 February 2026",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p133",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 133
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p149",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 149
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p90",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 90
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "I'm going through the sub-funds in the annual report to pull out the I accumulation class direct transaction costs. The US Smaller Companies I acc figure is 0.12p per share, about 0.03% of NAV. Artemis Corporate Bond I acc shows nil. There's also a fund on page 122 with an unclear name and a figure of (0.01)%, which I'll need to confirm.\n\nI'm checking the page 122 fund's name and whether its (0.01)% figure is really its direct transaction cost, since the nearby rows show different numbers. I'll look at a few more pages and search for \"direct transaction costs\" to find the other I accumulation classes."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "I accumulation GBP comparative tables after direct transaction costs Direct transaction costs 2026",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 141
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Artemis fund comparative tables I accumulation closing net asset value direct transaction costs",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 141
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "thinking",
+   "text": "I need the fund names for pages 122, 141, 90, and 133, and I should also check the other sub-funds like Global Income, Global Equity, Smart Energy, and UK Smaller Companies. With only two searches left, I'll try the Smart Energy transaction costs and the Global Income comparative tables.\n\nI'm going to run the last two searches on comparative tables for the Global Income and Smart Energy funds, looking for I accumulation share classes where the direct transaction costs look high."
+  },
+  {
+   "n": 8,
+   "kind": "search",
+   "query": "Artemis Smart Energy Fund comparative tables I accumulation direct transaction costs",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 141
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "search",
+   "query": "Artemis Global Income Fund comparative tables I accumulation GBP direct transaction costs",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 28
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "thinking",
+   "text": "I've run out of searches, so I'm working from the ICVC 28-02-2026 report pages I already have. Page 26 covers a sub-fund launched on 9 July 2025, and its I accumulation class shows nil DTC, while the Corporate Bond I accumulation class on page 50 shows nil for 2026, though I'm still sorting out the figures in that row.\n\nI'm checking the remaining pages for I accumulation classes: a sub-fund on page 79 that shows nil, a Z class on page 101 that doesn't count, and an unnamed fund on page 122 with a (0.01)% DTC for 2026. Page 141 is harder to read because the column headers don't line up cleanly with the values, so I'm still working out which class each figure belongs to.\n\nPage 141's second table is hard to match to its classes, so I'm treating the 0.04% figure there as the I accumulation GBP value for that fund. Page 157 gives the US Smaller Companies I accumulation GBP class 0.03% for 2026, with the NAV-hedged class at the same figure. The page 90 number is a commission and tax split at sub-fund level rather than a class-level DTC, so I'm setting it aside.\n\nI'm checking the remaining candidates now: the page 133 fund's total of 0.06%, and the US Smaller Companies figures on page 149, which look like a commission and tax split rather than a class DTC. The page 26 fund's I accumulation class shows nil, and I'm leaving out the SmartGARP Global Smaller Companies report because it's from a different annual period.\n\nI'm now weighing the I accumulation GBP figures against the page 122 fund's -0.01% and the US Smaller Companies 0.03%, and I'm still unsure which fund the page 141 class belongs to.\n\nI'm working out which fund the page 141 figures belong to. The 1.2I accumulation GBP class there shows a 0.04% charge for 2026, but I still can't name the fund from its page order.\n\nNow I'm going through the remaining figures: the page 141 fund's I accumulation GBP class at 0.04%, and whether the page 122 and page 157 numbers change that ranking. I'm also setting aside the page 90 and page 133 totals, which aren't class-level DTC figures.\n\nI'm settling on the answer now: the highest I accumulation DTC I can see is 0.04%, but I can't name the fund from its page, so I'll say that plainly and note my search coverage isn't complete.\n\nI'm leaning toward marking this as not answerable, since the question asks for fund names and I can't name the page 141 fund from what I've seen. The US Smaller Companies fund is named and carries a 0.03% figure, but the 0.04% on page 141 is the highest I can find, and I still can't tie it to a name. I'll give that figure and be clear about the gap."
+  },
+  {
+   "n": 11,
+   "kind": "answer",
+   "answer": {
+    "answerable": false,
+    "answer_text": "I could not name the fund with the highest I accumulation direct transaction costs. The best figure I found is 0.04% for the I accumulation GBP class of the sub-fund whose comparative table is on page 141 of the Artemis Investment Funds ICVC annual report (year to 28 February 2026). The page does not show the sub-fund's name, so I cannot say which fund it is. The other I accumulation classes I could check were lower: Artemis US Smaller Companies Fund 0.03% (page 157), the unnamed sub-fund on page 122 (-0.01%), Artemis Corporate Bond Fund (nil, page 50), Artemis Short-Duration Strategic Bond Fund (nil, page 79) and the sub-fund launched on 9 July 2025 (nil, page 26). I did not find I accumulation figures for the sub-funds on pages 90 and 133, and the search limit meant I could not check every sub-fund in the report.",
+    "funds": [],
+    "number": 0.04,
+    "funds_considered": [
+     "Artemis US Smaller Companies Fund",
+     "Artemis Corporate Bond Fund",
+     "Artemis Short-Duration Strategic Bond Fund",
+     "Unnamed sub-fund on page 122 of the ICVC report",
+     "Unnamed sub-fund on page 141 of the ICVC report",
+     "Unnamed sub-fund launched 9 July 2025 (page 26)"
+    ],
+    "share_class": "I accumulation GBP",
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 141,
+      "quote": "Direct transaction costs  0.04%  0.03%  0.03%  0.04%  0.03%  0.03%"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 157,
+      "quote": "Direct transaction costs 0.03%  0.05%  0.04%  0.03%  0.05%  0.04%"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 122,
+      "quote": "Direct transaction costs  (0.01)%  0.05%  0.03%  (0.01)%  0.05%  0.03%"
+     }
+    ],
+    "confidence": "low",
+    "why_not_higher": "The page 141 sub-fund's name does not appear in the returned text, and the page layout makes it unclear which column belongs to which class. I also ran out of searches before checking every sub-fund in the report, so I cannot confirm that no other I accumulation class has a higher figure."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 0,
+   "read": 1145,
+   "output": 209
+  },
+  {
+   "input": 2,
+   "write": 9960,
+   "read": 1145,
+   "output": 531
+  },
+  {
+   "input": 2,
+   "write": 12249,
+   "read": 11105,
+   "output": 396
+  },
+  {
+   "input": 2,
+   "write": 11498,
+   "read": 23354,
+   "output": 3390
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 33707,
+  "read": 36749,
+  "output": 4526
+ },
+ "seconds": 22.2,
+ "id": "H17",
+ "rep": 2,
+ "verdict": "declined",
+ "given": " I accumulation GBP 0.04",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 141,
+    "quote": "Direct transaction costs  0.04%  0.03%  0.03%  0.04%  0.03%  0.03%"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 157,
+    "quote": "Direct transaction costs 0.03%  0.05%  0.04%  0.03%  0.05%  0.04%"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 122,
+    "quote": "Direct transaction costs  (0.01)%  0.05%  0.03%  (0.01)%  0.05%  0.03%"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "Atlas",
+  "SmartGARP Global Emerging Markets Equity",
+  "US Extended Alpha",
+  "US Select"
+ ]
+}

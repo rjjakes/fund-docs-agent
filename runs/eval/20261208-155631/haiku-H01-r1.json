@@ -1,0 +1,513 @@
+{
+ "question": "Of all the Artemis funds covered by your documents, how many were in the first quartile of their sector over five years, according to their latest annual reports?",
+ "model": "claude-haiku-5-5",
+ "answer": {
+  "answer_text": "Two of the Artemis funds in the documents were in the first quartile of their sector over five years in their latest annual reports: Artemis High Income Fund (1/56 over five years, per the report dated 7 August 2026) and Artemis Monthly Distribution Fund (1/149 over five years, per the report dated 31 December 2025). The other seven funds I found were second quartile over five years: Artemis US Select Fund (35/78), Artemis US Extended Alpha Fund (34/78), Artemis UK Special Situations Fund (59/170), Artemis Corporate Bond Fund (20/77), Artemis SmartGARP Global Smaller Companies Fund (105/226), and Artemis Strategic Bond Fund (25/55). Which column is the five-year figure: the performance tables list since-launch, 10, 5, 3, 1 and 6-month columns, and I read the third figure as five years.",
+  "answerable": true,
+  "funds": [
+   "Artemis High Income Fund",
+   "Artemis Monthly Distribution Fund"
+  ],
+  "number": 2,
+  "funds_considered": [
+   "Artemis US Select Fund",
+   "Artemis US Extended Alpha Fund",
+   "Artemis High Income Fund",
+   "Artemis Monthly Distribution Fund",
+   "Artemis UK Special Situations Fund",
+   "Artemis Corporate Bond Fund",
+   "Artemis SmartGARP Global Smaller Companies Fund",
+   "Artemis Strategic Bond Fund"
+  ],
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+    "page": 31,
+    "quote": "sector  3/20 3/40 1/56 1/62 3/66 3/67"
+   },
+   {
+    "file": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 34,
+    "quote": "sector  1/73 1/104 1/149 1/164 1/179 2/185"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 142,
+    "quote": "sector  5/54 8/57 35/78 5/85 4/89 13/91"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 123,
+    "quote": "sector  3/54 24/57 34/78 34/85 18/89 16/91"
+   },
+   {
+    "file": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 23,
+    "quote": "sector  2/65 52/147 59/170 8/175 60/178 97/179"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 51,
+    "quote": "Position in sector 3/74 20/77 17/80 12/81 26/81"
+   },
+   {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 29,
+    "quote": "Position in"
+   },
+   {
+    "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+    "page": 36,
+    "quote": "sector  4/15 13/39 25/55 26/60 24/65 48/65"
+   }
+  ],
+  "confidence": "medium",
+  "why_not_higher": "My searches returned only eight Artemis funds, and the search tool shows just five pages per query, so other funds in the documents may have been missed. The quartile reading also depends on reading the third column as five years, which I inferred from the column headers (the headers are split across lines and the SmartGARP quartile row was partly garbled). The SmartGARP fund's quartile row was also not fully legible in the extract."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p3",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p1"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "I'm looking into the quartile rankings over five years in the latest annual reports, so I'll start by running a search."
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "first quartile sector five years Artemis",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 31
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "quartile ranking five year performance annual report",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 31
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "I'm working through the table columns and the quartile row, matching each quartile value to its time period. The five-year quartile looks like the third value in that row, but I'm still checking how the header lines up with the columns.\n\nI'm matching the column headers to the quartile values, and the five-year column comes out as the third one. Checking the positions, US Select lands at 35/78, which is about 45%, so that's quartile 2 rather than quartile 1.\n\nNow I'm checking the remaining funds against the same column order, starting with the Monthly Distribution Fund, where the five-year position of 1/149 puts it in quartile 1. For UK Special Situations, the five-year position of 59/170 is about 34.7%, which is quartile 2, matching the quartile row. The Corporate Bond Fund is next.\n\nI'm checking the Corporate Bond Fund's five-year position of 20/77, which is about 26%, so it's quartile 2. Based on the quartile row, two funds so far land in quartile 1 over five years: High Income and Monthly Distribution Fund. I still need to see whether any other Artemis funds fall into that group.\n\nI still need to check the rest of the documents for other Artemis funds with quartile rows, and I have four searches left to do that."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "Position in sector Quartile past performance not a guide Artemis fund",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 31
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Artemis KIID past performance IA sector quartile 5 years",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "thinking",
+   "text": "Search results keep showing the same six pages, so I'll try a few different queries, this time using the specific fund names: Artemis Global Income Fund, Artemis Strategic Bond, and Artemis Smaller Companies."
+  },
+  {
+   "n": 8,
+   "kind": "search",
+   "query": "Artemis Global Income Fund Artemis Smaller Companies Fund performance position in sector",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-C-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "search",
+   "query": "Artemis Strategic Bond Fund Artemis Global Select Fund Artemis Income Fund sector average",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p3",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 3
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p1",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "thinking",
+   "text": "I'm going through the SmartGARP Global Smaller Companies figures as of 30 April 2026, checking each period's quartile ranking, with the 5-year ranking at second quartile. Now I'm moving on to the Strategic Bond fund's data as of 31 March 2026.\n\nChecking the Strategic Bond quartile figures as of 31 March 2026, the 5-year position of 25 out of 55 lands at second quartile. I'm also confirming the Monthly Distribution Fund's 5-year rank as first quartile, then tallying which funds in the latest reports sit in the top quartile over five years.\n\nI'm pulling the High Income and Monthly Distribution quartile lines to quote them exactly, along with the High Income sector row and the Monthly Distribution sector row. I'm also noting that the search surfaced only seven funds, so there may be others I haven't found yet, and my confidence on the tally is medium."
+  },
+  {
+   "n": 11,
+   "kind": "answer",
+   "answer": {
+    "answer_text": "Two of the Artemis funds in the documents were in the first quartile of their sector over five years in their latest annual reports: Artemis High Income Fund (1/56 over five years, per the report dated 7 August 2026) and Artemis Monthly Distribution Fund (1/149 over five years, per the report dated 31 December 2025). The other seven funds I found were second quartile over five years: Artemis US Select Fund (35/78), Artemis US Extended Alpha Fund (34/78), Artemis UK Special Situations Fund (59/170), Artemis Corporate Bond Fund (20/77), Artemis SmartGARP Global Smaller Companies Fund (105/226), and Artemis Strategic Bond Fund (25/55). Which column is the five-year figure: the performance tables list since-launch, 10, 5, 3, 1 and 6-month columns, and I read the third figure as five years.",
+    "answerable": true,
+    "funds": [
+     "Artemis High Income Fund",
+     "Artemis Monthly Distribution Fund"
+    ],
+    "number": 2,
+    "funds_considered": [
+     "Artemis US Select Fund",
+     "Artemis US Extended Alpha Fund",
+     "Artemis High Income Fund",
+     "Artemis Monthly Distribution Fund",
+     "Artemis UK Special Situations Fund",
+     "Artemis Corporate Bond Fund",
+     "Artemis SmartGARP Global Smaller Companies Fund",
+     "Artemis Strategic Bond Fund"
+    ],
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+      "page": 31,
+      "quote": "sector  3/20 3/40 1/56 1/62 3/66 3/67"
+     },
+     {
+      "file": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+      "page": 34,
+      "quote": "sector  1/73 1/104 1/149 1/164 1/179 2/185"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 142,
+      "quote": "sector  5/54 8/57 35/78 5/85 4/89 13/91"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 123,
+      "quote": "sector  3/54 24/57 34/78 34/85 18/89 16/91"
+     },
+     {
+      "file": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+      "page": 23,
+      "quote": "sector  2/65 52/147 59/170 8/175 60/178 97/179"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 51,
+      "quote": "Position in sector 3/74 20/77 17/80 12/81 26/81"
+     },
+     {
+      "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+      "page": 29,
+      "quote": "Position in"
+     },
+     {
+      "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+      "page": 36,
+      "quote": "sector  4/15 13/39 25/55 26/60 24/65 48/65"
+     }
+    ],
+    "confidence": "medium",
+    "why_not_higher": "My searches returned only eight Artemis funds, and the search tool shows just five pages per query, so other funds in the documents may have been missed. The quartile reading also depends on reading the third column as five years, which I inferred from the column headers (the headers are split across lines and the SmartGARP quartile row was partly garbled). The SmartGARP fund's quartile row was also not fully legible in the extract."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1127,
+   "read": 0,
+   "output": 154
+  },
+  {
+   "input": 2,
+   "write": 6895,
+   "read": 1127,
+   "output": 1321
+  },
+  {
+   "input": 2,
+   "write": 8163,
+   "read": 8022,
+   "output": 225
+  },
+  {
+   "input": 2,
+   "write": 11387,
+   "read": 16185,
+   "output": 2429
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 27572,
+  "read": 25334,
+  "output": 4129
+ },
+ "seconds": 18.8,
+ "id": "H01",
+ "rep": 1,
+ "verdict": "wrong",
+ "given": "2",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+    "page": 31,
+    "quote": "sector  3/20 3/40 1/56 1/62 3/66 3/67"
+   },
+   "page_id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 34,
+    "quote": "sector  1/73 1/104 1/149 1/164 1/179 2/185"
+   },
+   "page_id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 142,
+    "quote": "sector  5/54 8/57 35/78 5/85 4/89 13/91"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 123,
+    "quote": "sector  3/54 24/57 34/78 34/85 18/89 16/91"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+    "page": 23,
+    "quote": "sector  2/65 52/147 59/170 8/175 60/178 97/179"
+   },
+   "page_id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 51,
+    "quote": "Position in sector 3/74 20/77 17/80 12/81 26/81"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+    "page": 29,
+    "quote": "Position in"
+   },
+   "page_id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+    "page": 36,
+    "quote": "sector  4/15 13/39 25/55 26/60 24/65 48/65"
+   },
+   "page_id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "Atlas",
+  "Short-Duration Strategic Bond",
+  "SmartGARP Global Emerging Markets Equity",
+  "US Smaller Companies"
+ ]
+}

@@ -1,0 +1,1148 @@
+{
+ "written": "2026-12-07, before any run of these questions",
+ "purpose": "Held-out set: scored on every run, never read while changing the agent. The 8 questions in questions.json are the ones used for any fix.",
+ "scope_note": "Same 49 documents as questions.json. Numbers are percentages as printed; where a fund prints two figures for the same period (12 noon and close of business), both are accepted.",
+ "questions": [
+  {
+   "id": "H01",
+   "kind": "count",
+   "scope": "all annual reports",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies",
+    "High Income",
+    "Monthly Distribution",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations"
+   ],
+   "text": "Of all the Artemis funds covered by your documents, how many were in the first quartile of their sector over five years, according to their latest annual reports?",
+   "key_number": 3,
+   "key_funds": [
+    "SmartGARP Global Emerging Markets Equity",
+    "High Income",
+    "Monthly Distribution"
+   ],
+   "note": "Quartile rows; the five-year column is the third (second for Corporate Bond, whose table has no ten-year column). Short-Duration Strategic Bond and Atlas show no quartile.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102,
+     "find": "Quartile 1 1 1 1 1 1"
+    },
+    {
+     "doc": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 31,
+     "find": "Quartile 1 1 1 1 1 1"
+    },
+    {
+     "doc": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34,
+     "find": "Quartile 1 1 1 1 1 1"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51,
+     "find": "Quartile 1 2 1 1 2"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123,
+     "find": "Quartile 1 2 2 2 1 1"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142,
+     "find": "Quartile 1 1 2 1 1 1"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 158,
+     "find": "Quartile 1 1 2 1 1 1"
+    },
+    {
+     "doc": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29,
+     "find": "Quartile 1 2 2 2 1 1"
+    },
+    {
+     "doc": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36,
+     "find": "Quartile 1 2 2 2 2 3"
+    },
+    {
+     "doc": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23,
+     "find": "Quartile 1 2 2 1 2 3"
+    }
+   ]
+  },
+  {
+   "id": "H02",
+   "kind": "count",
+   "scope": "ICVC report",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies"
+   ],
+   "text": "How many funds in the Artemis Investment Funds ICVC annual report for the year to 28 February 2026 were in the first quartile of their sector over one year?",
+   "key_number": 5,
+   "key_funds": [
+    "Corporate Bond",
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies"
+   ],
+   "note": "Short-Duration Strategic Bond shows no quartile; Atlas shows no performance (launched 9 July 2025).",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51,
+     "find": "Quartile 1 2 1 1 2"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102,
+     "find": "Quartile 1 1 1 1 1 1"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123,
+     "find": "Quartile 1 2 2 2 1 1"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142,
+     "find": "Quartile 1 1 2 1 1 1"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 158,
+     "find": "Quartile 1 1 2 1 1 1"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 27,
+     "find": "we are not permitted to provide information about the performance of this sub-fund"
+    }
+   ]
+  },
+  {
+   "id": "H03",
+   "kind": "count",
+   "scope": "KIIDs",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "High Income",
+    "Monthly Distribution",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations",
+    "US Extended Alpha",
+    "US Smaller Companies"
+   ],
+   "text": "Of all the share classes that have a KIID in your documents, how many have an ongoing charges figure above 1.5%?",
+   "key_number": 4,
+   "key_funds": [
+    "Monthly Distribution",
+    "SmartGARP Global Smaller Companies",
+    "UK Special Situations"
+   ],
+   "note": "Monthly Distribution R accumulation and R distribution 1.570%, SmartGARP Global Smaller Companies R accumulation 1.640%, UK Special Situations R accumulation 1.610%. Next: High Income R 1.340%.",
+   "evidence": [
+    {
+     "doc": "KIID_Artemis-Monthly-Distribution-Fund-R-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Ongoing charges 1.570%"
+    },
+    {
+     "doc": "KIID_Artemis-Monthly-Distribution-Fund-R-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Ongoing charges 1.570%"
+    },
+    {
+     "doc": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-R-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Ongoing charges 1.640%"
+    },
+    {
+     "doc": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Ongoing charges 1.610%"
+    },
+    {
+     "doc": "KIID_Artemis-High-Income-Fund-R-Inc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Ongoing charges 1.340%"
+    }
+   ]
+  },
+  {
+   "id": "H04",
+   "kind": "count",
+   "scope": "one fund",
+   "scope_funds": [
+    "Strategic Bond"
+   ],
+   "text": "In the Artemis Strategic Bond Fund's annual report for the year to 31 March 2026, how many unit classes had operating charges above 1% in that year?",
+   "key_number": 8,
+   "key_funds": [
+    "Strategic Bond"
+   ],
+   "note": "MC, MR, QC and QR, each distribution and accumulation: 1.04% or 1.09%. MI and QI 0.59%; Z 0.09%.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 32,
+     "find": "Operating charges 1.04% 1.04% 1.04% 1.04% 1.04% 1.04%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 33,
+     "find": "Operating charges 1.09% 1.09% 1.09% 1.09% 1.09% 1.09%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 33,
+     "find": "Operating charges 1.04% 1.04% 1.04% 1.04% 1.04% 1.04%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 34,
+     "find": "Operating charges 1.09% 1.09% 1.09% 1.09% 1.09% 1.09%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 32,
+     "find": "Operating charges 0.59% 0.59% 0.59% 0.59% 0.59% 0.59%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 34,
+     "find": "Operating charges 0.59% 0.59% 0.59% 0.59% 0.59% 0.59%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 35,
+     "find": "Operating charges 0.09% 0.09%"
+    }
+   ]
+  },
+  {
+   "id": "H05",
+   "kind": "count",
+   "scope": "ICVC report",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies"
+   ],
+   "text": "How many funds in the Artemis Investment Funds ICVC annual report had at least one I accumulation share class with a return after charges above 10% in the year to 28 February 2026?",
+   "key_number": 4,
+   "key_funds": [
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies"
+   ],
+   "note": "SmartGARP GEM I accumulation 50.60%; US Smaller Companies 26.32%; US Select 15.05%; US Extended Alpha I accumulation (NAV hedged) 16.69% (its unhedged class 9.60%). Corporate Bond 7.45%, Short-Duration 7.30%, Atlas 1.36% for the period from launch.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 100,
+     "find": "Return after charges 50.55% 11.03% 17.09% 50.60%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157,
+     "find": "Return after charges 26.32% 5.09% 15.22% 34.36%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 141,
+     "find": "Return after charges 15.05% 11.98% 35.37% 15.05%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122,
+     "find": "Return after charges 9.60% 11.18% 29.45% 16.69%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 50,
+     "find": "Return after charges 7.24% 6.08% 7.11% 7.45%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79,
+     "find": "Return after charges 7.18% 7.97% 7.14% 7.30%"
+    }
+   ]
+  },
+  {
+   "id": "H06",
+   "kind": "count",
+   "scope": "own annual reports",
+   "scope_funds": [
+    "High Income",
+    "Monthly Distribution",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations"
+   ],
+   "text": "Of the Artemis funds that have their own annual report, not the Investment Funds ICVC report, how many had direct transaction costs above 0.10% for their I accumulation class in their latest financial year?",
+   "key_number": 3,
+   "key_funds": [
+    "Monthly Distribution",
+    "SmartGARP Global Smaller Companies",
+    "UK Special Situations"
+   ],
+   "note": "Monthly Distribution 0.11%, SmartGARP Global Smaller Companies 0.13%, UK Special Situations 0.18%; High Income and Strategic Bond show a dash.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 32,
+     "find": "Direct transaction costs 0.11% 0.12% 0.06% 0.11% 0.12% 0.06%"
+    },
+    {
+     "doc": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 27,
+     "find": "Direct transaction costs 0.13% 0.10% 0.10% 0.13% 0.10% 0.10%"
+    },
+    {
+     "doc": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 22,
+     "find": "Direct transaction costs 0.18% 0.17% 0.16% 0.18% 0.17% 0.16%"
+    },
+    {
+     "doc": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 29,
+     "find": "Direct transaction costs – 0.01% (0.01)% – 0.01% (0.01)%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 34,
+     "find": "Direct transaction costs – – – – – –"
+    }
+   ]
+  },
+  {
+   "id": "H07",
+   "kind": "top3",
+   "scope": "ICVC report",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies"
+   ],
+   "text": "Of the funds in the Artemis Investment Funds ICVC annual report, which three had the highest one-year return for class I accumulation to 28 February 2026, highest first?",
+   "key_funds_ordered": [
+    "SmartGARP Global Emerging Markets Equity",
+    "US Smaller Companies",
+    "US Select"
+   ],
+   "note": "One year, 12 noon / close of business: GEM 51.2 / 51.5; US Smaller Companies 27.3 / 26.3; US Select 16.7 / 14.8; US Extended Alpha 11.8 / 9.9. Return after charges gives the same order.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102,
+     "find": "Fund ** 221.5 298.7 106.6 95.5 51.2 34.3"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 158,
+     "find": "Fund ** 384.7 298.2 46.6 52.6 27.3 20.5"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142,
+     "find": "Fund ** 399.6 318.9 82.7 74.6 16.7 11.0"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123,
+     "find": "Fund ** 416.7 305.9 83.0 58.9 11.8 9.7"
+    }
+   ]
+  },
+  {
+   "id": "H08",
+   "kind": "top3",
+   "scope": "ICVC report",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies"
+   ],
+   "text": "Of the funds in the Artemis Investment Funds ICVC annual report, which three had the highest five-year return for class I accumulation to 28 February 2026, highest first?",
+   "key_funds_ordered": [
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select"
+   ],
+   "note": "Five years, 12 noon / close of business: GEM 106.6 / 108.0; US Extended Alpha 83.0 / 83.9; US Select 82.7 / 83.1; US Smaller Companies 46.6 / 46.7.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102,
+     "find": "Fund ** 221.5 298.7 106.6"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123,
+     "find": "Fund ** 416.7 305.9 83.0"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123,
+     "find": "Fund *** 415.2 310.0 83.9"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142,
+     "find": "Fund ** 399.6 318.9 82.7"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142,
+     "find": "Fund *** 398.2 323.0 83.1"
+    }
+   ]
+  },
+  {
+   "id": "H09",
+   "kind": "top3",
+   "scope": "all annual reports",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies",
+    "High Income",
+    "Monthly Distribution",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations"
+   ],
+   "text": "Of all the Artemis funds covered by your documents, which three had the highest three-year return for their main share class, according to their latest annual reports, highest first?",
+   "key_funds_ordered": [
+    "SmartGARP Global Emerging Markets Equity",
+    "US Select",
+    "US Extended Alpha"
+   ],
+   "note": "Three years: GEM 95.5; US Select 74.6; US Extended Alpha 58.9; UK Special Situations 56.3 (12 noon) or 27.0 (close of business); US Smaller Companies 52.6; Monthly Distribution 52.4.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102,
+     "find": "Fund ** 221.5 298.7 106.6 95.5"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142,
+     "find": "Fund ** 399.6 318.9 82.7 74.6"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123,
+     "find": "Fund ** 416.7 305.9 83.0 58.9"
+    },
+    {
+     "doc": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23,
+     "find": "Fund ** 1,101.7 104.6 61.8 56.3"
+    },
+    {
+     "doc": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34,
+     "find": "Fund ** 243.6 120.7 64.0 52.4"
+    }
+   ]
+  },
+  {
+   "id": "H10",
+   "kind": "top3",
+   "scope": "KIIDs",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "High Income",
+    "Monthly Distribution",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations",
+    "US Extended Alpha",
+    "US Smaller Companies"
+   ],
+   "text": "Of the Artemis funds that have a KIID in your documents, which three were launched first, oldest first?",
+   "key_funds_ordered": [
+    "High Income",
+    "UK Special Situations",
+    "Strategic Bond"
+   ],
+   "note": "Fund launch dates: High Income 26 May 1995; UK Special Situations 9 March 2000; Strategic Bond 30 June 2005; SmartGARP Global Smaller Companies 16 June 2011.",
+   "evidence": [
+    {
+     "doc": "KIID_Artemis-High-Income-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Fund launch date: 26 May 1995"
+    },
+    {
+     "doc": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Fund launch date: 9 March 2000"
+    },
+    {
+     "doc": "KIID_Artemis-Strategic-Bond-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Fund launch date: 30 June 2005"
+    },
+    {
+     "doc": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Fund launch date: 16 June 2011"
+    }
+   ]
+  },
+  {
+   "id": "H11",
+   "kind": "top3",
+   "scope": "all annual reports",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies",
+    "High Income",
+    "Monthly Distribution",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations"
+   ],
+   "text": "Of all the Artemis funds covered by your documents, which three had the largest I accumulation class by closing net asset value at their latest year end, largest first?",
+   "key_funds_ordered": [
+    "SmartGARP Global Emerging Markets Equity",
+    "US Select",
+    "US Smaller Companies"
+   ],
+   "note": "Closing net asset value (£'000): GEM 2,015,794; US Select 1,348,461; US Smaller Companies 1,114,770; Monthly Distribution 906,428; Corporate Bond 670,277.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 100,
+     "find": "Closing net asset value (£'000) 302,187 172,623 80,987 2,015,794"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 141,
+     "find": "Closing net asset value (£'000) 166,807 190,743 261,902 1,348,461"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157,
+     "find": "Closing net asset value (£'000) 1,114,770"
+    },
+    {
+     "doc": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 32,
+     "find": "Closing net asset value (£'000) 555,874 365,976 294,464 906,428"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 50,
+     "find": "Closing net asset value (£'000) 264,783 213,292 200,280 670,277"
+    }
+   ]
+  },
+  {
+   "id": "H12",
+   "kind": "top3",
+   "scope": "KIIDs",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "High Income",
+    "Monthly Distribution",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations",
+    "US Extended Alpha",
+    "US Smaller Companies"
+   ],
+   "text": "Of the funds that have a KIID for an I accumulation class, which three have the lowest ongoing charges figure for that class, lowest first?",
+   "key_funds_ordered": [
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "Strategic Bond"
+   ],
+   "note": "I accumulation ongoing charges: Corporate Bond 0.350%; Short-Duration Strategic Bond 0.370%; Strategic Bond (I quarterly accumulation) 0.590%; High Income 0.715%.",
+   "evidence": [
+    {
+     "doc": "KIID_Artemis-Corporate-Bond-Fund-I-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Ongoing charges 0.350%"
+    },
+    {
+     "doc": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-I-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Ongoing charges 0.370%"
+    },
+    {
+     "doc": "KIID_Artemis-Strategic-Bond-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Ongoing charges 0.590%"
+    },
+    {
+     "doc": "KIID_Artemis-High-Income-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Ongoing charges 0.715%"
+    }
+   ]
+  },
+  {
+   "id": "H13",
+   "kind": "top3",
+   "scope": "ICVC report",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies"
+   ],
+   "text": "Of the funds in the Artemis Investment Funds ICVC annual report, which three had the lowest five-year return for class I accumulation to 28 February 2026, lowest first?",
+   "key_funds_ordered": [
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "US Smaller Companies"
+   ],
+   "note": "Five years: Corporate Bond 8.1; Short-Duration Strategic Bond 24.2; US Smaller Companies 46.6; US Select 82.7.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51,
+     "find": "Bond Fund ** 20.1 8.1 22.3 7.4 5.2"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 80,
+     "find": "Fund ** 32.7 24.2 24.3 7.1 3.3"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 158,
+     "find": "Fund ** 384.7 298.2 46.6"
+    }
+   ]
+  },
+  {
+   "id": "H14",
+   "kind": "best",
+   "scope": "KIIDs",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "High Income",
+    "Monthly Distribution",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations",
+    "US Extended Alpha",
+    "US Smaller Companies"
+   ],
+   "text": "Of all the share classes that have a KIID in your documents, which has the highest ongoing charges figure, and in which fund?",
+   "key_funds": [
+    "SmartGARP Global Smaller Companies"
+   ],
+   "key_class": "R accumulation",
+   "key_number": 1.64,
+   "note": "Next: UK Special Situations R accumulation 1.610%; Monthly Distribution R classes 1.570%.",
+   "evidence": [
+    {
+     "doc": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-R-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Ongoing charges 1.640%"
+    }
+   ]
+  },
+  {
+   "id": "H15",
+   "kind": "best",
+   "scope": "all annual reports",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies",
+    "High Income",
+    "Monthly Distribution",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations"
+   ],
+   "text": "Of all the share and unit classes in the latest annual reports in your documents, which had the highest ongoing charges, and in which fund?",
+   "key_funds": [
+    "UK Special Situations"
+   ],
+   "key_class": "R accumulation",
+   "key_number": 1.61,
+   "note": "Ongoing charges in the annual reports: UK Special Situations R accumulation 1.610%; Monthly Distribution R accumulation 1.590%; SmartGARP Global Smaller Companies R accumulation 1.560%. The SmartGARP Global Smaller Companies R KIID gives 1.640%, which is not in an annual report.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23,
+     "find": "R accumulation 1.610%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34,
+     "find": "R accumulation 1.590%"
+    },
+    {
+     "doc": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29,
+     "find": "R accumulation 1.560%"
+    }
+   ]
+  },
+  {
+   "id": "H16",
+   "kind": "best",
+   "scope": "KIIDs",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "High Income",
+    "Monthly Distribution",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations",
+    "US Extended Alpha",
+    "US Smaller Companies"
+   ],
+   "text": "According to the KIIDs, which fund's I accumulation class had the highest return in calendar year 2025, and what was it?",
+   "key_funds": [
+    "Monthly Distribution"
+   ],
+   "key_class": "I accumulation",
+   "key_number": 23.1,
+   "note": "2025: Monthly Distribution 23.1%; UK Special Situations 21.7%; US Extended Alpha I accumulation hedged 13.2%.",
+   "evidence": [
+    {
+     "doc": "KIID_Artemis-Monthly-Distribution-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "15.7% 23.1%"
+    },
+    {
+     "doc": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "13.1% 21.7%"
+    }
+   ]
+  },
+  {
+   "id": "H17",
+   "kind": "best",
+   "scope": "ICVC report",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies"
+   ],
+   "text": "Of the funds in the Artemis Investment Funds ICVC annual report, which had the highest direct transaction costs for its I accumulation class in the year to 28 February 2026, and what were they?",
+   "key_funds": [
+    "SmartGARP Global Emerging Markets Equity"
+   ],
+   "key_class": "I accumulation GBP",
+   "key_number": 0.13,
+   "note": "GEM 0.13%; US Select 0.04%; US Smaller Companies 0.03%; US Extended Alpha (0.01)%; Short-Duration a dash.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 100,
+     "find": "Direct transaction costs 0.13% 0.09% 0.18% 0.13% 0.09% 0.18%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 141,
+     "find": "Direct transaction costs 0.04% 0.03% 0.03% 0.04%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157,
+     "find": "Direct transaction costs 0.03% 0.05% 0.04% 0.03%"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122,
+     "find": "Direct transaction costs (0.01)% 0.05% 0.03%"
+    }
+   ]
+  },
+  {
+   "id": "H18",
+   "kind": "best",
+   "scope": "all annual reports",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies",
+    "High Income",
+    "Monthly Distribution",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations"
+   ],
+   "text": "Of all the Artemis funds covered by your documents, which had the highest ten-year return for its main share class, according to its latest annual report, and what was it?",
+   "key_funds": [
+    "US Select"
+   ],
+   "key_number": 318.9,
+   "key_numbers": [
+    318.9,
+    323.0
+   ],
+   "note": "Ten years, 12 noon / close of business: US Select 318.9 / 323.0; US Extended Alpha 305.9 / 310.0; GEM 298.7 / 300.3; US Smaller Companies 298.2 / 303.1.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142,
+     "find": "Fund ** 399.6 318.9"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142,
+     "find": "Fund *** 398.2 323.0"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123,
+     "find": "Fund *** 415.2 310.0"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102,
+     "find": "Fund *** 222.3 300.3"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 158,
+     "find": "Fund *** 384.3 303.1"
+    }
+   ]
+  },
+  {
+   "id": "H19",
+   "kind": "best",
+   "scope": "one fund",
+   "scope_funds": [
+    "High Income"
+   ],
+   "text": "In the Artemis High Income Fund's annual report for the year to 7 August 2026, which unit class had the highest return after charges in that year, and what was it?",
+   "key_funds": [
+    "High Income"
+   ],
+   "key_class": "QI accumulation",
+   "key_number": 6.52,
+   "note": "QI accumulation 6.52%; QI distribution 6.40%; MI distribution 6.35%; QC distribution 5.93%; QR distribution 5.75%.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 29,
+     "find": "Return after charges 6.40% 10.42% 12.45% 6.52%"
+    },
+    {
+     "doc": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 29,
+     "find": "Return after charges 6.35% 10.34% 12.39% 5.93%"
+    },
+    {
+     "doc": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 30,
+     "find": "Return after charges 5.75%"
+    }
+   ]
+  },
+  {
+   "id": "H20",
+   "kind": "best",
+   "scope": "KIIDs",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "High Income",
+    "Monthly Distribution",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations",
+    "US Extended Alpha",
+    "US Smaller Companies"
+   ],
+   "text": "Of the I accumulation share classes that have a KIID in your documents, which lost the most in calendar year 2022, and by how much?",
+   "key_funds": [
+    "US Smaller Companies"
+   ],
+   "key_class": "I accumulation GBP hedged",
+   "key_number": -29.9,
+   "signless": true,
+   "note": "2022: US Smaller Companies I accumulation hedged -29.9%; US Extended Alpha hedged -20.0%; US Smaller Companies unhedged -19.4%.",
+   "evidence": [
+    {
+     "doc": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP-Hedged_12-01-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "24.1% 15.3% -29.9% 18.2% 22.4% 11.7%"
+    },
+    {
+     "doc": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP-Hedged_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "22.4% -20.0% 23.2%"
+    },
+    {
+     "doc": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "17.8% -19.4% 12.7%"
+    }
+   ]
+  },
+  {
+   "id": "H21",
+   "kind": "best",
+   "scope": "KIIDs",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "High Income",
+    "Monthly Distribution",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations",
+    "US Extended Alpha",
+    "US Smaller Companies"
+   ],
+   "text": "Of all the share classes that have a KIID in your documents, which has the lowest ongoing charges figure, and in which fund?",
+   "key_funds": [
+    "Short-Duration Strategic Bond"
+   ],
+   "key_class": "F accumulation and F distribution",
+   "key_number": 0.27,
+   "note": "Next: Corporate Bond E classes 0.300%.",
+   "evidence": [
+    {
+     "doc": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-F-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Ongoing charges 0.270%"
+    },
+    {
+     "doc": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-F-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Ongoing charges 0.270%"
+    },
+    {
+     "doc": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "Ongoing charges 0.300%"
+    }
+   ]
+  },
+  {
+   "id": "H22",
+   "kind": "best",
+   "scope": "ICVC report",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies"
+   ],
+   "text": "Of the funds in the Artemis Investment Funds ICVC annual report, which had the lowest one-year return for class I accumulation to 28 February 2026, and what was it?",
+   "key_funds": [
+    "Short-Duration Strategic Bond"
+   ],
+   "key_number": 7.1,
+   "key_numbers": [
+    7.1,
+    7.3
+   ],
+   "note": "One year: Short-Duration 7.1 (return after charges 7.30%); Corporate Bond 7.4 / 7.5 (7.45%). Atlas has no one-year figure; its 1.36% is for the period from launch on 9 July 2025.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 80,
+     "find": "Fund ** 32.7 24.2 24.3 7.1 3.3"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51,
+     "find": "Bond Fund ** 20.1 8.1 22.3 7.4 5.2"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79,
+     "find": "Return after charges 7.18% 7.97% 7.14% 7.30%"
+    }
+   ]
+  },
+  {
+   "id": "H23",
+   "kind": "best",
+   "scope": "all annual reports",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Emerging Markets Equity",
+    "US Extended Alpha",
+    "US Select",
+    "US Smaller Companies",
+    "High Income",
+    "Monthly Distribution",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations"
+   ],
+   "text": "Of all the Artemis funds covered by your documents, which had the lowest three-year return for its main share class, according to its latest annual report, and what was it?",
+   "key_funds": [
+    "Strategic Bond"
+   ],
+   "key_number": 20.2,
+   "key_numbers": [
+    20.2,
+    20.1
+   ],
+   "note": "Three years: Strategic Bond 20.2 / 20.1; Corporate Bond 22.3 / 22.2; Short-Duration 24.3 / 24.2.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36,
+     "find": "Fund ** 143.4 41.0 9.9 20.2 5.1 0.2"
+    },
+    {
+     "doc": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36,
+     "find": "Fund *** 148.0 40.9 10.1 20.1 5.3 0.3"
+    },
+    {
+     "doc": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51,
+     "find": "Bond Fund ** 20.1 8.1 22.3"
+    }
+   ]
+  },
+  {
+   "id": "H24",
+   "kind": "best",
+   "scope": "KIIDs",
+   "scope_funds": [
+    "Atlas",
+    "Corporate Bond",
+    "High Income",
+    "Monthly Distribution",
+    "Short-Duration Strategic Bond",
+    "SmartGARP Global Smaller Companies",
+    "Strategic Bond",
+    "UK Special Situations",
+    "US Extended Alpha",
+    "US Smaller Companies"
+   ],
+   "text": "According to the KIIDs, which fund's I accumulation class had the lowest return in calendar year 2025, and what was it?",
+   "key_funds": [
+    "US Smaller Companies"
+   ],
+   "key_class": "I accumulation GBP",
+   "key_number": 4.6,
+   "note": "2025: US Smaller Companies I accumulation 4.6%; US Extended Alpha 5.9%; Corporate Bond 7.5%. The hedged US Smaller Companies class returned 11.7%.",
+   "evidence": [
+    {
+     "doc": "KIID_Artemis-US-Smaller-Companies-Fund-I-Acc-GBP_12-01-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "25.0% 4.6%"
+    },
+    {
+     "doc": "KIID_Artemis-US-Extended-Alpha-Fund-I-Acc-GBP_18-02-2026_UK-Indiv_UK-Prof",
+     "page": 2,
+     "find": "27.4% 5.9%"
+    }
+   ]
+  },
+  {
+   "id": "H25",
+   "kind": "best",
+   "scope": "one fund",
+   "scope_funds": [
+    "SmartGARP Global Smaller Companies"
+   ],
+   "text": "In the Artemis SmartGARP Global Smaller Companies Fund's annual report for the year to 30 April 2026, which unit class had the lowest operating charges in that year, and what were they?",
+   "key_funds": [
+    "SmartGARP Global Smaller Companies"
+   ],
+   "key_class": "J accumulation and J distribution",
+   "key_number": 0.56,
+   "note": "J classes 0.56%; I classes 0.80%; C 1.26%; R 1.56%.",
+   "evidence": [
+    {
+     "doc": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 27,
+     "find": "Operating charges 0.80% 0.89% 0.89% 0.56% 0.64% 0.64%"
+    },
+    {
+     "doc": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 28,
+     "find": "Operating charges 0.56% 0.64% 0.64% 1.56% 1.64% 1.64%"
+    }
+   ]
+  }
+ ]
+}

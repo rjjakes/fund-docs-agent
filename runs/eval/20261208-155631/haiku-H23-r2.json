@@ -1,0 +1,398 @@
+{
+ "question": "Of all the Artemis funds covered by your documents, which had the lowest three-year return for its main share class, according to its latest annual report, and what was it?",
+ "model": "claude-haiku-5-5",
+ "answer": {
+  "answerable": true,
+  "answer_text": "Among the Artemis funds whose performance tables I could find, the Artemis Strategic Bond Fund had the lowest three-year return for its main share class (QI accumulation), at 20.2% over three years to 31 March 2026. The next lowest was the Artemis Corporate Bond Fund (I accumulation) at 22.3% over three years to 28 February 2026. The other funds I checked had higher three-year figures: High Income 32.7%, SmartGARP Global Smaller Companies 45.1%, UK Special Situations 56.3%, US Extended Alpha 58.9%, Monthly Distribution 52.4%, US Select 74.6%, and SmartGARP Global Emerging Markets Equity 95.5%. The Artemis Atlas Fund and Short-Duration Strategic Bond Fund showed no return figures in the pages I could retrieve, so I could not compare them. The Pan-European Absolute Return Fund closed in 2020 and has no return figures.",
+  "funds": [
+   "Artemis Strategic Bond Fund"
+  ],
+  "funds_considered": [
+   "Artemis Strategic Bond Fund",
+   "Artemis Corporate Bond Fund",
+   "Artemis High Income Fund",
+   "Artemis Monthly Distribution Fund",
+   "Artemis SmartGARP Global Smaller Companies Fund",
+   "Artemis UK Special Situations Fund",
+   "Artemis US Select Fund",
+   "Artemis US Extended Alpha Fund",
+   "Artemis SmartGARP Global Emerging Markets Equity Fund",
+   "Artemis Atlas Fund",
+   "Artemis Short-Duration Strategic Bond Fund",
+   "Artemis Pan-European Absolute Return Fund"
+  ],
+  "share_class": "QI accumulation",
+  "number": 20.2,
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+    "page": 36,
+    "quote": "Artemis Strategic Bond Fund ** 143.4 41.0 9.9 20.2 5.1 0.2"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 51,
+    "quote": "Artemis Corporate Bond Fund ** 20.1 8.1 22.3 7.4 5.2"
+   }
+  ],
+  "confidence": "medium",
+  "why_not_higher": "I had only six searches, so I could not find performance tables for the Atlas Fund or Short-Duration Strategic Bond Fund, and I could not confirm every Artemis fund in the documents. The Corporate Bond figure is read from a table whose column layout differs from the other funds, though its columns fit the benchmark row."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p52",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p11",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p1",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p59",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p1",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p59",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p11",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+  "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+  "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+  "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof|p1",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+  "KIID_Artemis-Corporate-Bond-Fund-F-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-I-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "I need to run a search, so I'm starting with a query for the three-year return in the annual report."
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "Artemis annual report three year return",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p52",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 52
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p11",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 11
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p1",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 1
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p59",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 59
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p1",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "Artemis fund performance over three years percentage",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 31
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p59",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 59
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p11",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 11
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "I'm reading the performance tables, where the columns run from since launch through 10 years, 5 years, 3 years, 1 year, and 6 months. Checking the column order again, the 3-year figure is the fourth column. For High Income that gives 32.7%, and for Strategic Bond it's 20.2%.\n\nI'm working out which Artemis funds the documents cover, since the list includes the ICVC annual report with many sub-funds plus separate reports for High Income, Strategic Bond and SmartGARP Global Smaller Companies. I need each fund's main-share-class 3-year return, and I have six searches left to find the performance tables for the rest."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "Artemis fund performance Since launch 10 years 5 years 3 years 1 year 6 months Position in sector Quartile",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 31
+    },
+    {
+     "id": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof|p34",
+     "document": "Annual-report_Artemis-Monthly-Distribution-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 34
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Artemis Global Select Fund class I accumulation performance quartile",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p123",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 123
+    },
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "search",
+   "query": "Artemis UK Special Situations Fund performance past performance is not a guide",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof|p23",
+     "document": "Annual-report_Artemis-UK-Special-Situations-Fund_31-12-2025_UK-Indiv_UK-Prof",
+     "page": 23
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof|p1",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Inc-GBP_15-04-2026_UK-Indiv_UK-Prof",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "thinking",
+   "text": "I'm pulling together the 3-year returns from the latest annual report for the main share classes. High Income Fund is at 32.7%, Monthly Distribution Fund at 52.4%, and Strategic Bond Fund at 20.2%. I'm also checking the SmartGARP Global Emerging Markets fund, though I still need to confirm its figure and the report date for the High Income Fund.\n\nI'm going through the remaining funds' three-year returns, including SmartGARP Global Emerging Markets at 95.5%, US Select at 74.6%, and a few others. Atlas, Short-Duration Strategic Bond and Pan-European have no figures, so the lowest so far is still Strategic Bond at 20.2%. I'll run one more search for bond and income funds that might come in lower."
+  },
+  {
+   "n": 9,
+   "kind": "search",
+   "query": "Artemis Income Fund Global Income Fund Corporate Bond Fund ongoing charges performance table",
+   "number": 6,
+   "results": [
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-F-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-F-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-I-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-I-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "thinking",
+   "text": "I'm checking the Corporate Bond Fund's three-year figure in the ICVC report, which is 8.1% for the I accumulation share class. That's below Strategic Bond's 20.2%. Now I'm working out which column each number in the Corporate Bond row belongs to.\n\nI'm going back over the Corporate Bond row and reading the columns again. With the five values after the fund name, the third one is the 3-year figure, which makes it 22.3% rather than 8.1%. The IA sector's 3-year figure lines up in that same third column at 20.2%, so the fund's position fits too.\n\nI'm settling on Artemis Strategic Bond Fund at 20.2% as the lowest three-year figure I've confirmed. I haven't checked the Short-Duration Strategic Bond, Atlas, or other ICVC sub-funds' tables, and the Strategic Bond figure is as at 31 March 2026, so my confidence is medium.\n\nThe Short-Duration Strategic Bond and Atlas figures aren't in what I've pulled, so I'll settle on Strategic Bond at 20.2% with medium confidence."
+  },
+  {
+   "n": 11,
+   "kind": "answer",
+   "answer": {
+    "answerable": true,
+    "answer_text": "Among the Artemis funds whose performance tables I could find, the Artemis Strategic Bond Fund had the lowest three-year return for its main share class (QI accumulation), at 20.2% over three years to 31 March 2026. The next lowest was the Artemis Corporate Bond Fund (I accumulation) at 22.3% over three years to 28 February 2026. The other funds I checked had higher three-year figures: High Income 32.7%, SmartGARP Global Smaller Companies 45.1%, UK Special Situations 56.3%, US Extended Alpha 58.9%, Monthly Distribution 52.4%, US Select 74.6%, and SmartGARP Global Emerging Markets Equity 95.5%. The Artemis Atlas Fund and Short-Duration Strategic Bond Fund showed no return figures in the pages I could retrieve, so I could not compare them. The Pan-European Absolute Return Fund closed in 2020 and has no return figures.",
+    "funds": [
+     "Artemis Strategic Bond Fund"
+    ],
+    "funds_considered": [
+     "Artemis Strategic Bond Fund",
+     "Artemis Corporate Bond Fund",
+     "Artemis High Income Fund",
+     "Artemis Monthly Distribution Fund",
+     "Artemis SmartGARP Global Smaller Companies Fund",
+     "Artemis UK Special Situations Fund",
+     "Artemis US Select Fund",
+     "Artemis US Extended Alpha Fund",
+     "Artemis SmartGARP Global Emerging Markets Equity Fund",
+     "Artemis Atlas Fund",
+     "Artemis Short-Duration Strategic Bond Fund",
+     "Artemis Pan-European Absolute Return Fund"
+    ],
+    "share_class": "QI accumulation",
+    "number": 20.2,
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+      "page": 36,
+      "quote": "Artemis Strategic Bond Fund ** 143.4 41.0 9.9 20.2 5.1 0.2"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 51,
+      "quote": "Artemis Corporate Bond Fund ** 20.1 8.1 22.3 7.4 5.2"
+     }
+    ],
+    "confidence": "medium",
+    "why_not_higher": "I had only six searches, so I could not find performance tables for the Atlas Fund or Short-Duration Strategic Bond Fund, and I could not confirm every Artemis fund in the documents. The Corporate Bond figure is read from a table whose column layout differs from the other funds, though its columns fit the benchmark row."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 0,
+   "read": 1130,
+   "output": 139
+  },
+  {
+   "input": 2,
+   "write": 11078,
+   "read": 1130,
+   "output": 602
+  },
+  {
+   "input": 2,
+   "write": 15015,
+   "read": 12208,
+   "output": 589
+  },
+  {
+   "input": 2,
+   "write": 6706,
+   "read": 27223,
+   "output": 2068
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 32799,
+  "read": 41691,
+  "output": 3398
+ },
+ "seconds": 16.1,
+ "id": "H23",
+ "rep": 2,
+ "verdict": "right",
+ "given": "Strategic Bond QI accumulation 20.2",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+    "page": 36,
+    "quote": "Artemis Strategic Bond Fund ** 143.4 41.0 9.9 20.2 5.1 0.2"
+   },
+   "page_id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+   "on_page": false,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 51,
+    "quote": "Artemis Corporate Bond Fund ** 20.1 8.1 22.3 7.4 5.2"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "US Smaller Companies"
+ ]
+}

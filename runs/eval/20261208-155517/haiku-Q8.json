@@ -1,0 +1,392 @@
+{
+ "question": "Of all the Artemis funds covered by your documents, which share class had the lowest operating charges in its fund's latest financial year, and in which fund?",
+ "model": "claude-haiku-5-5",
+ "answer": {
+  "answerable": true,
+  "answer_text": "The lowest operating charge in the latest financial year is 0.09%, shared by the two Z share classes of the Artemis Strategic Bond Fund: Z accumulation (71.6m units, £70.1m NAV) and Z distribution (2,500 units, £2k NAV). Both classes launched on 29 January 2026, so their figure covers a short period from launch to the 31 March 2026 year end. If you need one class, the Z accumulation class is the main one with material assets. The next-lowest figure I found was 0.10% for the Z accumulation GBP class of Artemis SmartGARP Global Emerging Markets Equity Fund, in its comparative table. That fund's ongoing charges table shows 0.090% for the same class, so the two funds are effectively level. Other classes I checked were higher: Corporate Bond I and E classes were 0.31% to 0.36%, Short-Duration Strategic Bond was 0.29% to 0.39%, and the Artemis US Smaller Companies classes were 0.74% to 0.86%.",
+  "funds": [
+   "Artemis Strategic Bond Fund"
+  ],
+  "number": 0.09,
+  "funds_considered": [
+   "Artemis Strategic Bond Fund",
+   "Artemis SmartGARP Global Emerging Markets Equity Fund",
+   "Artemis Short-Duration Strategic Bond Fund",
+   "Artemis Corporate Bond Fund",
+   "Artemis US Smaller Companies Fund"
+  ],
+  "share_class": "Z accumulation (tied with Z distribution)",
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+    "page": 35,
+    "quote": "Operating charges  (0.02)  (0.01)"
+   },
+   {
+    "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+    "page": 35,
+    "quote": "Operating charges  0.09%  0.09%"
+   },
+   {
+    "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+    "page": 36,
+    "quote": "Z accumulation *  0.090%"
+   },
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 101,
+    "quote": "Operating charges  -  0.85%  0.88%  --  -  0.10%"
+   }
+  ],
+  "confidence": "medium",
+  "why_not_higher": "I ran five of six searches and did not check every Artemis fund or class. The 0.09% figures cover only a short period from launch, not a full year, and the Z distribution and Z accumulation classes are tied. The SmartGARP Z class is only 0.01 points higher. I did not confirm whether any other fund has a lower figure."
+ },
+ "stop": "answered",
+ "searches": 5,
+ "pages_returned": [
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p50",
+  "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p27",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p97",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p35",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p50",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+  "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p35",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p99"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "I'm going to search the documents for \"operating charges,\" starting with one query to see what comes back."
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "Artemis operating charges share class",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 101
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p50",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 50
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "ongoing charge figure annual report",
+   "number": 2,
+   "results": [
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-R-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "I'm checking the annual report as the source for the latest financial year. The lowest per-share-class figure I have so far is the 0.300% ongoing charge for the E accumulation class, but that comes from the KIID, not the annual report, and I haven't found an E class figure in the annual report yet. I'm now turning to the Z accumulation class.\n\nSmartGARP's Z accumulation class shows 0.10% operating charges, but that figure may only cover the partial period since its January 2026 launch, so I'm not sure it counts as a full latest financial year. I'll need to check whether it's comparable and look for other lower-charge classes, possibly by searching for \"Z accumulation\" and similar operating charge figures."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "Z accumulation operating charges comparative tables",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p27",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 27
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p97",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 97
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p35",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 35
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p122",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 122
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "Artemis Corporate Bond Fund E accumulation operating charges",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p50",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 50
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-E-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "thinking",
+   "text": "I'm comparing the candidate fund share classes now: Strategic Bond Fund Z distribution and Z accumulation both show 0.09% in the annual report, and SmartGARP Z accumulation shows 0.10% in its comparative table but 0.09% in the ongoing charges table. I'm still lining up how each figure is defined for the period.\n\nI'm checking whether any other fund has a lower charge than the 0.09% figures, since the Strategic Bond Z classes and SmartGARP Z are the current lowest. My search budget is running low, so I'll make one targeted search for other Z-class operating charges below 0.09%."
+  },
+  {
+   "n": 8,
+   "kind": "search",
+   "query": "Class Z units operating charges ongoing charges launched 2026 Artemis",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p35",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 35
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 101
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p99",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 99
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "thinking",
+   "text": "I'm comparing the operating charges across the funds for the latest year. Strategic Bond Fund's Z distribution and accumulation classes both come in at 0.09% in the comparative table, which covers only the short period since its January launch. SmartGARP Z acc is slightly higher at 0.10% there, though the ongoing charges table gives it 0.09%, so the Strategic Bond Z classes look lowest on the comparative figures.\n\nI'm noting that the two Strategic Bond Z classes tie on 0.09%, but the question asks for a single share class, so I'll name Z accumulation as the main answer and mention Z distribution as a tie. The Z distribution class is very small, with 2,500 units and a £2k NAV, though that doesn't change the comparison. I'll also flag that the figures cover only a short period since launch, and that SmartGARP Z acc is the closest alternative at 0.10%."
+  },
+  {
+   "n": 10,
+   "kind": "answer",
+   "answer": {
+    "answerable": true,
+    "answer_text": "The lowest operating charge in the latest financial year is 0.09%, shared by the two Z share classes of the Artemis Strategic Bond Fund: Z accumulation (71.6m units, £70.1m NAV) and Z distribution (2,500 units, £2k NAV). Both classes launched on 29 January 2026, so their figure covers a short period from launch to the 31 March 2026 year end. If you need one class, the Z accumulation class is the main one with material assets. The next-lowest figure I found was 0.10% for the Z accumulation GBP class of Artemis SmartGARP Global Emerging Markets Equity Fund, in its comparative table. That fund's ongoing charges table shows 0.090% for the same class, so the two funds are effectively level. Other classes I checked were higher: Corporate Bond I and E classes were 0.31% to 0.36%, Short-Duration Strategic Bond was 0.29% to 0.39%, and the Artemis US Smaller Companies classes were 0.74% to 0.86%.",
+    "funds": [
+     "Artemis Strategic Bond Fund"
+    ],
+    "number": 0.09,
+    "funds_considered": [
+     "Artemis Strategic Bond Fund",
+     "Artemis SmartGARP Global Emerging Markets Equity Fund",
+     "Artemis Short-Duration Strategic Bond Fund",
+     "Artemis Corporate Bond Fund",
+     "Artemis US Smaller Companies Fund"
+    ],
+    "share_class": "Z accumulation (tied with Z distribution)",
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+      "page": 35,
+      "quote": "Operating charges  (0.02)  (0.01)"
+     },
+     {
+      "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+      "page": 35,
+      "quote": "Operating charges  0.09%  0.09%"
+     },
+     {
+      "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+      "page": 36,
+      "quote": "Z accumulation *  0.090%"
+     },
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 101,
+      "quote": "Operating charges  -  0.85%  0.88%  --  -  0.10%"
+     }
+    ],
+    "confidence": "medium",
+    "why_not_higher": "I ran five of six searches and did not check every Artemis fund or class. The 0.09% figures cover only a short period from launch, not a full year, and the Z distribution and Z accumulation classes are tied. The SmartGARP Z class is only 0.01 points higher. I did not confirm whether any other fund has a lower figure."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1129,
+   "read": 0,
+   "output": 164
+  },
+  {
+   "input": 2,
+   "write": 12131,
+   "read": 1129,
+   "output": 530
+  },
+  {
+   "input": 2,
+   "write": 8045,
+   "read": 13260,
+   "output": 667
+  },
+  {
+   "input": 2,
+   "write": 4206,
+   "read": 21305,
+   "output": 1551
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 25511,
+  "read": 35694,
+  "output": 2912
+ },
+ "seconds": 15.9,
+ "id": "Q8",
+ "rep": 1,
+ "verdict": "right",
+ "given": "Strategic Bond Z accumulation (tied with Z distribution) 0.09",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+    "page": 35,
+    "quote": "Operating charges  (0.02)  (0.01)"
+   },
+   "page_id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p35",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+    "page": 35,
+    "quote": "Operating charges  0.09%  0.09%"
+   },
+   "page_id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p35",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+    "page": 36,
+    "quote": "Z accumulation *  0.090%"
+   },
+   "page_id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 101,
+    "quote": "Operating charges  -  0.85%  0.88%  --  -  0.10%"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p101",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "Atlas",
+  "US Extended Alpha",
+  "US Select",
+  "High Income",
+  "Monthly Distribution",
+  "SmartGARP Global Smaller Companies",
+  "UK Special Situations"
+ ]
+}

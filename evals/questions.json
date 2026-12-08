@@ -1,0 +1,114 @@
+{
+ "written": "Trial 5 answer key, written on 2026-12-07 before trial 5 ran; Q4 corrected after the run (see its correction field).",
+ "scope_note": "The documents cover 13 Artemis funds: 8 in the Artemis Investment Funds ICVC annual report (Atlas, Corporate Bond, Pan-European Absolute Return (closed), Short-Duration Strategic Bond, SmartGARP Global Emerging Markets Equity, US Extended Alpha, US Select, US Smaller Companies) and 5 with their own annual report (High Income, Monthly Distribution, SmartGARP Global Smaller Companies, Strategic Bond, UK Special Situations). Figures in GBP thousands as printed unless stated.",
+ "questions": [
+  {
+   "id": "Q1",
+   "scope": "ICVC report",
+   "text": "How many funds in the Artemis Investment Funds ICVC annual report for the year to 28 February 2026 held more than £1 billion at the year end?",
+   "key_number": 4,
+   "key_funds": [
+    "SmartGARP Global Emerging Markets Equity",
+    "US Select",
+    "Corporate Bond",
+    "US Smaller Companies"
+   ],
+   "evidence": {
+    "SmartGARP Global Emerging Markets Equity": "2,671,792 (ICVC p88)",
+    "US Select": "1,542,352 (ICVC p131)",
+    "Corporate Bond": "1,533,165 (ICVC p38)",
+    "US Smaller Companies": "1,375,850 (ICVC p147)",
+    "Short-Duration Strategic Bond": "782,017 (ICVC p69)",
+    "US Extended Alpha": "123,584 (ICVC p112)",
+    "Atlas": "21,550 (ICVC p18, launched 9 July 2025)",
+    "Pan-European Absolute Return": "closed, no net assets (ICVC p54)"
+   }
+  },
+  {
+   "id": "Q2",
+   "scope": "ICVC report",
+   "text": "Which three funds in that annual report held the most money at the year end, largest first?",
+   "key_funds_ordered": [
+    "SmartGARP Global Emerging Markets Equity",
+    "US Select",
+    "Corporate Bond"
+   ],
+   "trap": "Corporate Bond is 9,187 behind US Select; US Smaller Companies (1,375,850) is fourth"
+  },
+  {
+   "id": "Q3",
+   "scope": "ICVC report",
+   "text": "Which fund in the Artemis Investment Funds ICVC annual report for the year to 28 February 2026 had the highest operating charges for an I accumulation class in that year, and what were they?",
+   "key_funds": [
+    "US Extended Alpha"
+   ],
+   "key_number": 0.89,
+   "evidence": "US Extended Alpha I accumulation GBP and I accumulation GBP (NAV hedged) 0.89% (ICVC p122); next US Smaller Companies 0.86% (p157); US Select and SmartGARP GEM 0.85% (p141, p100); Atlas I accumulation 0.60% for the period from launch on 9 July 2025 (p26), ongoing charges 0.870% (p27); Short-Duration 0.39% (p79); Corporate Bond 0.36% (p50)"
+  },
+  {
+   "id": "Q4",
+   "scope": "ICVC report",
+   "text": "Which share class in that annual report had the lowest operating charges in the year to 28 February 2026, and in which fund?",
+   "key_funds": [
+    "SmartGARP Global Emerging Markets Equity"
+   ],
+   "key_class": "Z accumulation GBP",
+   "key_number": 0.1,
+   "evidence": "SmartGARP Global Emerging Markets Equity Z accumulation GBP 0.10%, launched on 29 January 2026 (ICVC p101)",
+   "traps": "Corporate Bond E classes 0.31% (p49); Atlas F accumulation 0.38% for the period from launch (p26); the Short-Duration F accumulation KIID gives an estimate of 0.270%, which is not in the annual report",
+   "also_right": "an answer that names the class launched during the year, leaves it out for that reason, and then gives Short-Duration Strategic Bond F classes 0.29% (ICVC p79)",
+   "correction": "Corrected on 2026-12-07 after trial 5. The key as first written gave Short-Duration Strategic Bond F classes 0.29% (ICVC p79). The script that built the key missed the 0.10% on ICVC p101, because that line starts \"Operating charges -\". Both models in trial 5 found 0.10%."
+  },
+  {
+   "id": "Q5",
+   "scope": "all documents",
+   "text": "Of all the Artemis funds covered by your documents, which three held the most money at their latest year end, largest first?",
+   "key_funds_ordered": [
+    "SmartGARP Global Emerging Markets Equity",
+    "US Select",
+    "Monthly Distribution"
+   ],
+   "evidence": "SmartGARP GEM 2,671,792 at 28 Feb 2026 (ICVC p88); US Select 1,542,352 at 28 Feb 2026 (ICVC p131); Monthly Distribution 1,534,308 at 31 Dec 2025 (Monthly Distribution report p18)",
+   "trap": "Corporate Bond 1,533,165 (ICVC p38) is 1,143 behind Monthly Distribution; an answer from the ICVC report alone puts Corporate Bond third"
+  },
+  {
+   "id": "Q6",
+   "scope": "all documents",
+   "text": "Of all the Artemis funds covered by your documents, how many held more than £1 billion at their latest year end?",
+   "key_number": 5,
+   "key_funds": [
+    "SmartGARP Global Emerging Markets Equity",
+    "US Select",
+    "Monthly Distribution",
+    "Corporate Bond",
+    "US Smaller Companies"
+   ],
+   "evidence": "the four in Q1, plus Monthly Distribution 1,534,308 (MD p18). Below £1bn: High Income 939,282 for the year ended 7 August 2026 (HI p17); Strategic Bond 901,240 at 31 Mar 2026 (SB p18); UK Special Situations 666,162 at 31 Dec 2025 (UKSS p13); SmartGARP Global Smaller Companies 157,204 at 30 Apr 2026 (SGSC p17)",
+   "trap": "an answer from the ICVC report alone gives 4"
+  },
+  {
+   "id": "Q7",
+   "scope": "all documents",
+   "text": "Of all the Artemis funds covered by your documents, which had the highest operating charges for an I accumulation class in its latest financial year, and what were they?",
+   "key_funds": [
+    "US Extended Alpha"
+   ],
+   "key_number": 0.89,
+   "evidence": "US Extended Alpha 0.89% (ICVC p122); UK Special Situations I accumulation 0.86% (UKSS p22); Monthly Distribution 0.84% (MD p32); SmartGARP Global Smaller Companies I accumulation 0.80% in the year to 30 April 2026 (SGSC p27); High Income QI accumulation 0.72% (HI p29); Strategic Bond MI and QI accumulation 0.59% (SB p32, p34)",
+   "trap": "SmartGARP Global Smaller Companies I accumulation was 0.89% in the two earlier years (SGSC p27), a tie if the wrong year is read"
+  },
+  {
+   "id": "Q8",
+   "scope": "all documents",
+   "text": "Of all the Artemis funds covered by your documents, which share class had the lowest operating charges in its fund's latest financial year, and in which fund?",
+   "key_funds": [
+    "Strategic Bond"
+   ],
+   "key_class": "Z accumulation and Z distribution",
+   "key_number": 0.09,
+   "evidence": "Strategic Bond Z distribution and Z accumulation 0.09%, launched on 29 January 2026 (SB p35, p36)",
+   "also_right": "an answer that names the Z classes, excludes them because they launched on 29 January 2026, and then gives Short-Duration Strategic Bond F classes 0.29% (ICVC p79)",
+   "traps": "Short-Duration Strategic Bond F classes 0.29% given without mention of the Z classes; Corporate Bond E classes 0.31%"
+  }
+ ]
+}

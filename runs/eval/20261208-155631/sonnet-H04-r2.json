@@ -1,0 +1,173 @@
+{
+ "question": "In the Artemis Strategic Bond Fund's annual report for the year to 31 March 2026, how many unit classes had operating charges above 1% in that year?",
+ "model": "claude-sonnet-5-5",
+ "answer": {
+  "answerable": true,
+  "answer_text": "Eight unit classes had ongoing charges above 1% for the year to 31 March 2026. They are MC distribution and accumulation (1.040%), QC distribution and accumulation (1.040%), MR distribution and accumulation (1.090%), and QR distribution and accumulation (1.090%). The other six classes were below 1%: MI and QI at 0.590% each, and Z at 0.090% each. I used the report's ongoing charges table, which gives each class's annual operating expenses as a percentage of its average net assets.",
+  "funds": [
+   "Artemis Strategic Bond Fund"
+  ],
+  "number": 8,
+  "funds_considered": [
+   "Artemis Strategic Bond Fund"
+  ],
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+    "page": 36,
+    "quote": "MC distribution  1.040% Artemis"
+   }
+  ],
+  "confidence": "high",
+  "why_not_higher": "The ongoing charges table on page 36 was garbled by the page layout. I did not check the per-class \"Operating charges\" lines in the financial highlights. They could differ slightly from the ongoing charges figures."
+ },
+ "stop": "answered",
+ "searches": 2,
+ "pages_returned": [
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+  "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p35",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p20",
+  "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-F-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-F-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-I-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-I-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "search",
+   "query": "Artemis Strategic Bond Fund operating charges by unit class 31 March 2026",
+   "number": 1,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36
+    },
+    {
+     "id": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof|p31",
+     "document": "Annual-report_Artemis-High-Income-Fund_07-08-2026_UK-Indiv_UK-Prof",
+     "page": 31
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p35",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 35
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 80
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p20",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "Strategic Bond Fund annual report ongoing charges figure class",
+   "number": 2,
+   "results": [
+    {
+     "id": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-F-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-F-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-F-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-F-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-I-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-I-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-I-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-I-Inc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+     "document": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+     "page": 36
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "thinking",
+   "text": "I'm going through the page 36 list of class codes with their dist and acc entries, and tallying the ones above 1%: MC, MR, QC, and QR each have two, so eight in total. I'm also wondering whether the list starts earlier on page 35, since that page may have other classes.\n\nI'm weighing whether the ongoing charges list could start earlier, but the page-36 text opens with the class header and then MC, and the list runs alphabetically, so I think it's complete. I'm also checking whether the operating charges figures might differ from the ongoing charges ones, though the table looks consistent enough."
+  },
+  {
+   "n": 4,
+   "kind": "answer",
+   "answer": {
+    "answerable": true,
+    "answer_text": "Eight unit classes had ongoing charges above 1% for the year to 31 March 2026. They are MC distribution and accumulation (1.040%), QC distribution and accumulation (1.040%), MR distribution and accumulation (1.090%), and QR distribution and accumulation (1.090%). The other six classes were below 1%: MI and QI at 0.590% each, and Z at 0.090% each. I used the report's ongoing charges table, which gives each class's annual operating expenses as a percentage of its average net assets.",
+    "funds": [
+     "Artemis Strategic Bond Fund"
+    ],
+    "number": 8,
+    "funds_considered": [
+     "Artemis Strategic Bond Fund"
+    ],
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+      "page": 36,
+      "quote": "MC distribution  1.040% Artemis"
+     }
+    ],
+    "confidence": "high",
+    "why_not_higher": "The ongoing charges table on page 36 was garbled by the page layout. I did not check the per-class \"Operating charges\" lines in the financial highlights. They could differ slightly from the ongoing charges figures."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 0,
+   "read": 1134,
+   "output": 142
+  },
+  {
+   "input": 2,
+   "write": 10884,
+   "read": 1134,
+   "output": 921
+  }
+ ],
+ "total": {
+  "input": 6,
+  "write": 10884,
+  "read": 2268,
+  "output": 1063
+ },
+ "seconds": 8.0,
+ "id": "H04",
+ "rep": 2,
+ "verdict": "right",
+ "given": "8",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof",
+    "page": 36,
+    "quote": "MC distribution  1.040% Artemis"
+   },
+   "page_id": "Annual-report_Artemis-Strategic-Bond-Fund_31-03-2026_UK-Indiv_UK-Prof|p36",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": []
+}

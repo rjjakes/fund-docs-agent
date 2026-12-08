@@ -1,0 +1,393 @@
+{
+ "question": "Of all the Artemis funds covered by your documents, which had the highest operating charges for an I accumulation class in its latest financial year, and what were they?",
+ "model": "claude-haiku-5-5",
+ "answer": {
+  "answerable": true,
+  "answer_text": "On the pages I could check, the highest operating charge for an I accumulation class in the latest financial year was 0.86%, in the Artemis US Smaller Companies Fund (I accumulation GBP, financial year to 28 February 2026, from the annual report's comparative tables). The NAV-hedged I accumulation class of the same fund also shows 0.86%. Other I accumulation classes I checked were lower: Artemis Corporate Bond 0.36%, Short-Duration Strategic Bond 0.39%, SmartGARP Global Emerging Markets Equity 0.85%, Artemis US Select 0.85%, SmartGARP Global Smaller Companies 0.80% (annual report, after a discount), and Artemis Atlas I accumulation 0.60% (actual, first period). Two other figures are close: the Artemis UK Special Situations I Acc KIID shows ongoing charges of 0.860%, which is an estimate rather than a financial-year figure, and the Artemis Atlas annual report shows an I accumulation ongoing charge of 0.870% since launch, also an estimate. Neither changes the answer on a strict financial-year basis, but the Atlas figure is higher than 0.86% if estimates are counted.",
+  "funds": [
+   "Artemis US Smaller Companies Fund"
+  ],
+  "funds_considered": [
+   "Artemis US Smaller Companies Fund",
+   "Artemis US Select Fund",
+   "Artemis SmartGARP Global Emerging Markets Equity Fund",
+   "Artemis Short-Duration Strategic Bond Fund",
+   "Artemis Corporate Bond Fund",
+   "Artemis SmartGARP Global Smaller Companies Fund",
+   "Artemis UK Special Situations Fund",
+   "Artemis Atlas Fund"
+  ],
+  "number": 0.86,
+  "share_class": "I accumulation GBP",
+  "sources": [
+   {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 157,
+    "quote": "Operating charges  0.86%  0.86%  0.87%  0.86%  0.86%  0.87%"
+   },
+   {
+    "file": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  0.860%"
+   }
+  ],
+  "confidence": "low",
+  "why_not_higher": "I ran only six searches, so I did not check every Artemis fund in the ICVC report or the KIIDs. The contents page lists more sub-funds (for example US Extended Alpha) that I did not open. The Atlas (0.87%) and UK Special Situations (0.860%) figures are estimates rather than financial-year actuals, so whether they count depends on the reading of 'latest financial year'."
+ },
+ "stop": "answered",
+ "searches": 6,
+ "pages_returned": [
+  "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Corporate-Bond-Fund-I-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-I-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p27",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p100",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+  "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+  "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "kind": "thinking",
+   "text": "I'm looking for Artemis funds and want to find which one had the highest operating charges for its I accumulation class in the latest financial year. I'll start by searching for \"I Acc operating charges\" to see what comes up."
+  },
+  {
+   "n": 2,
+   "kind": "search",
+   "query": "Artemis I Acc ongoing charges figure operating charges",
+   "number": 1,
+   "results": [
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Corporate-Bond-Fund-I-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Corporate-Bond-Fund-I-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-I-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-Short-Duration-Strategic-Bond-Fund-I-Acc-GBP_04-11-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-UK-Special-Situations-Fund-C-Acc-GBP_15-09-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "search",
+   "query": "I accumulation share class operating charges annual report",
+   "number": 2,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 80
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "thinking",
+   "text": "I need to find ongoing charge figures for I accumulation share classes across a large number of funds. I've used two of my six searches, so I'll run a few more with varied wording to cover the rest."
+  },
+  {
+   "n": 5,
+   "kind": "search",
+   "query": "Ongoing charges shows the annual operating expenses of each share class I accumulation GBP",
+   "number": 3,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p80",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 80
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p51",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 51
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p27",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 27
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p142",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 142
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "search",
+   "query": "comparative tables I accumulation operating charges closing net asset value",
+   "number": 4,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p141",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 141
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p100",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 100
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "search",
+   "query": "Artemis Global Income Fund I accumulation ongoing charges",
+   "number": 5,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p29",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 29
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p102",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 102
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-I-Inc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    },
+    {
+     "id": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof|p2",
+     "document": "KIID_Artemis-SmartGARP-Global-Smaller-Companies-Fund-J-Acc-GBP_06-10-2026_UK-Indiv_UK-Prof",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "thinking",
+   "text": "I've used four of my five searches so far, so one remains. I've gathered the ongoing charges for three of the I Acc share classes: UK Special Situations at 0.860%, Corporate Bond at 0.350% in the KIID and 0.360% in the annual report, and SmartGARP Global Smaller Companies at 0.890% in the KIID and 0.800% in the annual report.\n\nI'm checking the remaining funds for their I Acc charges: Short Duration Strategic Bond is at 0.370% in the KIID and 0.390% in the annual report, Emerging Markets Equity at 0.840%, Atlas Fund at 0.870% (though that's a since-launch estimate rather than a full financial year), and US Select at 0.850%. Atlas currently looks highest, but I still need the latest financial year figure to compare properly, and I have one search left.\n\nAtlas looks like the highest I Acc charge so far, but its 0.870% is a since-launch estimate, and its comparative table shows 0.60% for the latest year. Checking which sub-fund that table belongs to matters, since it could change the ranking. US Smaller Companies at 0.86% and US Select at 0.85% are the next candidates to weigh against it.\n\nI'm checking whether US Smaller Companies at 0.86% in its latest year actually beats Atlas's 0.87% estimate, since the two figures aren't measured the same way. UK Special Situations also sits at 0.86% in its KIID. With one search left, I'm considering looking for other funds with higher I Acc charges, such as Global Income or Japan.\n\nI'll run one last search for Artemis Global Income's I accumulation charges, since that's the most likely fund to beat the current 0.87% high."
+  },
+  {
+   "n": 9,
+   "kind": "search",
+   "query": "Artemis Global Income Fund comparative tables I accumulation operating charges 2026",
+   "number": 6,
+   "results": [
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p26",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 26
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 157
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p79",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 79
+    },
+    {
+     "id": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof|p28",
+     "document": "Annual-report_Artemis-SmartGARP-Global-Smaller-Companies-Fund_30-04-2026_UK-Indiv_UK-Prof",
+     "page": 28
+    },
+    {
+     "id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p3",
+     "document": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "thinking",
+   "text": "I'm going through the fund list on page 3, which includes Atlas, Corporate Bond, Pan-European, Short-Duration, SmartGARP EM Equity, and US Extended Alpha among others. I'm now checking the comparative tables on page 100 for SmartGARP EM Equity, looking at the distribution and accumulation share class columns.\n\nNow I'm cross-checking the operating charges for each fund's I accumulation share class, which range from about 0.36% for Corporate Bond to 0.86% for US Smaller Companies. I'm still sorting out which fund the 0.85% figure on page 141 belongs to, and which of the figures is the highest.\n\nI'm weighing the 0.86% figures: US Smaller Companies in its latest-year comparative table, and the UK Special Situations KIID figure, which is an estimate rather than a financial-year result. Atlas's 0.87% is a since-launch estimate, so it doesn't count either. I still haven't verified every fund on the list, so my confidence here is only moderate.\n\nI'm settling on Artemis US Smaller Companies Fund, I accumulation GBP, at 0.86%, and I'm noting the caveats around that figure. I also want to point to the operating charges line on page 157 and the I accumulation column header, but I only need to quote one of them."
+  },
+  {
+   "n": 11,
+   "kind": "answer",
+   "answer": {
+    "answerable": true,
+    "answer_text": "On the pages I could check, the highest operating charge for an I accumulation class in the latest financial year was 0.86%, in the Artemis US Smaller Companies Fund (I accumulation GBP, financial year to 28 February 2026, from the annual report's comparative tables). The NAV-hedged I accumulation class of the same fund also shows 0.86%. Other I accumulation classes I checked were lower: Artemis Corporate Bond 0.36%, Short-Duration Strategic Bond 0.39%, SmartGARP Global Emerging Markets Equity 0.85%, Artemis US Select 0.85%, SmartGARP Global Smaller Companies 0.80% (annual report, after a discount), and Artemis Atlas I accumulation 0.60% (actual, first period). Two other figures are close: the Artemis UK Special Situations I Acc KIID shows ongoing charges of 0.860%, which is an estimate rather than a financial-year figure, and the Artemis Atlas annual report shows an I accumulation ongoing charge of 0.870% since launch, also an estimate. Neither changes the answer on a strict financial-year basis, but the Atlas figure is higher than 0.86% if estimates are counted.",
+    "funds": [
+     "Artemis US Smaller Companies Fund"
+    ],
+    "funds_considered": [
+     "Artemis US Smaller Companies Fund",
+     "Artemis US Select Fund",
+     "Artemis SmartGARP Global Emerging Markets Equity Fund",
+     "Artemis Short-Duration Strategic Bond Fund",
+     "Artemis Corporate Bond Fund",
+     "Artemis SmartGARP Global Smaller Companies Fund",
+     "Artemis UK Special Situations Fund",
+     "Artemis Atlas Fund"
+    ],
+    "number": 0.86,
+    "share_class": "I accumulation GBP",
+    "sources": [
+     {
+      "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+      "page": 157,
+      "quote": "Operating charges  0.86%  0.86%  0.87%  0.86%  0.86%  0.87%"
+     },
+     {
+      "file": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+      "page": 2,
+      "quote": "Ongoing charges  0.860%"
+     }
+    ],
+    "confidence": "low",
+    "why_not_higher": "I ran only six searches, so I did not check every Artemis fund in the ICVC report or the KIIDs. The contents page lists more sub-funds (for example US Extended Alpha) that I did not open. The Atlas (0.87%) and UK Special Situations (0.860%) figures are estimates rather than financial-year actuals, so whether they count depends on the reading of 'latest financial year'."
+   }
+  }
+ ],
+ "requests": [
+  {
+   "input": 4,
+   "write": 1130,
+   "read": 0,
+   "output": 190
+  },
+  {
+   "input": 2,
+   "write": 11461,
+   "read": 1130,
+   "output": 288
+  },
+  {
+   "input": 2,
+   "write": 16037,
+   "read": 12591,
+   "output": 1314
+  },
+  {
+   "input": 2,
+   "write": 6298,
+   "read": 28628,
+   "output": 2185
+  }
+ ],
+ "total": {
+  "input": 10,
+  "write": 34926,
+  "read": 42349,
+  "output": 3977
+ },
+ "seconds": 19.5,
+ "id": "Q7",
+ "rep": 1,
+ "verdict": "wrong",
+ "given": "US Smaller Companies 0.86",
+ "sources_checked": [
+  {
+   "source": {
+    "file": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof",
+    "page": 157,
+    "quote": "Operating charges  0.86%  0.86%  0.87%  0.86%  0.86%  0.87%"
+   },
+   "page_id": "Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof|p157",
+   "on_page": true,
+   "returned": true
+  },
+  {
+   "source": {
+    "file": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof",
+    "page": 2,
+    "quote": "Ongoing charges  0.860%"
+   },
+   "page_id": "KIID_Artemis-UK-Special-Situations-Fund-I-Acc-GBP_18-08-2026_UK-Indiv_UK-Prof|p2",
+   "on_page": true,
+   "returned": true
+  }
+ ],
+ "funds_not_checked": [
+  "US Extended Alpha",
+  "High Income",
+  "Monthly Distribution",
+  "Strategic Bond"
+ ]
+}
