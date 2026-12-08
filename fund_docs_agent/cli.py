@@ -8,6 +8,7 @@ The agent sees the fund documents only through a search tool, and every step it 
   uv run fund-docs eval --models haiku --only Q1,Q3
   uv run fund-docs eval --questions evals/heldout.json --reps 2
   uv run fund-docs scorecard 20261208-120000
+  uv run fund-docs gate 20261209-120000 --against 20261208-120000   (exits with 1 if the run did worse)
 
 Data: data/index.json, built by download_pdfs.sh and uv run build-index.
 Test sets: evals/questions.json, 8 questions used for any change to the agent;
@@ -21,7 +22,7 @@ import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 
-from fund_docs_agent import model, paths, tracing
+from fund_docs_agent import gate, model, paths, tracing
 from fund_docs_agent.agent import SEARCH_LIMIT, run
 from fund_docs_agent.checks import check_sources
 from fund_docs_agent.scorecard import scorecard
@@ -67,6 +68,8 @@ def save(trace: dict, *parts: str) -> str:
 
 def ask(args) -> None:
     """Answers one question, showing each step, then the answer, its quote checks and its tokens."""
+    if tracing.start_tracing():
+        print('Sending traces to the OpenTelemetry endpoint in the environment.')
     search = Search()
     print(f"Question: {args.question}\nModel: {model.MODELS[args.model]}")
     tags = ['ask', model.MODELS[args.model]]
@@ -93,6 +96,8 @@ def ask(args) -> None:
 
 def evaluate(args) -> None:
     """Runs each test question on each model, scores and checks every answer, saves each trace, and prints the scorecard."""
+    if tracing.start_tracing():
+        print('Sending traces to the OpenTelemetry endpoint in the environment.')
     search = Search()
     question_path = os.path.join(paths.ROOT, args.questions) if not os.path.isabs(args.questions) else args.questions
     data = json.load(open(question_path, encoding='utf-8'))
@@ -147,13 +152,16 @@ def main() -> None:
     scorecard_parser = commands.add_parser('scorecard', help='print the scorecard of a saved run')
     scorecard_parser.add_argument('run', help='run folder name under runs/eval/')
     scorecard_parser.add_argument('--questions', default=os.path.relpath(paths.QUESTIONS, paths.ROOT))
+    gate_parser = commands.add_parser('gate', help='check a run against an earlier one, question by question')
+    gate_parser.add_argument('run', help='run folder name under runs/eval/')
+    gate_parser.add_argument('--against', required=True, help='the earlier run folder name to compare with')
     args = parser.parse_args()
-    if tracing.start_tracing():
-        print('Sending traces to the OpenTelemetry endpoint in the environment.')
     if args.cmd == 'ask':
         ask(args)
     elif args.cmd == 'eval':
         evaluate(args)
+    elif args.cmd == 'gate':
+        sys.exit(gate.check(args.run, args.against))
     else:
         question_path = os.path.join(paths.ROOT, args.questions)
         scorecard(args.run, json.load(open(question_path, encoding='utf-8'))['questions'], question_path)

@@ -66,3 +66,25 @@ uv run fund-docs eval --questions evals/heldout.json --reps 2
 `check-ground-truth` checks that every expected figure is on its page in your copy of the index. The two `eval` runs ask every question on Haiku 5.5 and Sonnet 5.5, which is 116 answers. They're paid API calls: last time they used about 8.5 million tokens in and 340,000 out.
 
 Your scores won't match exactly, because the models don't give the same answer every time. Your documents will match, though: the download script checks each PDF against its SHA-256 hash in `documents.txt`, and stops if Artemis has replaced one since.
+
+## The pass mark
+
+After a change, run the eval again and check the new run against an earlier one:
+
+```bash
+uv run fund-docs gate <new run> --against 20261208-155631
+```
+
+Both are folder names in `runs/eval/`. The two runs must have the same models and the same questions.
+
+The gate gives each question a score: the share of its answers that were right.
+
+It scores entire questions because two answers to the same question are not independent. It then compares the two runs question by question (as per [Miller 2024, §4.2](https://arxiv.org/abs/2411.00640)) with an exact permutation test. If the change to the code made no difference, each question's change would be as likely to have gone the other way, by the same amount.
+
+The gate compares two runs instead of checking a fixed score, because the models give different answers each time. In the held-out baseline, Sonnet got 21 of 25 right the first time and 16 of 25 the second, with exactly the same code. 
+
+Its limits:
+
+- With 25 questions, a model fails only if at least 5 questions do worse when none does better.
+- Unchanged code can still fail: with two models, up to about 1 run in 10.
+- Scores change from one day to the next, so compare with a run of the old code made on the same day ([Anthropic's guide to improving an app against an eval, line 221](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/claude-api/shared/evals/eval-hillclimb.md#L221)).

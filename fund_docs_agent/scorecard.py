@@ -2,6 +2,7 @@
 import json
 import os
 from collections import Counter
+from pathlib import Path
 
 from fund_docs_agent import paths
 from fund_docs_agent.model import MODELS
@@ -64,11 +65,15 @@ def _unchecked_rows(results: list[dict]) -> list[str]:
     return lines
 
 
+def load_traces(stamp: str) -> list[dict]:
+    """Returns the traces saved in runs/eval/<stamp>/, in order of file name, or none if there is no such folder."""
+    folder = Path(paths.RUNS) / 'eval' / stamp
+    return [json.loads(path.read_text(encoding='utf-8')) for path in sorted(folder.glob('*.json'))]
+
+
 def scorecard(stamp: str, questions: list[dict], question_path=paths.QUESTIONS) -> None:
     """Prints the scorecard of the run saved in runs/eval/<stamp>/ and writes it to scorecard.txt in that folder."""
-    folder = os.path.join(paths.RUNS, 'eval', stamp)
-    results = [json.load(open(os.path.join(folder, name), encoding='utf-8'))
-               for name in sorted(os.listdir(folder)) if name.endswith('.json')]
+    results = load_traces(stamp)
     models = [key for key, model_id in MODELS.items() if any(r['model'] == model_id for r in results)]
     asked = [question for question in questions if any(r['id'] == question['id'] for r in results)]
     lines = [f"Test set: {len(asked)} questions ({os.path.relpath(question_path, paths.ROOT)}). Facts scored by script against the ground truth.",
