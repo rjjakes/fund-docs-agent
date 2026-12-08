@@ -21,7 +21,7 @@ import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 
-from fund_docs_agent import model, paths
+from fund_docs_agent import model, paths, tracing
 from fund_docs_agent.agent import SEARCH_LIMIT, run
 from fund_docs_agent.checks import check_sources
 from fund_docs_agent.scorecard import scorecard
@@ -69,7 +69,10 @@ def ask(args) -> None:
     """Answers one question, showing each step, then the answer, its quote checks and its tokens."""
     search = Search()
     print(f"Question: {args.question}\nModel: {model.MODELS[args.model]}")
-    trace = run(args.question, args.model, search, on_step=show_step)
+    tags = ['ask', model.MODELS[args.model]]
+    with tracing.tracer.start_as_current_span('ask', attributes=tracing.question_attributes(args.question, tags)) as root:
+        trace = run(args.question, args.model, search, on_step=show_step)
+        root.set_attributes(tracing.outcome_attributes(trace))
     answer, total = trace['answer'], trace['total']
     print('\n' + '=' * 70)
     if answer is None:
@@ -103,17 +106,21 @@ def evaluate(args) -> None:
 
     def one(job):
         model_key, question, rep = job
-        try:
-            trace = run(question['text'], model_key, search, client=client)
-        except Exception as error:
-            # One failed run is recorded and does not stop the others.
-            trace = dict(question=question['text'], model=model.MODELS[model_key], answer=None,
-                         stop=f'error: {type(error).__name__}: {str(error)[:300]}', searches=0, pages_returned=[], steps=[],
-                         requests=[], total=dict(input=0, write=0, read=0, output=0), seconds=0)
-        trace['id'], trace['rep'] = question['id'], rep
-        trace['verdict'], trace['given'] = score(question, trace['answer'])
-        trace['sources_checked'] = check_sources(trace, search)
-        trace['funds_not_checked'] = funds_not_checked(question, trace['answer'])
+        tags = ['eval', model.MODELS[model_key]]
+        with tracing.tracer.start_as_current_span(f"eval {question['id']}", attributes=tracing.question_attributes(question['text'], tags)) as root:
+            try:
+                trace = run(question['text'], model_key, search, client=client)
+            except Exception as error:
+                # One failed run is recorded and does not stop the others.
+                tracing.mark_failed(root, error)
+                trace = dict(question=question['text'], model=model.MODELS[model_key], answer=None,
+                             stop=f'error: {type(error).__name__}: {str(error)[:300]}', searches=0, pages_returned=[], steps=[],
+                             requests=[], total=dict(input=0, write=0, read=0, output=0), seconds=0)
+            trace['id'], trace['rep'] = question['id'], rep
+            trace['verdict'], trace['given'] = score(question, trace['answer'])
+            trace['sources_checked'] = check_sources(trace, search)
+            trace['funds_not_checked'] = funds_not_checked(question, trace['answer'])
+            root.set_attributes(tracing.outcome_attributes(trace) | tracing.verdict_attributes(trace, stamp))
         save(trace, 'eval', stamp, f"{model_key}-{question['id']}" + (f"-r{rep}" if args.reps > 1 else '') + '.json')
         print(f"  done: {model.MODELS[model_key]} {question['id']} run {rep} -> {trace['verdict']} ({trace['seconds']} s)")
         sys.stdout.flush()
@@ -141,6 +148,8 @@ def main() -> None:
     scorecard_parser.add_argument('run', help='run folder name under runs/eval/')
     scorecard_parser.add_argument('--questions', default=os.path.relpath(paths.QUESTIONS, paths.ROOT))
     args = parser.parse_args()
+    if tracing.start_tracing():
+        print('Sending traces to the OpenTelemetry endpoint in the environment.')
     if args.cmd == 'ask':
         ask(args)
     elif args.cmd == 'eval':

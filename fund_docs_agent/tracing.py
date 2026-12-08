@@ -13,6 +13,7 @@ from opentelemetry.exporter.otlp.proto.http.trace_exporter import OTLPSpanExport
 from opentelemetry.sdk.resources import Resource
 from opentelemetry.sdk.trace import TracerProvider
 from opentelemetry.sdk.trace.export import BatchSpanProcessor
+from opentelemetry.trace import Status, StatusCode
 
 # A tracer taken before start_tracing() still sends its spans to the provider set there.
 tracer = trace.get_tracer('fund_docs_agent')
@@ -59,12 +60,18 @@ def verdict_attributes(result: dict, stamp: str) -> dict:
     """In an eval, the score and the quote checks, added to the root step. One eval run's traces share a session."""
     checks = result['sources_checked']
     on_page = sum(1 for check in checks if check['on_page'])
-    return {'langfuse.session.id': stamp, 'langfuse.trace.tags': ['eval', result['verdict']],
+    return {'langfuse.session.id': stamp, 'langfuse.trace.tags': ['eval', result['model'], result['verdict']],
             'langfuse.trace.metadata.question_id': result['id'], 'langfuse.trace.metadata.rep': str(result['rep']),
             'langfuse.trace.metadata.verdict': result['verdict'], 'langfuse.trace.metadata.given': result['given'],
             'langfuse.trace.metadata.quotes_on_page': f'{on_page}/{len(checks)}',
             'langfuse.trace.metadata.quote_checks': as_json(checks),
             'langfuse.trace.metadata.funds_not_checked': as_json(result['funds_not_checked'])}
+
+
+def mark_failed(step, error: Exception) -> None:
+    """Marks a run's root step as failed. The error itself is caught, so that the other runs of an eval go on."""
+    step.record_exception(error)
+    step.set_status(Status(StatusCode.ERROR, f'{type(error).__name__}: {error}'))
 
 
 def request_attributes(model_name: str, messages: list) -> dict:
