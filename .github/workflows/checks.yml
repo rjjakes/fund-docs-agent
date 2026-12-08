@@ -1,0 +1,27 @@
+# Runs ruff and the tests on every push to main and every pull request.
+# The tests use a fake model, so they need no API key and cost nothing.
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# The workflow only reads the repository.
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      # Actions are pinned to commit hashes, because a tag can be moved to other code.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
+        with:
+          version: "0.13.6"
+          enable-cache: true
+      # --locked stops the run if uv.lock is out of date, so CI uses exactly the versions in the lock file.
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run pytest
