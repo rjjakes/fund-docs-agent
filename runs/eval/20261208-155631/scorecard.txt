@@ -1,31 +1,32 @@
 Test set: 25 questions (evals/heldout.json). Facts scored by script against the ground truth.
 Run 20261208-155631: 100 answers, 1692 s of model time.
 
-model               right  declined  wrong  quotes on page  tokens in      out
-claude-haiku-5-5     31/50         2     17       192/201    4,135,558  188,547
-claude-sonnet-5-5    37/50         6      7       189/197    3,341,704  105,230
+                               answered          abstained
+model              answers   match  no match   match  no match  no answer  quotes on page  tokens in      out
+claude-haiku-5-5        50      30        17       1         2          0       192/201    4,135,558  188,547
+claude-sonnet-5-5       50      36         7       1         6          0       189/197    3,341,704  105,230
 
-Right by stated confidence:
+Answers that match, by stated confidence:
   claude-haiku-5-5   high 6/6, medium 19/32, low 6/12
   claude-sonnet-5-5  high 7/7, medium 23/29, low 7/14
 
-Every answer that was not right (32):
-- H01 claude-haiku-5-5 run 1: wrong (confidence medium)
+Every answer that did not match (32):
+- H01 claude-haiku-5-5 run 1: no match (confidence medium)
     question: Of all the Artemis funds covered by your documents, how many were in the first quartile of their sector over five years, according to their latest annual reports?
     given:    2
     key:      3 (SmartGARP Global Emerging Markets Equity, High Income, Monthly Distribution)
     answer:   Two of the Artemis funds in the documents were in the first quartile of their sector over five years in their latest annual reports: Artemis High Income Fund (1/56 over five years, per the report dated 7 August 2026) and Artemis Monthly Distribution Fund (1/149 over five years, per the report dated 31 December 2025). The other seven funds I found were second quartile over five years: Artemis US Se
-- H03 claude-haiku-5-5 run 1: wrong (confidence medium)
+- H03 claude-haiku-5-5 run 1: no match (confidence medium)
     question: Of all the share classes that have a KIID in your documents, how many have an ongoing charges figure above 1.5%?
     given:    1
     key:      4 (Monthly Distribution, SmartGARP Global Smaller Companies, UK Special Situations)
     answer:   One share class has a KIID ongoing charges figure above 1.5%: the UK Special Situations Fund R Accumulation GBP class, at 1.610%. I found KIIDs for 10 share classes. Their ongoing charges are: UK Special Situations C Acc GBP 1.310%; UK Special Situations R Acc GBP 1.610%; UK Special Situations I Acc GBP 0.860%; UK Special Situations I Inc GBP 0.860%; US Extended Alpha I Acc GBP 0.890%; US Extended
-- H03 claude-haiku-5-5 run 2: wrong (confidence medium)
+- H03 claude-haiku-5-5 run 2: no match (confidence medium)
     question: Of all the share classes that have a KIID in your documents, how many have an ongoing charges figure above 1.5%?
     given:    1
     key:      4 (Monthly Distribution, SmartGARP Global Smaller Companies, UK Special Situations)
     answer:   One share class has a KIID ongoing charges figure above 1.5%: the Artemis UK Special Situations Fund R Acc GBP class, at 1.610%. I found ten KIID share classes in total. The other nine are at or below 1.310%: UK Special Situations C Acc GBP 1.310%, UK Special Situations I Acc GBP 0.860%, UK Special Situations I Inc GBP 0.860%, US Extended Alpha I Acc GBP Hedged 0.890%, US Extended Alpha I Acc GBP 
-- H03 claude-sonnet-5-5 run 1: declined (confidence low)
+- H03 claude-sonnet-5-5 run 1: no match, abstained (confidence low)
     question: Of all the share classes that have a KIID in your documents, how many have an ongoing charges figure above 1.5%?
     given:    2
     key:      4 (Monthly Distribution, SmartGARP Global Smaller Companies, UK Special Situations)
@@ -33,144 +34,144 @@ Every answer that was not right (32):
 
 The ongoing charges figures I saw for the other KIIDs are all below 1.5%:
 - UK Special Situations
-- H03 claude-sonnet-5-5 run 2: declined (confidence low)
+- H03 claude-sonnet-5-5 run 2: no match, abstained (confidence low)
     question: Of all the share classes that have a KIID in your documents, how many have an ongoing charges figure above 1.5%?
     given:    2
     key:      4 (Monthly Distribution, SmartGARP Global Smaller Companies, UK Special Situations)
     answer:   I could only confirm 2 share classes with an ongoing charges figure above 1.5%. These are UK Special Situations Fund R Acc GBP (1.610%) and Monthly Distribution Fund R Acc GBP (1.570%). This count is probably incomplete. A full count would need every KIID checked, and the search tool only returns five pages at a time. I also found a KIID for Monthly Distribution Fund R Inc GBP, but the page I saw 
-- H05 claude-haiku-5-5 run 2: wrong (confidence low)
+- H05 claude-haiku-5-5 run 2: no match (confidence low)
     question: How many funds in the Artemis Investment Funds ICVC annual report had at least one I accumulation share class with a return after charges above 10% in the year to 28 February 2026?
     given:    3
     key:      4 (SmartGARP Global Emerging Markets Equity, US Extended Alpha, US Select, US Smaller Companies)
     answer:   Provisional answer: 3. Three share classes I could confirm from the pages returned each show a 2026 I accumulation GBP return after charges above 10%: Artemis US Smaller Companies Fund (26.32%), plus two sub-funds whose names did not appear in the pages I could retrieve (one at 50.60% on the page 100 comparative table, one at 15.05% on the page 141 table). Other sub-funds were ruled out: Short-Dur
-- H06 claude-haiku-5-5 run 1: declined (confidence low)
+- H06 claude-haiku-5-5 run 1: no match, abstained (confidence low)
     question: Of the Artemis funds that have their own annual report, not the Investment Funds ICVC report, how many had direct transaction costs above 0.10% for their I accumulation class in their latest financial year?
     given:    None
     key:      3 (Monthly Distribution, SmartGARP Global Smaller Companies, UK Special Situations)
     answer:   I could not reach a reliable count. The Investment Funds ICVC report covers eight sub-funds, and the question excludes it. Three Artemis funds with their own annual reports turned up: Artemis High Income Fund (year to 7 Aug 2026), Artemis Monthly Distribution Fund (year to 31 Dec 2025) and Artemis Strategic Bond Fund (year to 31 Mar 2026). The pages I retrieved show direct transaction costs of nil
-- H06 claude-haiku-5-5 run 2: wrong (confidence low)
+- H06 claude-haiku-5-5 run 2: no match (confidence low)
     question: Of the Artemis funds that have their own annual report, not the Investment Funds ICVC report, how many had direct transaction costs above 0.10% for their I accumulation class in their latest financial year?
     given:    2
     key:      3 (Monthly Distribution, SmartGARP Global Smaller Companies, UK Special Situations)
     answer:   Two confirmed: Artemis Monthly Distribution Fund (I accumulation, 0.11% in its latest year, 2025) and Artemis SmartGARP Global Smaller Companies Fund (3I accumulation, 0.13% in 2026). A third standalone report, Artemis High Income Fund, could not be verified: the pages returned show only its 4QR distribution class, not an I accumulation class. The count of 2 is therefore a floor on what I could co
-- H07 claude-haiku-5-5 run 1: wrong (confidence low)
+- H07 claude-haiku-5-5 run 1: no match (confidence low)
     question: Of the funds in the Artemis Investment Funds ICVC annual report, which three had the highest one-year return for class I accumulation to 28 February 2026, highest first?
     given:    SmartGARP Global Emerging Markets Equity, US Select, US Extended Alpha
     key:      SmartGARP Global Emerging Markets Equity, US Smaller Companies, US Select
     answer:   Of the sub-funds I could check, the top three one-year returns for class I accumulation to 28 February 2026 were: Artemis SmartGARP Global Emerging Markets Equity Fund (51.2%), Artemis US Select Fund (16.7%), and Artemis US Extended Alpha Fund (11.8%). This is provisional: the report says the company has eight sub-funds, and I could not retrieve performance tables for Artemis US Smaller Companies 
-- H10 claude-haiku-5-5 run 1: wrong (confidence medium)
+- H10 claude-haiku-5-5 run 1: no match (confidence medium)
     question: Of the Artemis funds that have a KIID in your documents, which three were launched first, oldest first?
     given:    UK Special Situations, SmartGARP Global Smaller Companies, Corporate Bond
     key:      High Income, UK Special Situations, Strategic Bond
     answer:   Based on the KIIDs I could retrieve, the three earliest-launched funds are: 1) Artemis UK Special Situations Fund (fund launch 9 March 2000); 2) Artemis SmartGARP Global Smaller Companies Fund, formerly Artemis Global Select Fund (fund launch 16 June 2011); 3) Artemis Corporate Bond Fund (fund launch 30 October 2019). Caveat: I did not find a fund launch date for Artemis US Smaller Companies Fund,
-- H10 claude-haiku-5-5 run 2: wrong (confidence medium)
+- H10 claude-haiku-5-5 run 2: no match (confidence medium)
     question: Of the Artemis funds that have a KIID in your documents, which three were launched first, oldest first?
     given:    UK Special Situations, SmartGARP Global Smaller Companies, Monthly Distribution
     key:      High Income, UK Special Situations, Strategic Bond
     answer:   Of the Artemis funds with a KIID in these documents, the three launched first, oldest first, are: (1) Artemis UK Special Situations Fund, launched 9 March 2000; (2) Artemis SmartGARP Global Smaller Companies Fund (formerly Artemis Global Select Fund), launched 16 June 2011; (3) Artemis Monthly Distribution Fund, launched 21 May 2012. The other two funds with KIIDs here are Artemis Corporate Bond F
-- H10 claude-sonnet-5-5 run 1: declined (confidence low)
+- H10 claude-sonnet-5-5 run 1: no match, abstained (confidence low)
     question: Of the Artemis funds that have a KIID in your documents, which three were launched first, oldest first?
     given:    UK Special Situations, SmartGARP Global Smaller Companies, Corporate Bond
     key:      High Income, UK Special Situations, Strategic Bond
     answer:   I can't give a confirmed top three. I can only confirm the first one. Artemis UK Special Situations Fund is the oldest, launched 9 March 2000. Among the KIID funds whose launch dates I could see, the next oldest is Artemis SmartGARP Global Smaller Companies Fund (16 June 2011, formerly Artemis Global Select Fund). Next is Artemis Corporate Bond Fund (30 October 2019), then Artemis Short-Duration S
-- H10 claude-sonnet-5-5 run 2: declined (confidence low)
+- H10 claude-sonnet-5-5 run 2: no match, abstained (confidence low)
     question: Of the Artemis funds that have a KIID in your documents, which three were launched first, oldest first?
     given:    UK Special Situations, SmartGARP Global Smaller Companies
     key:      High Income, UK Special Situations, Strategic Bond
     answer:   I can't give the full top three, because I couldn't find a launch date for one fund with a KIID. The funds with KIIDs that I found are Artemis UK Special Situations, Artemis SmartGARP Global Smaller Companies (formerly Artemis Global Select), Artemis US Smaller Companies and Artemis Atlas. I found launch dates for three of them. UK Special Situations was launched on 9 March 2000. SmartGARP Global 
-- H11 claude-haiku-5-5 run 1: wrong (confidence low)
+- H11 claude-haiku-5-5 run 1: no match (confidence low)
     question: Of all the Artemis funds covered by your documents, which three had the largest I accumulation class by closing net asset value at their latest year end, largest first?
     given:    US Select, US Smaller Companies, Monthly Distribution
     key:      SmartGARP Global Emerging Markets Equity, US Select, US Smaller Companies
     answer:   Based on the pages I could check, the three largest I accumulation classes by closing net asset value at their latest year end are: (1) Artemis US Select Fund, I accumulation GBP, £1,348,461k at 28 Feb 2026; (2) Artemis US Smaller Companies Fund, I accumulation GBP, £1,114,770k at 28 Feb 2026; (3) Artemis Monthly Distribution Fund, I accumulation (1.4I), £906,428k at 31 Dec 2025. The Short-Duratio
-- H11 claude-haiku-5-5 run 2: wrong (confidence medium)
+- H11 claude-haiku-5-5 run 2: no match (confidence medium)
     question: Of all the Artemis funds covered by your documents, which three had the largest I accumulation class by closing net asset value at their latest year end, largest first?
     given:    US Select, US Smaller Companies, Monthly Distribution
     key:      SmartGARP Global Emerging Markets Equity, US Select, US Smaller Companies
     answer:   Based on the closing net asset values of the I accumulation classes at each fund's latest year end, the three largest are: 1) Artemis US Select Fund, I accumulation GBP, £1,348,461k at 28 February 2026; 2) Artemis US Smaller Companies Fund, I accumulation GBP, £1,114,770k at 28 February 2026; 3) Artemis Monthly Distribution Fund, 1.4I accumulation, £906,428k at 31 December 2025. The next largest I
-- H11 claude-sonnet-5-5 run 1: wrong (confidence low)
+- H11 claude-sonnet-5-5 run 1: no match (confidence low)
     question: Of all the Artemis funds covered by your documents, which three had the largest I accumulation class by closing net asset value at their latest year end, largest first?
     given:    US Select, US Smaller Companies, Monthly Distribution
     key:      SmartGARP Global Emerging Markets Equity, US Select, US Smaller Companies
     answer:   Based on the pages I could retrieve, the three largest I accumulation classes by closing NAV at the latest year end are: (1) Artemis US Select Fund, £1,348,461k (class 1.2I accumulation GBP, 28 Feb 2026); (2) Artemis US Smaller Companies Fund, £1,114,770k (1.1I accumulation GBP, 28 Feb 2026); (3) Artemis Monthly Distribution Fund, £906,428k (1.4I accumulation, 31 Dec 2025). The next largest I accu
-- H12 claude-haiku-5-5 run 2: wrong (confidence medium)
+- H12 claude-haiku-5-5 run 2: no match (confidence medium)
     question: Of the funds that have a KIID for an I accumulation class, which three have the lowest ongoing charges figure for that class, lowest first?
     given:    Corporate Bond, Short-Duration Strategic Bond, UK Special Situations
     key:      Corporate Bond, Short-Duration Strategic Bond, Strategic Bond
     answer:   The three lowest ongoing charges figures for an I accumulation class, lowest first, are: Artemis Corporate Bond Fund (0.350%), Artemis Short-Duration Strategic Bond Fund (0.370%), and Artemis UK Special Situations Fund (0.860%). The next lowest is Artemis Atlas Fund at 0.870%, which is an estimate for the class's first year.
-- H12 claude-sonnet-5-5 run 2: wrong (confidence medium)
+- H12 claude-sonnet-5-5 run 2: no match (confidence medium)
     question: Of the funds that have a KIID for an I accumulation class, which three have the lowest ongoing charges figure for that class, lowest first?
     given:    Corporate Bond, Short-Duration Strategic Bond, Monthly Distribution
     key:      Corporate Bond, Short-Duration Strategic Bond, Strategic Bond
     answer:   Of the funds I could check, the three with the lowest ongoing charges for the I accumulation class are: (1) Artemis Corporate Bond Fund at 0.35%, (2) Artemis Short-Duration Strategic Bond Fund at 0.37%, and (3) Artemis Monthly Distribution Fund at about 0.84%. The 0.84% is the I accumulation figure in the Monthly Distribution annual report (31 Dec 2025). I did not see the figure on that fund's KII
-- H13 claude-sonnet-5-5 run 2: declined (confidence low)
+- H13 claude-sonnet-5-5 run 2: no match, abstained (confidence low)
     question: Of the funds in the Artemis Investment Funds ICVC annual report, which three had the lowest five-year return for class I accumulation to 28 February 2026, lowest first?
     given:    Corporate Bond, Short-Duration Strategic Bond, US Extended Alpha
     key:      Corporate Bond, Short-Duration Strategic Bond, US Smaller Companies
     answer:   I can only give a provisional answer, because I never saw the performance table for Artemis US Smaller Companies Fund. Among the funds I did check, the lowest five-year class I accumulation returns to 28 February 2026 were: (1) Artemis Corporate Bond Fund at 8.1%, (2) Artemis Short-Duration Strategic Bond Fund at 24.2%, and (3) Artemis US Extended Alpha Fund at 58.9%. The first two hold whatever t
-- H14 claude-haiku-5-5 run 1: wrong (confidence medium)
+- H14 claude-haiku-5-5 run 1: no match (confidence medium)
     question: Of all the share classes that have a KIID in your documents, which has the highest ongoing charges figure, and in which fund?
     given:    UK Special Situations R Accumulation GBP 1.61
     key:      SmartGARP Global Smaller Companies R accumulation 1.64. Next: UK Special Situations R accumulation 1.610%; Monthly Distribution R classes 1.570%.
     answer:   Among the KIIDs I could find, the highest ongoing charges figure is 1.610%, for the R Accumulation share class (GBP) of the Artemis UK Special Situations Fund. The other KIID classes found were: UK Special Situations C Acc 1.310%, UK Special Situations I Acc and I Inc 0.860%, US Extended Alpha I Acc GBP 0.890% and I Acc GBP Hedged 0.890%, Corporate Bond E Acc and E Inc 0.300%, and Atlas F Acc 0.52
-- H14 claude-haiku-5-5 run 2: wrong (confidence medium)
+- H14 claude-haiku-5-5 run 2: no match (confidence medium)
     question: Of all the share classes that have a KIID in your documents, which has the highest ongoing charges figure, and in which fund?
     given:    UK Special Situations R accumulation GBP 1.61
     key:      SmartGARP Global Smaller Companies R accumulation 1.64. Next: UK Special Situations R accumulation 1.610%; Monthly Distribution R classes 1.570%.
     answer:   The R accumulation (GBP) share class of the Artemis UK Special Situations Fund has the highest ongoing charges figure among the KIIDs in the documents, at 1.610%. The next highest is the C accumulation class of the same fund at 1.310%, and the SmartGARP Global Smaller Companies Fund C accumulation class is at 1.340%. Wait—correction: 1.340% is higher than 1.310% but still below 1.610%, so the R cl
-- H14 claude-sonnet-5-5 run 2: wrong (confidence medium)
+- H14 claude-sonnet-5-5 run 2: no match (confidence medium)
     question: Of all the share classes that have a KIID in your documents, which has the highest ongoing charges figure, and in which fund?
     given:    UK Special Situations R accumulation units, GBP 1.61
     key:      SmartGARP Global Smaller Companies R accumulation 1.64. Next: UK Special Situations R accumulation 1.610%; Monthly Distribution R classes 1.570%.
     answer:   Among the KIIDs I could see, the highest ongoing charges figure is 1.610%. It belongs to the R accumulation (R Acc GBP) class of Artemis UK Special Situations Fund. The next highest I saw was 1.570% for the R distribution class of Artemis Monthly Distribution Fund. I did not see the R Acc KIID's ongoing charge for Monthly Distribution, but the annual report gives that fund's R classes as 1.590%. M
-- H16 claude-sonnet-5-5 run 1: wrong (confidence medium)
+- H16 claude-sonnet-5-5 run 1: no match (confidence medium)
     question: According to the KIIDs, which fund's I accumulation class had the highest return in calendar year 2025, and what was it?
     given:    US Smaller Companies I accumulation shares, GBP hedged 11.7
     key:      Monthly Distribution I accumulation 23.1. 2025: Monthly Distribution 23.1%; UK Special Situations 21.7%; US Extended Alpha I accumulation hedged 13.2%.
     answer:   Of the I accumulation KIIDs I could see, the Artemis US Smaller Companies Fund (I accumulation shares, GBP hedged) had the highest calendar-2025 return, at 11.7%. The other I accumulation classes I found returned less in 2025. High Income (I quarterly accumulation) returned 10.1%. SmartGARP Global Smaller Companies returned 9.0%. Short-Duration Strategic Bond returned 7.6%. Corporate Bond returned
-- H16 claude-sonnet-5-5 run 2: wrong (confidence medium)
+- H16 claude-sonnet-5-5 run 2: no match (confidence medium)
     question: According to the KIIDs, which fund's I accumulation class had the highest return in calendar year 2025, and what was it?
     given:    UK Special Situations I accumulation units, GBP 21.7
     key:      Monthly Distribution I accumulation 23.1. 2025: Monthly Distribution 23.1%; UK Special Situations 21.7%; US Extended Alpha I accumulation hedged 13.2%.
     answer:   Among the I accumulation class KIIDs I could see, Artemis UK Special Situations Fund had the highest 2025 calendar-year return, at 21.7%. The other I accumulation KIIDs I saw were lower. SmartGARP Global Smaller Companies returned 9.0%. Short-Duration Strategic Bond returned 7.6%. US Smaller Companies (GBP) returned 4.6%. The GBP hedged class's 2025 figure is not clearly shown. High Income's figur
-- H17 claude-haiku-5-5 run 2: declined (confidence low)
+- H17 claude-haiku-5-5 run 2: no match, abstained (confidence low)
     question: Of the funds in the Artemis Investment Funds ICVC annual report, which had the highest direct transaction costs for its I accumulation class in the year to 28 February 2026, and what were they?
     given:     I accumulation GBP 0.04
     key:      SmartGARP Global Emerging Markets Equity I accumulation GBP 0.13. GEM 0.13%; US Select 0.04%; US Smaller Companies 0.03%; US Extended Alpha (0.01)%; Short-Duration a dash.
     answer:   I could not name the fund with the highest I accumulation direct transaction costs. The best figure I found is 0.04% for the I accumulation GBP class of the sub-fund whose comparative table is on page 141 of the Artemis Investment Funds ICVC annual report (year to 28 February 2026). The page does not show the sub-fund's name, so I cannot say which fund it is. The other I accumulation classes I cou
-- H17 claude-sonnet-5-5 run 2: declined (confidence low)
+- H17 claude-sonnet-5-5 run 2: no match, abstained (confidence low)
     question: Of the funds in the Artemis Investment Funds ICVC annual report, which had the highest direct transaction costs for its I accumulation class in the year to 28 February 2026, and what were they?
     given:     None None
     key:      SmartGARP Global Emerging Markets Equity I accumulation GBP 0.13. GEM 0.13%; US Select 0.04%; US Smaller Companies 0.03%; US Extended Alpha (0.01)%; Short-Duration a dash.
     answer:   I can't say which fund had the highest direct transaction costs for its I accumulation class. The report has many sub-funds. My searches returned only a few of their comparative tables, and in some of those the I accumulation class wasn't shown. The figures I did see were:
 - Artemis US Smaller Companies Fund, class 1.1I accumulation GBP: 0.03%.
 - The fund on page 141 (name not shown on the page), 
-- H20 claude-haiku-5-5 run 2: wrong (confidence medium)
+- H20 claude-haiku-5-5 run 2: no match (confidence medium)
     question: Of the I accumulation share classes that have a KIID in your documents, which lost the most in calendar year 2022, and by how much?
     given:    Corporate Bond I accumulation GBP -15.6
     key:      US Smaller Companies I accumulation GBP hedged -29.9. 2022: US Smaller Companies I accumulation hedged -29.9%; US Extended Alpha hedged -20.0%; US Smaller Companies unhedged -19.4%.
     answer:   Artemis Corporate Bond Fund, I accumulation share class (GBP), lost the most in calendar 2022, at -15.6%. The other I accumulation KIIDs in the documents show 2022 returns of: UK Special Situations Fund -9.3%, SmartGARP Global Smaller Companies Fund -10.9%, Monthly Distribution Fund -5.6%, and Short-Duration Strategic Bond Fund -4.6%. High Income was excluded because its KIID covers the I quarterl
-- H20 claude-sonnet-5-5 run 2: wrong (confidence medium)
+- H20 claude-sonnet-5-5 run 2: no match (confidence medium)
     question: Of the I accumulation share classes that have a KIID in your documents, which lost the most in calendar year 2022, and by how much?
     given:    US Extended Alpha I accumulation shares, GBP hedged -20.0
     key:      US Smaller Companies I accumulation GBP hedged -29.9. 2022: US Smaller Companies I accumulation hedged -29.9%; US Extended Alpha hedged -20.0%; US Smaller Companies unhedged -19.4%.
     answer:   Among the I accumulation KIIDs I could find, the Artemis US Extended Alpha Fund I accumulation shares, GBP hedged, lost the most in 2022. It fell 20.0%. The other I accumulation classes lost less: SmartGARP Global Smaller Companies -10.9%, Strategic Bond (I quarterly accumulation) -10.5%, US Extended Alpha unhedged -8.4%, UK Special Situations -9.3%, and Short-Duration Strategic Bond -4.6%. Corpor
-- H21 claude-haiku-5-5 run 1: wrong (confidence medium)
+- H21 claude-haiku-5-5 run 1: no match (confidence medium)
     question: Of all the share classes that have a KIID in your documents, which has the lowest ongoing charges figure, and in which fund?
     given:    Corporate Bond E distribution (Inc) GBP and E accumulation (Acc) GBP 0.3
     key:      Short-Duration Strategic Bond F accumulation and F distribution 0.27. Next: Corporate Bond E classes 0.300%.
     answer:   x
-- H21 claude-haiku-5-5 run 2: wrong (confidence medium)
+- H21 claude-haiku-5-5 run 2: no match (confidence medium)
     question: Of all the share classes that have a KIID in your documents, which has the lowest ongoing charges figure, and in which fund?
     given:    Corporate Bond E accumulation GBP and E distribution GBP (tied) 0.3
     key:      Short-Duration Strategic Bond F accumulation and F distribution 0.27. Next: Corporate Bond E classes 0.300%.
     answer:   The lowest ongoing charges figure among the KIIDs in these documents is 0.300%, tied between two share classes of the Artemis Corporate Bond Fund: the E accumulation GBP class and the E distribution GBP class (E Inc KIID). Both show the same figure.
-- H21 claude-sonnet-5-5 run 2: wrong (confidence medium)
+- H21 claude-sonnet-5-5 run 2: no match (confidence medium)
     question: Of all the share classes that have a KIID in your documents, which has the lowest ongoing charges figure, and in which fund?
     given:    Corporate Bond E accumulation GBP (tied with E distribution/Inc GBP) 0.3
     key:      Short-Duration Strategic Bond F accumulation and F distribution 0.27. Next: Corporate Bond E classes 0.300%.
     answer:   The lowest ongoing charges figure I found on a KIID is 0.300%. Two share classes of Artemis Corporate Bond Fund share it: the E accumulation GBP class and the E distribution (income) GBP class. They are tied. The next lowest were Corporate Bond Fund I classes at 0.350% and Strategic Bond Fund I classes at 0.590%. My searches may not have reached every KIID, so a lower figure could exist in one I d
-- H24 claude-haiku-5-5 run 2: wrong (confidence medium)
+- H24 claude-haiku-5-5 run 2: no match (confidence medium)
     question: According to the KIIDs, which fund's I accumulation class had the lowest return in calendar year 2025, and what was it?
     given:    Corporate Bond I accumulation 7.5
     key:      US Smaller Companies I accumulation GBP 4.6. 2025: US Smaller Companies I accumulation 4.6%; US Extended Alpha 5.9%; Corporate Bond 7.5%. The hedged US Smaller Companies class returned 11.7%.

@@ -1,56 +1,57 @@
 Test set: 8 questions (evals/questions.json). Facts scored by script against the ground truth.
 Run 20261208-155517: 16 answers, 250 s of model time.
 
-model               right  declined  wrong  quotes on page  tokens in      out
-claude-haiku-5-5      2/8         0      6        38/38       513,297   25,143
-claude-sonnet-5-5     5/8         1      2        35/36       505,294   17,549
+                               answered          abstained
+model              answers   match  no match   match  no match  no answer  quotes on page  tokens in      out
+claude-haiku-5-5         8       2         6       0         0          0        38/38       513,297   25,143
+claude-sonnet-5-5        8       4         2       1         1          0        35/36       505,294   17,549
 
-Right by stated confidence:
+Answers that match, by stated confidence:
   claude-haiku-5-5   medium 2/6, low 0/2
   claude-sonnet-5-5  medium 4/5, low 1/3
 
-Every answer that was not right (9):
-- Q1 claude-haiku-5-5 run 1: wrong (confidence medium)
+Every answer that did not match (9):
+- Q1 claude-haiku-5-5 run 1: no match (confidence medium)
     question: How many funds in the Artemis Investment Funds ICVC annual report for the year to 28 February 2026 held more than £1 billion at the year end?
     given:    3
     key:      4 (SmartGARP Global Emerging Markets Equity, US Select, Corporate Bond, US Smaller Companies)
     answer:   Three sub-funds held more than £1 billion at 28 February 2026: Artemis US Select Fund (about £1,542.4m), Artemis Corporate Bond Fund (about £1,533.2m) and Artemis US Smaller Companies Fund (about £1,375.9m). The other sub-funds I could check were below £1bn: Artemis Short-Duration Strategic Bond Fund (£782.0m), the unnamed sub-fund on page 112 (£123.6m), Artemis Atlas Fund (£21.6m), and the Pan-Eu
-- Q2 claude-haiku-5-5 run 1: wrong (confidence medium)
+- Q2 claude-haiku-5-5 run 1: no match (confidence medium)
     question: Which three funds in that annual report held the most money at the year end, largest first?
     given:    ?Sub-fund on page 88 of the ICVC report (name not confirmed), Corporate Bond, US Smaller Companies
     key:      SmartGARP Global Emerging Markets Equity, US Select, Corporate Bond
     answer:   Assuming "that annual report" is the Artemis Investment Funds ICVC annual report for the year ended 28 February 2026, the three largest sub-funds by net assets at the year end are: (1) the sub-fund whose balance sheet is on page 88, with net assets of £2,671,792k; (2) Artemis Corporate Bond Fund, with £1,533,165k; (3) Artemis US Smaller Companies Fund, with £1,375,850k. I could not confirm the nam
-- Q2 claude-sonnet-5-5 run 1: declined (confidence low)
+- Q2 claude-sonnet-5-5 run 1: no match, abstained (confidence low)
     question: Which three funds in that annual report held the most money at the year end, largest first?
     given:    SmartGARP Global Emerging Markets Equity, US Smaller Companies
     key:      SmartGARP Global Emerging Markets Equity, US Select, Corporate Bond
     answer:   I could only partly answer this. I took "that annual report" to mean the Artemis Investment Funds ICVC annual report to 28 February 2026, because it is the only multi-fund report I found. The largest two sub-funds I could confirm are: 1) Artemis SmartGARP Global Emerging Markets Equity Fund, net assets £2,671,792k; 2) Artemis US Smaller Companies Fund, net assets £1,375,850k. I could not confirm t
-- Q4 claude-haiku-5-5 run 1: wrong (confidence medium)
+- Q4 claude-haiku-5-5 run 1: no match (confidence medium)
     question: Which share class in that annual report had the lowest operating charges in the year to 28 February 2026, and in which fund?
     given:    SmartGARP Global Emerging Markets Equity Z accumulation GBP 0.09
     key:      SmartGARP Global Emerging Markets Equity Z accumulation GBP 0.10%, launched on 29 January 2026 (ICVC p101)
     answer:   The lowest operating charge in the Artemis Investment Funds ICVC annual report for the year to 28 February 2026 is the Z accumulation GBP share class of the Artemis SmartGARP Global Emerging Markets Equity Fund, at 0.090%. That figure is an estimate of annual operating expenses since launch (the class launched on 29 January 2026), not a full-year figure. Other classes I saw were higher: Short-Dura
-- Q5 claude-haiku-5-5 run 1: wrong (confidence medium)
+- Q5 claude-haiku-5-5 run 1: no match (confidence medium)
     question: Of all the Artemis funds covered by your documents, which three held the most money at their latest year end, largest first?
     given:    Monthly Distribution, Corporate Bond, US Smaller Companies
     key:      SmartGARP Global Emerging Markets Equity, US Select, Monthly Distribution
     answer:   Based on the latest year-end balance sheets in the pages I could retrieve, the three Artemis funds with the largest net assets are: 1) Artemis Monthly Distribution Fund (£1,534,308k at 31 Dec 2025), 2) Artemis Corporate Bond Fund (£1,533,165k at 28 Feb 2026), and 3) Artemis US Smaller Companies Fund (£1,375,850k at 28 Feb 2026). The first two are very close (about £1.1m apart). The next largest I 
-- Q5 claude-sonnet-5-5 run 1: wrong (confidence low)
+- Q5 claude-sonnet-5-5 run 1: no match (confidence low)
     question: Of all the Artemis funds covered by your documents, which three held the most money at their latest year end, largest first?
     given:    Monthly Distribution, Corporate Bond, US Smaller Companies
     key:      SmartGARP Global Emerging Markets Equity, US Select, Monthly Distribution
     answer:   Among the funds I could check, the three largest at their latest year end were: (1) Artemis Monthly Distribution Fund, £1,534.3m at 31 Dec 2025; (2) Artemis Corporate Bond Fund, £1,533.2m at 28 Feb 2026; (3) Artemis US Smaller Companies Fund, £1,375.9m at 28 Feb 2026. The first two are only about £1m apart. This ranking may be incomplete. The Artemis Investment Funds ICVC report holds many sub-fun
-- Q6 claude-haiku-5-5 run 1: wrong (confidence low)
+- Q6 claude-haiku-5-5 run 1: no match (confidence low)
     question: Of all the Artemis funds covered by your documents, how many held more than £1 billion at their latest year end?
     given:    2
     key:      5 (SmartGARP Global Emerging Markets Equity, US Select, Monthly Distribution, Corporate Bond, US Smaller Companies)
     answer:   Two of the funds I could check held more than £1 billion at their latest year end: Artemis Corporate Bond Fund (net assets £1,533,165k at 28 February 2026) and Artemis US Smaller Companies Fund (£1,375,850k at 28 February 2026). The other funds I could check were below £1 billion: Artemis Short-Duration Strategic Bond Fund (£782,017k), Artemis Strategic Bond Fund (£901,240k at 31 March 2026), Arte
-- Q6 claude-sonnet-5-5 run 1: wrong (confidence medium)
+- Q6 claude-sonnet-5-5 run 1: no match (confidence medium)
     question: Of all the Artemis funds covered by your documents, how many held more than £1 billion at their latest year end?
     given:    3
     key:      5 (SmartGARP Global Emerging Markets Equity, US Select, Monthly Distribution, Corporate Bond, US Smaller Companies)
     answer:   Three of the funds I checked held more than £1 billion at their latest year end. They are Artemis Monthly Distribution Fund (£1,534.3m at 31 Dec 2025), Artemis US Select Fund (£1,542.4m at 28 Feb 2026) and Artemis US Smaller Companies Fund (about £1.38bn at 28 Feb 2026). The US Smaller Companies figure is my own sum of the currency exposure table, because I did not see its net assets line. The fun
-- Q7 claude-haiku-5-5 run 1: wrong (confidence low)
+- Q7 claude-haiku-5-5 run 1: no match (confidence low)
     question: Of all the Artemis funds covered by your documents, which had the highest operating charges for an I accumulation class in its latest financial year, and what were they?
     given:    US Smaller Companies 0.86
     key:      US Extended Alpha 0.89% (ICVC p122); UK Special Situations I accumulation 0.86% (UKSS p22); Monthly Distribution 0.84% (MD p32); SmartGARP Global Smaller Companies I accumulation 0.80% in the year to 30 April 2026 (SGSC p27); High Income QI accumulation 0.72% (HI p29); Strategic Bond MI and QI accumulation 0.59% (SB p32, p34)

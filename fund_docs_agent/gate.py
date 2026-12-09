@@ -22,13 +22,13 @@ class NotComparableError(Exception):
 
 
 def load_run(run: str) -> dict:
-    """Returns, for each model in a saved eval run, each question's answers: True for a right answer."""
+    """Returns, for each model in a saved eval run, each question's answers: True for an answer that matches the ground truth."""
     traces = load_traces(run)
     if not traces:
         raise NotComparableError(f'no traces in the run folder {run}')
     results = {}
     for trace in traces:
-        results.setdefault(trace['model'], {}).setdefault(trace['id'], []).append(trace['verdict'] == 'right')
+        results.setdefault(trace['model'], {}).setdefault(trace['id'], []).append(trace['match'])
     return results
 
 
@@ -61,9 +61,9 @@ def compare(later: dict, earlier: dict) -> list[dict]:
         later_questions, earlier_questions = later[model_name], earlier[model_name]
         if later_questions.keys() != earlier_questions.keys():
             raise NotComparableError(f'the runs have different questions for {model_name}')
-        # Each question counts once, by the share of its answers that were right, because answers to the same question
+        # Each question counts once, by the share of its answers that match, because answers to the same question
         # are not independent (https://arxiv.org/abs/2411.00640, section 3.1). The questions are compared in pairs (section 4.2).
-        changes = [_share_right(later_questions[question_id]) - _share_right(earlier_questions[question_id]) for question_id in later_questions]
+        changes = [_share_matched(later_questions[question_id]) - _share_matched(earlier_questions[question_id]) for question_id in later_questions]
         worse = sum(1 for change in changes if change < 0)
         better = sum(1 for change in changes if change > 0)
         p = permutation_test(changes)
@@ -74,7 +74,7 @@ def compare(later: dict, earlier: dict) -> list[dict]:
 
 
 def _smallest_drop(changes: list[Fraction]) -> float | None:
-    """The smallest drop in the share of right answers that the comparison would catch 8 times in 10, or None if it cannot be worked out."""
+    """The smallest drop in the share of matching answers that the comparison would catch 8 times in 10, or None if it cannot be worked out."""
     # This is Miller's minimum detectable effect (https://arxiv.org/abs/2411.00640, equation 10), one-sided like the test, with the variance
     # taken from the question differences (equation 7 and section 5). Card et al. advise working it out whenever a run is
     # compared with a baseline (https://arxiv.org/abs/2010.06595, section 6).
@@ -91,24 +91,24 @@ def _standard_error(values: list[Fraction]) -> float | None:
     return math.sqrt(statistics.variance(values) / len(values))
 
 
-def _share_right(answers: list[bool]) -> Fraction:
+def _share_matched(answers: list[bool]) -> Fraction:
     # A Fraction keeps 1 of 2 equal to 2 of 4, and keeps the totals in the permutation test exact.
     return Fraction(sum(answers), len(answers))
 
 
 def _summary(questions: dict) -> dict:
-    """One model's right answers, all its answers, and its margin of error, in one run."""
-    return dict(right=sum(sum(answers) for answers in questions.values()),
+    """One model's answers that match, all its answers, and its margin of error, in one run."""
+    return dict(matched=sum(sum(answers) for answers in questions.values()),
                 answers=sum(len(answers) for answers in questions.values()),
                 margin=_margin(questions))
 
 
 def _margin(questions: dict) -> float | None:
-    """The half-width of the 95% confidence interval on the share of right answers, or None with fewer than two questions."""
-    # The margin is worked out from each question's share of right answers (https://arxiv.org/abs/2411.00640, equations 1 and 3, and
+    """The half-width of the 95% confidence interval on the share of answers that match, or None with fewer than two questions."""
+    # The margin is worked out from each question's share of answers that match (https://arxiv.org/abs/2411.00640, equations 1 and 3, and
     # section 3.1). Treating every answer as independent, as 1/sqrt(questions x runs) does, gives a narrower margin than
     # the data supports.
-    standard_error = _standard_error([_share_right(answers) for answers in questions.values()])
+    standard_error = _standard_error([_share_matched(answers) for answers in questions.values()])
     if standard_error is None:
         return None
     return NORMAL.inv_cdf(0.975) * standard_error
@@ -137,8 +137,8 @@ def check(run: str, against: str) -> int:
     for result in results:
         before, now = result['before'], result['now']
         print(f"\n{result['model']}")
-        print(f"  right answers: {before['right']}/{before['answers']} before ({_margin_text(before['margin'])}), "
-              f"{now['right']}/{now['answers']} now ({_margin_text(now['margin'])})")
+        print(f"  answers that match: {before['matched']}/{before['answers']} before ({_margin_text(before['margin'])}), "
+              f"{now['matched']}/{now['answers']} now ({_margin_text(now['margin'])})")
         print(f"  questions: {result['worse']} worse, {result['better']} better, {result['same']} the same")
         print(f"  chance of a drop at least this large if nothing had changed: p = {result['p']:.3f}")
         print(f"  smallest drop this comparison would catch 8 times in 10: {_drop_text(result['smallest_drop'])}")
