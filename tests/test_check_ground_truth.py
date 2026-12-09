@@ -22,5 +22,5 @@ def test_a_figure_is_found_with_more_decimal_places_but_not_inside_a_longer_numb
 def test_missing_evidence_is_listed():
     index = {f'{ICVC}|p88': 'Net assets  2,671,792'}
     first_set = [{'id': 'Q1', 'evidence': {'SmartGARP': '2,671,792 (ICVC p88)', 'US Select': '1,542,352 (ICVC p88)'}}]
-    held_out = [{'id': 'H01', 'evidence': [{'doc': ICVC, 'page': 88, 'find': 'Net   assets 2,671,792'}, {'doc': ICVC, 'page': 88, 'find': 'Gross'}]}]
-    assert check(index, [ICVC], first_set, held_out) == [f'H01: {ICVC}|p88 :: Gross', 'Q1: 1,542,352 not on ICVC p88']
+    development_set = [{'id': 'H01', 'evidence': [{'doc': ICVC, 'page': 88, 'find': 'Net   assets 2,671,792'}, {'doc': ICVC, 'page': 88, 'find': 'Gross'}]}]
+    assert check(index, [ICVC], first_set, development_set) == [f'H01: {ICVC}|p88 :: Gross', 'Q1: 1,542,352 not on ICVC p88']

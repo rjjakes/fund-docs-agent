@@ -6,13 +6,13 @@ The agent sees the fund documents only through a search tool, and every step it 
   uv run fund-docs ask --model sonnet "..."
   uv run fund-docs eval                       (all test questions, haiku and sonnet)
   uv run fund-docs eval --models haiku --only Q1,Q3
-  uv run fund-docs eval --questions evals/heldout.json --reps 2
+  uv run fund-docs eval --questions evals/development.json --reps 2
   uv run fund-docs scorecard 20261208-120000
   uv run fund-docs gate 20261209-120000 --against 20261208-120000   (exits with 1 if the run did worse)
 
 Data: data/index.json, built by download_pdfs.sh and uv run build-index.
-Test sets: evals/questions.json, 8 questions used for any change to the agent;
-evals/heldout.json, 25 questions never read while changing the agent.
+Test sets: evals/questions.json, 8 questions, and evals/development.json, 25 questions, both used while changing the agent.
+The 25 were held out until the baseline runs of 2026-12-08, before any change was chosen from their answers.
 """
 import argparse
 import json
@@ -147,7 +147,7 @@ def main() -> None:
     eval_parser.add_argument('--only', default='', help='comma-separated question ids, e.g. Q1,Q3')
     eval_parser.add_argument('--workers', type=int, default=4)
     eval_parser.add_argument('--into', default='', help='add the answers to an existing run folder under runs/eval/')
-    eval_parser.add_argument('--questions', default=os.path.relpath(paths.QUESTIONS, paths.ROOT), help='question file, e.g. evals/heldout.json')
+    eval_parser.add_argument('--questions', default=os.path.relpath(paths.QUESTIONS, paths.ROOT), help='question file, e.g. evals/development.json')
     eval_parser.add_argument('--reps', type=int, default=1, help='runs of each question on each model')
     scorecard_parser = commands.add_parser('scorecard', help='print the scorecard of a saved run')
     scorecard_parser.add_argument('run', help='run folder name under runs/eval/')
