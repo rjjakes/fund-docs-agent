@@ -4,8 +4,11 @@ The ground truth names the page each figure or line is on, and a change in how t
 so the ground truth is checked again whenever the index is rebuilt.
 The development set gives each evidence line with its document and page. The first set gives figures in its text,
 such as "2,671,792 (ICVC p88)", and each figure is looked for on the pages named after it.
-Usage, from the repository root: uv run check-ground-truth
+With --questions, only the given file is checked. Its questions give evidence lines, as the development set's do,
+which is the format a new question set is written in.
+Usage, from the repository root: uv run check-ground-truth [--questions FILE]
 """
+import argparse
 import json
 import re
 
@@ -71,8 +74,14 @@ def check(index: dict[str, str], document_names: list[str], first_set: list[dict
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('--questions', help='check only this question file, given from the repository root or as an absolute path')
+    args = parser.parse_args()
     index = {page['id']: page['text'] for page in json.loads(paths.INDEX.read_text(encoding='utf-8'))}
     document_names = sorted({page_id.split('|')[0] for page_id in index})
+    if args.questions:
+        check_one_file(index, document_names, args.questions)
+        return
     first_set = json.loads(paths.QUESTIONS.read_text(encoding='utf-8'))['questions']
     development_set = json.loads((paths.ROOT / 'evals' / 'development.json').read_text(encoding='utf-8'))['questions']
     missing = check(index, document_names, first_set, development_set)
@@ -80,6 +89,17 @@ def main() -> None:
     figures = sum(len(figure_references(text)) for question in first_set
                   for text in (list(question['evidence'].values()) if isinstance(question.get('evidence'), dict) else [question.get('evidence', '')]) + [question.get('also_right', '')])
     print(f'Development set evidence lines: {evidence_lines}. Figures in the first set: {figures}. Not found on their page: {len(missing)}.')
+    for line in missing:
+        print('  ' + line)
+
+
+def check_one_file(index: dict[str, str], document_names: list[str], question_file: str) -> None:
+    """Prints how many evidence lines a question file gives and each one that is not on its page."""
+    # Joining an absolute path to the root gives the absolute path, so both kinds of path work.
+    questions = json.loads((paths.ROOT / question_file).read_text(encoding='utf-8'))['questions']
+    missing = check(index, document_names, [], questions)
+    evidence_lines = sum(len(question['evidence']) for question in questions)
+    print(f'Evidence lines in {question_file}: {evidence_lines}. Not found on their page: {len(missing)}.')
     for line in missing:
         print('  ' + line)
 
