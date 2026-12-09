@@ -26,7 +26,7 @@ from fund_docs_agent import gate, model, paths, tracing
 from fund_docs_agent.agent import SEARCH_LIMIT, run
 from fund_docs_agent.checks import check_sources
 from fund_docs_agent.scorecard import scorecard
-from fund_docs_agent.scoring import funds_not_checked, score
+from fund_docs_agent.scoring import abstained, funds_not_checked, outcome, score
 from fund_docs_agent.search import Search
 
 
@@ -122,12 +122,13 @@ def evaluate(args) -> None:
                              stop=f'error: {type(error).__name__}: {str(error)[:300]}', searches=0, pages_returned=[], steps=[],
                              requests=[], total=dict(input=0, write=0, read=0, output=0), seconds=0)
             trace['id'], trace['rep'] = question['id'], rep
-            trace['verdict'], trace['given'] = score(question, trace['answer'])
+            trace['match'], trace['given'] = score(question, trace['answer'])
+            trace['abstained'] = abstained(trace['answer'])
             trace['sources_checked'] = check_sources(trace, search)
             trace['funds_not_checked'] = funds_not_checked(question, trace['answer'])
-            root.set_attributes(tracing.outcome_attributes(trace) | tracing.verdict_attributes(trace, stamp))
+            root.set_attributes(tracing.outcome_attributes(trace) | tracing.score_attributes(trace, stamp))
         save(trace, 'eval', stamp, f"{model_key}-{question['id']}" + (f"-r{rep}" if args.reps > 1 else '') + '.json')
-        print(f"  done: {model.MODELS[model_key]} {question['id']} run {rep} -> {trace['verdict']} ({trace['seconds']} s)")
+        print(f"  done: {model.MODELS[model_key]} {question['id']} run {rep} -> {outcome(trace)} ({trace['seconds']} s)")
         sys.stdout.flush()
         return trace
 

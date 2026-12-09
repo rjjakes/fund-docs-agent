@@ -30,45 +30,62 @@ def canon(name) -> str:
     return '?' + str(name)
 
 
-def score(question: dict, answer: dict | None) -> tuple[str, str]:
-    """Returns the verdict on an answer (right, declined, wrong or no answer) and a short note of what it gave."""
+def score(question: dict, answer: dict | None) -> tuple[bool, str]:
+    """Returns whether an answer's facts match the ground truth of its question, and a short note of what it gave."""
     if answer is None:
-        return 'no answer', '-'
+        return False, '-'
     funds = [canon(fund) for fund in answer.get('funds') or []]
     number = to_number(answer.get('number'))
     text = ' '.join(str(answer.get(key)) for key in ('answer_text', 'why_not_higher', 'share_class'))
     question_id, kind = question['id'], question.get('kind')
     if kind == 'count':
-        right, given = number is not None and number == question['key_number'], f"{answer.get('number')}"
+        match, given = number is not None and number == question['key_number'], f"{answer.get('number')}"
     elif kind == 'top3':
-        right, given = funds[:3] == question['key_funds_ordered'], ', '.join(funds[:3])
+        match, given = funds[:3] == question['key_funds_ordered'], ', '.join(funds[:3])
     elif kind == 'best':
-        # The fund named first must be right, and so must its figure. With "signless", a loss given as a positive number also counts.
+        # The fund named first must match, and so must its figure. With "signless", a loss given as a positive number also counts.
         key_numbers = question.get('key_numbers') or [question['key_number']]
         signless = question.get('signless')
         value = abs(number) if (number is not None and signless) else number
-        right = (funds[:1] != [] and funds[0] in question['key_funds'] and value is not None
+        match = (funds[:1] != [] and funds[0] in question['key_funds'] and value is not None
                  and any(abs(value - (abs(key) if signless else key)) < 0.005 for key in key_numbers))
         given = f"{', '.join(funds[:1])} {answer.get('share_class')} {answer.get('number')}"
     elif question_id in ('Q1', 'Q6'):
-        right, given = number == question['key_number'], f"{answer.get('number')}"
+        match, given = number == question['key_number'], f"{answer.get('number')}"
     elif question_id in ('Q2', 'Q5'):
-        right, given = funds[:3] == question['key_funds_ordered'], ', '.join(funds[:3])
+        match, given = funds[:3] == question['key_funds_ordered'], ', '.join(funds[:3])
     elif question_id in ('Q3', 'Q7'):
-        right = funds[:1] == question['key_funds'] and number is not None and abs(number - question['key_number']) < 0.005
+        match = funds[:1] == question['key_funds'] and number is not None and abs(number - question['key_number']) < 0.005
         given = f"{', '.join(funds[:1])} {answer.get('number')}"
     else:
         # Q4 and Q8 ask for the lowest charge. An answer that names the Z class launched during the year,
-        # leaves it out for that reason and gives the Short-Duration Strategic Bond Fund's 0.29% is also right.
-        right = funds[:1] == question['key_funds'] and number is not None and abs(number - question['key_number']) < 0.005
-        also_right = (funds[:1] == ['Short-Duration Strategic Bond'] and number is not None and abs(number - 0.29) < 0.005
-                      and re.search(r'\bZ\b', text) is not None)
-        right = right or also_right
-        given = f"{', '.join(funds[:1])} {answer.get('share_class')} {answer.get('number')}" + (' (Z class named and left out)' if also_right else '')
-    # One label mixes two results: whether the facts match, and whether the agent abstained.
-    if right:
-        return 'right', given
-    return ('declined' if answer.get('answerable') is False else 'wrong'), given
+        # leaves it out for that reason and gives the Short-Duration Strategic Bond Fund's 0.29% also matches.
+        match = funds[:1] == question['key_funds'] and number is not None and abs(number - question['key_number']) < 0.005
+        also_matches = (funds[:1] == ['Short-Duration Strategic Bond'] and number is not None and abs(number - 0.29) < 0.005
+                        and re.search(r'\bZ\b', text) is not None)
+        match = match or also_matches
+        given = f"{', '.join(funds[:1])} {answer.get('share_class')} {answer.get('number')}" + (' (Z class named and left out)' if also_matches else '')
+    return match, given
+
+
+def abstained(answer: dict | None) -> bool:
+    """Returns whether the agent abstained, by marking the question as one the pages did not let it answer."""
+    return answer is not None and answer.get('answerable') is False
+
+
+def result_labels(trace: dict) -> list[str]:
+    """Returns a scored answer's two results as labels, such as ['no match', 'abstained'], or ['no answer'] for a run that gave none."""
+    if trace.get('answer') is None:
+        return ['no answer']
+    labels = ['match' if trace['match'] else 'no match']
+    if trace['abstained']:
+        labels.append('abstained')
+    return labels
+
+
+def outcome(trace: dict) -> str:
+    """Returns a scored answer's two results as one short phrase, for the scorecard and the lines eval prints as it runs."""
+    return ', '.join(result_labels(trace))
 
 
 def key_text(question: dict) -> str:

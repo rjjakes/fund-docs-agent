@@ -15,6 +15,8 @@ from opentelemetry.sdk.trace import TracerProvider
 from opentelemetry.sdk.trace.export import BatchSpanProcessor
 from opentelemetry.trace import Status, StatusCode
 
+from fund_docs_agent.scoring import result_labels
+
 # A tracer taken before start_tracing() still sends its spans to the provider set there.
 tracer = trace.get_tracer('fund_docs_agent')
 
@@ -56,13 +58,14 @@ def outcome_attributes(result: dict) -> dict:
             'langfuse.trace.metadata.searches': str(result['searches'])}
 
 
-def verdict_attributes(result: dict, stamp: str) -> dict:
-    """In an eval, the score and the quote checks, added to the root step. One eval run's traces share a session."""
+def score_attributes(result: dict, stamp: str) -> dict:
+    """In an eval, the two results of the answer and the quote checks, added to the root step. One eval run's traces share a session."""
     checks = result['sources_checked']
     on_page = sum(1 for check in checks if check['on_page'])
-    return {'langfuse.session.id': stamp, 'langfuse.trace.tags': ['eval', result['model'], result['verdict']],
+    return {'langfuse.session.id': stamp, 'langfuse.trace.tags': ['eval', result['model'], *result_labels(result)],
             'langfuse.trace.metadata.question_id': result['id'], 'langfuse.trace.metadata.rep': str(result['rep']),
-            'langfuse.trace.metadata.verdict': result['verdict'], 'langfuse.trace.metadata.given': result['given'],
+            'langfuse.trace.metadata.match': as_json(result['match']), 'langfuse.trace.metadata.abstained': as_json(result['abstained']),
+            'langfuse.trace.metadata.given': result['given'],
             'langfuse.trace.metadata.quotes_on_page': f'{on_page}/{len(checks)}',
             'langfuse.trace.metadata.quote_checks': as_json(checks),
             'langfuse.trace.metadata.funds_not_checked': as_json(result['funds_not_checked'])}

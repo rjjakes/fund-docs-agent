@@ -10,7 +10,7 @@ It's built to show three things that demos usually hide:
 - when a score makes the agent look better than it is
 - how far to trust an answer. 
 
-So, every quoted line is checked against the page it cites, and that page is checked against the pages the searches actually returned. The scorecard lists each answer that wasn't right next to the expected one, and shows how often the agent was right at each confidence level.
+So, every quoted line is checked against the page it cites, and that page is checked against the pages the searches actually returned. Each answer is scored on two separate results: whether its facts match the ground truth, and whether the agent abstained by saying the pages didn't let it answer. The scorecard counts the answers in those four groups, counts the runs that ended without an answer on their own, lists each answer that didn't match next to the expected one, and shows how often the answers matched at each confidence level.
 
 ## Setup
 
@@ -46,7 +46,7 @@ export OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:3000/api/public/otel
 uv run fund-docs ask "Which Artemis fund had the highest operating charges?"
 ```
 
-Open http://localhost:3000. Each question is one trace: every request to Claude with its tokens, every search with what it returned, and the answer. An eval's traces also carry the verdict and the quote checks, and they share a session named after the run's folder in `runs/eval/`. The viewer keeps them in `.langfuse/`, which git ignores. If the variable isn't set, nothing is sent.
+Open http://localhost:3000. Each question is one trace: every request to Claude with its tokens, every search with what it returned, and the answer. An eval's traces also carry both results (match and abstained) and the quote checks, and they share a session named after the run's folder in `runs/eval/`. The viewer keeps them in `.langfuse/`, which git ignores. If the variable isn't set, nothing is sent.
 
 ## Getting the same results
 
@@ -77,11 +77,11 @@ uv run fund-docs gate <new run> --against 20261208-155631
 
 Both are folder names in `runs/eval/`. The two runs must have the same models and the same questions.
 
-The gate gives each question a score: the share of its answers that were right.
+The gate gives each question a score: the share of its answers that match the ground truth.
 
 It scores entire questions because two answers to the same question are not independent. It then compares the two runs question by question (as per [Miller 2024, §4.2](https://arxiv.org/abs/2411.00640)) with an exact permutation test. If the change to the code made no difference, each question's change would be as likely to have gone the other way, by the same amount.
 
-The gate compares two runs instead of checking a fixed score, because the models give different answers each time. In the held-out baseline, Sonnet got 21 of 25 right the first time and 16 of 25 the second, with exactly the same code. 
+The gate compares two runs instead of checking a fixed score, because the models give different answers each time. In the held-out baseline, Sonnet's answers matched the ground truth on 21 of the 25 questions the first time and on 16 of 25 the second, with exactly the same code. 
 
 Its limits:
 

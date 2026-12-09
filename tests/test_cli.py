@@ -14,14 +14,14 @@ QUESTION = {'id': 'H03', 'kind': 'count', 'scope': 'ICVC report', 'text': 'How m
             'key_number': 2, 'key_funds': ['US Select', 'Corporate Bond']}
 
 
-def answer(number):
-    return dict(answerable=True, answer_text=f'{number} funds', funds=['US Select', 'Corporate Bond'], number=number,
+def answer(number, answerable=True):
+    return dict(answerable=answerable, answer_text=f'{number} funds', funds=['US Select', 'Corporate Bond'], number=number,
                 funds_considered=['US Select', 'Corporate Bond', 'Atlas'], sources=[dict(file=REPORT, page=88, quote='Net assets 1,542,352')],
                 confidence='medium', why_not_higher='Only one report.')
 
 
-def search_then_answer(number):
-    return [reply(tool_use('s1', 'search_documents', {'query': 'net assets'})), reply(tool_use('a1', 'give_answer', answer(number)))]
+def search_then_answer(number, answerable=True):
+    return [reply(tool_use('s1', 'search_documents', {'query': 'net assets'})), reply(tool_use('a1', 'give_answer', answer(number, answerable)))]
 
 
 @pytest.fixture
@@ -41,13 +41,13 @@ def eval_args(question_path, **changes):
     return argparse.Namespace(**{**args, **changes})
 
 
-def test_eval_saves_each_trace_with_its_verdict_and_checks(project, monkeypatch):
+def test_eval_saves_each_trace_with_both_results_and_its_checks(project, monkeypatch):
     monkeypatch.setattr(model, 'new_client', lambda: FakeClient(search_then_answer(2)))
 
     cli.evaluate(eval_args(project / 'questions.json'))
 
     trace = json.loads((project / 'runs' / 'eval' / 'test' / 'haiku-H03.json').read_text())
-    assert (trace['verdict'], trace['given'], trace['rep']) == ('right', '2', 1)
+    assert (trace['match'], trace['abstained'], trace['given'], trace['rep']) == (True, False, '2', 1)
     assert trace['sources_checked'][0]['on_page'] and trace['sources_checked'][0]['returned']
     assert trace['funds_not_checked'] == ['Short-Duration Strategic Bond', 'SmartGARP Global Emerging Markets Equity', 'US Extended Alpha', 'US Smaller Companies']
 
@@ -58,9 +58,22 @@ def test_eval_writes_a_scorecard_with_tokens_and_no_costs(project, monkeypatch):
     cli.evaluate(eval_args(project / 'questions.json'))
 
     lines = (project / 'runs' / 'eval' / 'test' / 'scorecard.txt').read_text().splitlines()
-    assert lines[3] == "model               right  declined  wrong  quotes on page  tokens in      out"
-    assert lines[4] == "claude-haiku-5-5      0/1         0      1         1/1            200       40"
-    assert '- H03 claude-haiku-5-5 run 1: wrong (confidence medium)' in lines
+    assert lines[3] == "                               answered          abstained"
+    assert lines[4] == "model              answers   match  no match   match  no match  no answer  quotes on page  tokens in      out"
+    assert lines[5] == "claude-haiku-5-5         1       0         1       0         0          0         1/1            200       40"
+    assert '- H03 claude-haiku-5-5 run 1: no match (confidence medium)' in lines
+
+
+def test_the_scorecard_counts_answers_by_match_and_abstention_and_runs_with_no_answer_on_their_own(project, monkeypatch):
+    replies = [RuntimeError('connection lost'), *search_then_answer(2), *search_then_answer(2, answerable=False), *search_then_answer(3, answerable=False)]
+    monkeypatch.setattr(model, 'new_client', lambda: FakeClient(replies))
+
+    cli.evaluate(eval_args(project / 'questions.json', reps=4))
+
+    lines = (project / 'runs' / 'eval' / 'test' / 'scorecard.txt').read_text().splitlines()
+    assert lines[5] == "claude-haiku-5-5         4       1         0       1         1          1         3/3            600      120"
+    assert '- H03 claude-haiku-5-5 run 1: no answer (confidence -)' in lines
+    assert '- H03 claude-haiku-5-5 run 4: no match, abstained (confidence medium)' in lines
 
 
 def test_a_run_that_fails_is_recorded_and_the_others_go_on(project, monkeypatch):
@@ -69,8 +82,8 @@ def test_a_run_that_fails_is_recorded_and_the_others_go_on(project, monkeypatch)
     cli.evaluate(eval_args(project / 'questions.json', reps=2))
 
     failed = json.loads((project / 'runs' / 'eval' / 'test' / 'haiku-H03-r1.json').read_text())
-    assert (failed['stop'], failed['verdict']) == ('error: RuntimeError: connection lost', 'no answer')
-    assert json.loads((project / 'runs' / 'eval' / 'test' / 'haiku-H03-r2.json').read_text())['verdict'] == 'right'
+    assert (failed['stop'], failed['answer'], failed['match'], failed['abstained']) == ('error: RuntimeError: connection lost', None, False, False)
+    assert json.loads((project / 'runs' / 'eval' / 'test' / 'haiku-H03-r2.json').read_text())['match'] is True
 
 
 def test_ask_prints_the_answer_its_quote_checks_and_tokens_and_saves_the_trace(project, monkeypatch, capsys):
@@ -104,15 +117,15 @@ def test_ask_puts_the_question_and_answer_on_one_trace_with_every_step_under_it(
     assert root.attributes['langfuse.trace.metadata.stop'] == 'answered'
 
 
-def test_eval_puts_the_verdict_and_quote_checks_on_each_questions_trace(project, monkeypatch, spans):
+def test_eval_puts_both_results_and_the_quote_checks_on_each_questions_trace(project, monkeypatch, spans):
     monkeypatch.setattr(model, 'new_client', lambda: FakeClient(search_then_answer(2)))
 
     cli.evaluate(eval_args(project / 'questions.json'))
 
     root = spans.get_finished_spans()[-1]
     assert (root.name, root.attributes['langfuse.session.id']) == ('eval H03', 'test')
-    assert tuple(root.attributes['langfuse.trace.tags']) == ('eval', 'claude-haiku-5-5', 'right')
-    assert root.attributes['langfuse.trace.metadata.verdict'] == 'right'
+    assert tuple(root.attributes['langfuse.trace.tags']) == ('eval', 'claude-haiku-5-5', 'match')
+    assert (root.attributes['langfuse.trace.metadata.match'], root.attributes['langfuse.trace.metadata.abstained']) == ('true', 'false')
     assert root.attributes['langfuse.trace.metadata.quotes_on_page'] == '1/1'
     assert json.loads(root.attributes['langfuse.trace.metadata.quote_checks'])[0]['on_page'] is True
 
@@ -124,4 +137,4 @@ def test_a_run_that_fails_marks_its_trace_as_an_error(project, monkeypatch, span
 
     root = spans.get_finished_spans()[-1]
     assert root.status.status_code is StatusCode.ERROR
-    assert root.attributes['langfuse.trace.metadata.verdict'] == 'no answer'
+    assert tuple(root.attributes['langfuse.trace.tags']) == ('eval', 'claude-haiku-5-5', 'no answer')

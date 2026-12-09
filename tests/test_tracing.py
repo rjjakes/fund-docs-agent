@@ -46,9 +46,9 @@ def test_an_ask_reaches_langfuse_lite_as_one_trace_with_its_steps_and_tokens(lan
     assert root['total_tokens'] == 2320
 
 
-def test_an_eval_reaches_langfuse_lite_with_its_session_and_verdict(langfuse_lite, tmp_path):
+def test_an_eval_reaches_langfuse_lite_with_its_session_and_both_results(langfuse_lite, tmp_path):
     root, steps = traced_run(langfuse_lite, 'eval', tmp_path)
 
     assert (root['name'], root['session_id']) == ('eval H03', 'fake-run')
     root_step = next(step for step in steps if step['type'] == 'AGENT')
-    assert (root_step['metadata']['verdict'], root_step['metadata']['quotes_on_page']) == ('right', '1/1')
+    assert (root_step['metadata']['match'], root_step['metadata']['abstained'], root_step['metadata']['quotes_on_page']) == (True, False, '1/1')

@@ -5,7 +5,7 @@ from fractions import Fraction
 
 import pytest
 
-from fund_docs_agent import cli, gate, model, paths
+from fund_docs_agent import cli, gate, model, paths, scorecard
 
 HAIKU = model.MODELS['haiku']
 
@@ -17,12 +17,12 @@ def runs(tmp_path, monkeypatch):
 
 
 def answers(**questions: str) -> dict:
-    """One model's answers, each question written as its answers in order, such as 'RW' for right then wrong."""
+    """One model's answers, each question written as its answers in order, such as 'RW' for an answer that matches then one that does not."""
     return {HAIKU: {question_id: [mark == 'R' for mark in marks] for question_id, marks in questions.items()}}
 
 
 def ten_questions(worse: int) -> tuple[dict, dict]:
-    """An earlier run with ten questions all right, and a later one with the first few of them now wrong."""
+    """An earlier run with ten questions whose answers all match, and a later one with the first few of them now not matching."""
     earlier = answers(**{f'Q{n}': 'RR' for n in range(1, 11)})
     later = answers(**{f'Q{n}': 'WW' if n <= worse else 'RR' for n in range(1, 11)})
     return later, earlier
@@ -54,14 +54,14 @@ def test_four_questions_worse_could_be_chance_and_passes():
     assert result['passed'] is True
 
 
-def test_a_question_does_better_or_worse_by_the_share_of_its_answers_that_were_right():
+def test_a_question_does_better_or_worse_by_the_share_of_its_answers_that_match():
     later = answers(Q1='RR', Q2='WR', Q3='WW')
     earlier = answers(Q1='RW', Q2='RW', Q3='RW')
 
     [result] = gate.compare(later, earlier)
 
     assert (result['better'], result['same'], result['worse']) == (1, 1, 1)
-    assert (result['now']['right'], result['now']['answers'], result['before']['right'], result['before']['answers']) == (3, 6, 3, 6)
+    assert (result['now']['matched'], result['now']['answers'], result['before']['matched'], result['before']['answers']) == (3, 6, 3, 6)
 
 
 def test_a_large_drop_on_five_questions_is_not_cancelled_by_a_small_gain_on_one():
@@ -112,17 +112,29 @@ def test_runs_with_different_models_cannot_be_compared():
         gate.compare(answers(Q1='R'), {model.MODELS['sonnet']: {'Q1': [True]}})
 
 
-def save_run(run: str, verdicts: dict) -> None:
+def save_run(run: str, matches: dict) -> None:
     """Saves a run's traces the way eval does, with only the fields the pass mark reads, and a scorecard beside them."""
-    for (question_id, rep), verdict in verdicts.items():
-        cli.save(dict(model=HAIKU, id=question_id, rep=rep, verdict=verdict), 'eval', run, f'haiku-{question_id}-r{rep}.json')
+    for (question_id, rep), match in matches.items():
+        cli.save(dict(model=HAIKU, id=question_id, rep=rep, match=match, abstained=False), 'eval', run, f'haiku-{question_id}-r{rep}.json')
     open(os.path.join(paths.RUNS, 'eval', run, 'scorecard.txt'), 'w', encoding='utf-8').write('model right\n')
 
 
-def test_a_saved_run_gives_each_question_whether_each_answer_was_right(runs):
-    save_run('before', {('H01', 1): 'right', ('H01', 2): 'wrong', ('H02', 1): 'declined', ('H02', 2): 'right'})
+def test_a_saved_run_gives_each_question_whether_each_answer_matched(runs):
+    save_run('before', {('H01', 1): True, ('H01', 2): False, ('H02', 1): False, ('H02', 2): True})
 
     assert gate.load_run('before') == {HAIKU: {'H01': [True, False], 'H02': [False, True]}}
+
+
+def test_a_run_saved_with_one_label_per_answer_is_read_as_match_and_abstained(runs):
+    # Runs saved before the two results were split have only the label, and "right" counted an answer whose facts matched even if it abstained.
+    old_traces = [('H01', 1, 'right', {'answerable': True}), ('H01', 2, 'right', {'answerable': False}),
+                  ('H02', 1, 'declined', {'answerable': False}), ('H02', 2, 'no answer', None), ('H03', 1, 'wrong', {'answerable': True})]
+    for question_id, rep, verdict, saved_answer in old_traces:
+        cli.save(dict(model=HAIKU, id=question_id, rep=rep, verdict=verdict, answer=saved_answer), 'eval', 'old', f'haiku-{question_id}-r{rep}.json')
+
+    results = [(trace['id'], trace['rep'], trace['match'], trace['abstained']) for trace in scorecard.load_traces('old')]
+    assert results == [('H01', 1, True, False), ('H01', 2, True, True), ('H02', 1, False, True), ('H02', 2, False, False), ('H03', 1, False, False)]
+    assert gate.load_run('old') == {HAIKU: {'H01': [True, True], 'H02': [False, False], 'H03': [False]}}
 
 
 def test_a_run_folder_without_traces_cannot_be_compared(runs):
@@ -131,8 +143,8 @@ def test_a_run_folder_without_traces_cannot_be_compared(runs):
 
 
 def run_gate_command(monkeypatch, after: dict) -> int:
-    """Saves a run with five questions right, then a later run with the given verdicts, and checks the later one against the first."""
-    save_run('before', {(f'H0{n}', 1): 'right' for n in range(1, 6)})
+    """Saves a run whose five answers all match, then a later run with the given matches, and checks the later one against the first."""
+    save_run('before', {(f'H0{n}', 1): True for n in range(1, 6)})
     save_run('after', after)
     monkeypatch.setattr(sys, 'argv', ['fund-docs', 'gate', 'after', '--against', 'before'])
     with pytest.raises(SystemExit) as exit_info:
@@ -141,24 +153,24 @@ def run_gate_command(monkeypatch, after: dict) -> int:
 
 
 def test_the_gate_command_exits_with_1_when_a_run_fails(runs, monkeypatch, capsys):
-    code = run_gate_command(monkeypatch, {(f'H0{n}', 1): 'wrong' for n in range(1, 6)})
+    code = run_gate_command(monkeypatch, {(f'H0{n}', 1): False for n in range(1, 6)})
 
     output = capsys.readouterr().out
     assert code == 1
-    assert 'right answers: 5/5 before (±0 points), 0/5 now (±0 points)' in output
+    assert 'answers that match: 5/5 before (±0 points), 0/5 now (±0 points)' in output
     assert 'questions: 5 worse, 0 better, 0 the same' in output
     assert output.rstrip().endswith('Result: failed')
 
 
 def test_the_gate_command_exits_with_0_when_a_run_passes(runs, monkeypatch, capsys):
-    code = run_gate_command(monkeypatch, {(f'H0{n}', 1): 'right' if n > 1 else 'wrong' for n in range(1, 6)})
+    code = run_gate_command(monkeypatch, {(f'H0{n}', 1): n > 1 for n in range(1, 6)})
 
     assert code == 0
     assert capsys.readouterr().out.rstrip().endswith('Result: passed')
 
 
 def test_the_gate_command_exits_with_2_when_the_runs_cannot_be_compared(runs, monkeypatch, capsys):
-    code = run_gate_command(monkeypatch, {('H09', 1): 'right'})
+    code = run_gate_command(monkeypatch, {('H09', 1): True})
 
     assert code == 2
     assert 'Cannot compare' in capsys.readouterr().err
