@@ -2,7 +2,7 @@
 
 The ground truth names the page each figure or line is on, and a change in how the PDFs are read can change the page text,
 so the ground truth is checked again whenever the index is rebuilt.
-The held-out set gives each evidence line with its document and page. The first set gives figures in its text,
+The development set gives each evidence line with its document and page. The first set gives figures in its text,
 such as "2,671,792 (ICVC p88)", and each figure is looked for on the pages named after it.
 Usage, from the repository root: uv run check-ground-truth
 """
@@ -51,10 +51,10 @@ def figure_on_page(figure: str, page_text: str) -> bool:
     return re.search(rf'(?<![\d.,]){number}(?![\d])', page_text) is not None
 
 
-def check(index: dict[str, str], document_names: list[str], first_set: list[dict], held_out: list[dict]) -> list[str]:
+def check(index: dict[str, str], document_names: list[str], first_set: list[dict], development_set: list[dict]) -> list[str]:
     """Returns one line for each evidence line or figure that is not on its page."""
     missing = []
-    for question in held_out:
+    for question in development_set:
         for evidence in question['evidence']:
             page_id = f"{evidence['doc']}|p{evidence['page']}"
             if collapse(evidence['find']) not in collapse(index.get(page_id, '')):
@@ -74,12 +74,12 @@ def main() -> None:
     index = {page['id']: page['text'] for page in json.loads(paths.INDEX.read_text(encoding='utf-8'))}
     document_names = sorted({page_id.split('|')[0] for page_id in index})
     first_set = json.loads(paths.QUESTIONS.read_text(encoding='utf-8'))['questions']
-    held_out = json.loads((paths.ROOT / 'evals' / 'heldout.json').read_text(encoding='utf-8'))['questions']
-    missing = check(index, document_names, first_set, held_out)
-    evidence_lines = sum(len(question['evidence']) for question in held_out)
+    development_set = json.loads((paths.ROOT / 'evals' / 'development.json').read_text(encoding='utf-8'))['questions']
+    missing = check(index, document_names, first_set, development_set)
+    evidence_lines = sum(len(question['evidence']) for question in development_set)
     figures = sum(len(figure_references(text)) for question in first_set
                   for text in (list(question['evidence'].values()) if isinstance(question.get('evidence'), dict) else [question.get('evidence', '')]) + [question.get('also_right', '')])
-    print(f'Held-out evidence lines: {evidence_lines}. Figures in the first set: {figures}. Not found on their page: {len(missing)}.')
+    print(f'Development set evidence lines: {evidence_lines}. Figures in the first set: {figures}. Not found on their page: {len(missing)}.')
     for line in missing:
         print('  ' + line)
 

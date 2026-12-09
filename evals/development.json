@@ -1,6 +1,6 @@
 {
  "written": "2026-12-07, before any run of these questions",
- "purpose": "Held-out set: scored on every run, never read while changing the agent. The 8 questions in questions.json are the ones used for any fix.",
+ "purpose": "Development set: used while changing the agent, like the 8 questions in questions.json. Until the baseline runs of 2026-12-08 it was the held-out set, in evals/heldout.json, and no change had been chosen from it. The next change was chosen after reading the answers to these questions, so scores on them from then on are not held-out scores.",
  "scope_note": "Same 49 documents as questions.json. Numbers are percentages as printed; where a fund prints two figures for the same period (12 noon and close of business), both are accepted.",
  "questions": [
   {
