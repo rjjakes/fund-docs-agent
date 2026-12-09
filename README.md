@@ -63,7 +63,7 @@ uv run fund-docs eval
 uv run fund-docs eval --questions evals/development.json --reps 2
 ```
 
-`check-ground-truth` checks that every expected figure is on its page in your copy of the index. The two `eval` runs ask every question on Haiku 5.5 and Sonnet 5.5, which is 116 answers. They're paid API calls: last time they used about 8.5 million tokens in and 340,000 out.
+`check-ground-truth` checks that every expected figure is on its page in your copy of the index. With `--questions <file>`, it checks only that file, which can be anywhere and must give its evidence lines the way `evals/development.json` does. The two `eval` runs ask every question on Haiku 5.5 and Sonnet 5.5, which is 116 answers. They're paid API calls: last time they used about 8.5 million tokens in and 340,000 out.
 
 Your scores won't match exactly, because the models don't give the same answer every time. Your documents will match, though: the download script checks each PDF against its SHA-256 hash in `documents.txt`, and stops if Artemis has replaced one since.
 

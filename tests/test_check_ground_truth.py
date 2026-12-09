@@ -1,4 +1,8 @@
 """Tests for the ground-truth check: reading figures and their pages from the first question set, and finding them on a page."""
+import json
+import sys
+
+from fund_docs_agent import check_ground_truth, paths
 from fund_docs_agent.check_ground_truth import check, figure_on_page, figure_references
 
 ICVC = 'Annual-report_Artemis-Investment-Funds-ICVC_28-02-2026_UK-Indiv_UK-Prof_LU-Prof'
@@ -24,3 +28,21 @@ def test_missing_evidence_is_listed():
     first_set = [{'id': 'Q1', 'evidence': {'SmartGARP': '2,671,792 (ICVC p88)', 'US Select': '1,542,352 (ICVC p88)'}}]
     development_set = [{'id': 'H01', 'evidence': [{'doc': ICVC, 'page': 88, 'find': 'Net   assets 2,671,792'}, {'doc': ICVC, 'page': 88, 'find': 'Gross'}]}]
     assert check(index, [ICVC], first_set, development_set) == [f'H01: {ICVC}|p88 :: Gross', 'Q1: 1,542,352 not on ICVC p88']
+
+
+def test_the_questions_option_checks_only_that_file_from_any_folder(tmp_path, monkeypatch, capsys):
+    index_path = tmp_path / 'index.json'
+    index_path.write_text(json.dumps([{'id': f'{ICVC}|p88', 'document': ICVC, 'page': 88, 'text': 'Net assets  2,671,792'}]))
+    question_path = tmp_path / 'elsewhere' / 'questions.json'
+    question_path.parent.mkdir()
+    evidence = [{'doc': ICVC, 'page': 88, 'find': 'Net assets 2,671,792'}, {'doc': ICVC, 'page': 89, 'find': 'Net assets 2,671,792'}]
+    question_path.write_text(json.dumps({'questions': [{'id': 'N01', 'evidence': evidence}]}))
+    monkeypatch.setattr(paths, 'INDEX', index_path)
+    # The first set must not be read when a file is given, so it points nowhere.
+    monkeypatch.setattr(paths, 'QUESTIONS', tmp_path / 'missing.json')
+    monkeypatch.setattr(sys, 'argv', ['check-ground-truth', '--questions', str(question_path)])
+
+    check_ground_truth.main()
+
+    assert capsys.readouterr().out.splitlines() == [f'Evidence lines in {question_path}: 2. Not found on their page: 1.',
+                                                    f'  N01: {ICVC}|p89 :: Net assets 2,671,792']
